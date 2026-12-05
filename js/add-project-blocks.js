@@ -1,57 +1,49 @@
-import { projects } from "./project-list.js";
-import { htmlToElement } from "./util-html-to-el.js";
-import { createLinkButtons } from "./sidebar.js";
+﻿import { categories, visibleProjects } from './project-list.js';
 
-/**
- * Makes element of each project block, including defining img, title, description, and buttons
- * @param {Object} project
- * @returns Element
- */
-function makeProjectBlock(project) {
-  const name = project.name;
-  const description = project.description;
-  const titleImageLink = project.titleImageLink;
-  const mainLink = project.mainLink;
-  const githubLink = project.githubLink;
-  const appLink = project.appLink;
-  const markdownLink = project.markdownLink;
-
-  let titleImageHtml;
-
-  if (titleImageLink) {
-    titleImageHtml = `<img class="project-thumbnail" alt="${name} main page" src="${titleImageLink}">`;
+function projectElement(project) {
+  const article = document.createElement('article');
+  article.className = 'project-block';
+  article.dataset.project = project.id;
+  if (project.titleImageLink) {
+    const image = document.createElement('img');
+    image.className = 'project-thumbnail'; image.src = project.titleImageLink;
+    image.alt = project.name; image.loading = 'lazy'; article.append(image);
   } else {
-    titleImageHtml = ``;
+    const cover = document.createElement('div');
+    cover.className = 'project-thumbnail project-cover-placeholder';
+    cover.setAttribute('aria-hidden', 'true'); article.append(cover);
   }
-
-  const html = htmlToElement(`
-    <div class="project-block">
-      ${titleImageHtml}
-      <h2 class="section-title project-title">
-        <a class=project-title href="${mainLink}" alt="${name} main page">${name}</a>
-      </h2>
-      <div class="project-description regular-text">${description}</div>
-    </div>
-  `);
-
-  const buttons = createLinkButtons(
-    mainLink,
-    githubLink,
-    appLink,
-    markdownLink
-  );
-  html.append(buttons);
-  return html;
-}
-
-function addProjectBlocks(sectionType, sectionId) {
-  const section = document.querySelector(`#${sectionId}`);
-  const sectionProjects = projects.filter((item) => item.type === sectionType);
-
-  for (const project of sectionProjects) {
-    section.append(makeProjectBlock(project));
+  const title = document.createElement('h3');
+  title.className = 'project-title'; title.textContent = project.name; article.append(title);
+  const description = document.createElement('p');
+  description.className = 'regular-text'; description.textContent = project.description;
+  article.append(description);
+  if (project.tags?.length || project.role || project.format) {
+    const meta = document.createElement('p'); meta.className = 'small-text';
+    meta.textContent = [...(project.tags || []), project.format, project.role].filter(Boolean).join(' | '); article.append(meta);
   }
+  if (project.mainLink) {
+    const view = document.createElement('a');
+    view.className = 'project-view'; view.href = project.mainLink; view.textContent = 'view';
+    view.setAttribute('aria-label', 'view ' + project.name); article.append(view);
+  }
+  return article;
 }
-
-addProjectBlocks("urban technology", "technology-blocks-group");
-addProjectBlocks("planning & design", "design-blocks-group");
+const lists = document.querySelector('#home-project-categories, #project-categories');
+if (lists) {
+  categories.forEach(category => {
+    const section = document.createElement('section'); section.id = category.id;
+    section.className = 'projects-group category-section';
+    const title = document.createElement('h2');
+    title.className = 'projects-group-title'; title.textContent = category.name; section.append(title);
+    const grid = document.createElement('div'); grid.className = 'project-blocks-group';
+    visibleProjects.filter(project => project.category === category.id).forEach(project => grid.append(projectElement(project)));
+    section.append(grid); lists.append(section);
+  });
+  const revealCategory = () => {
+    const target = document.getElementById(location.hash.slice(1));
+    if (target?.classList.contains('category-section')) target.scrollIntoView({ block: 'start' });
+  };
+  window.addEventListener('hashchange', revealCategory);
+  document.fonts.ready.then(revealCategory);
+}

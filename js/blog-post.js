@@ -1,5 +1,5 @@
 import { htmlToElement } from "./util-html-to-el.js";
-import { projects } from "./project-list.js";
+import { projects } from "./template-project-list.js";
 import { createLinkButtons } from "./sidebar.js";
 
 const mainSection = document.querySelector(".main");

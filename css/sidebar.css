@@ -144,4 +144,43 @@
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
+}.sidebar-main { background: var(--page-bg); overflow-y: auto; }
+.sidebar { z-index: 1000; }
+.sidebar-toggle { min-width: 44px; height: 44px; background: var(--page-bg); border: 0; border-radius: 0 .3rem .3rem 0; }
+.brand-mark { display: block; width: 56px; margin-top: .5rem; }
+.sidebar-name { color: var(--hero-reg); font-weight: 700; font-size: 1.2rem; }
+.sidebar-title { margin-top: .5rem; }
+.sidebar-menu-title, .sidebar-menu-item { color: var(--link-color); }
+
+.sidebar-toggle { font-size: 1.5rem; }
+/* Original JL category / project / inline-description hierarchy. */
+.primary-navigation { display: flex; flex-direction: column; gap: .75rem; margin-top: .5rem; }
+.primary-nav-link { color: var(--link-color); font-weight: 600; font-size: 1rem; padding: .15rem 0; }
+#sidebar-project-groups { display: flex; flex-direction: column; gap: 1rem; }
+.sidebar-menu { gap: .4rem; }
+.sidebar-menu-title { font-size: 1rem; font-weight: 700; line-height: 1.4; }
+#sidebar .sidebar-menu-item { border: 0; background: transparent; padding: 0; text-align: left; font: inherit; font-size: .8rem; font-weight: 300; line-height: 1.45; color: var(--link-color); }
+#sidebar .sidebar-menu-item:hover, #sidebar .sidebar-menu-item:focus-visible, #sidebar .sidebar-menu-item-selected { background: transparent; color: var(--hero-reg); font-size: .8rem; font-weight: 600; text-decoration: underline; }
+.sidebar-menu-collapsible { top: 0; gap: .4rem; }
+.sidebar-menu-collapsible[hidden] { display: none; }
+.sidebar-menu-collapsible:not([hidden]) { display: flex; }
+.sidebar-menu-collapsible .small-text { line-height: 1.6; }
+#sidebar .project-buttons-group { display: flex; flex-wrap: wrap; gap: .4rem; }
+#sidebar .project-buttons-group a { border: var(--light-border); border-radius: .2rem; padding: .1rem .35rem; font-size: .7rem; text-decoration: none; }
+#sidebar .project-buttons-group a:hover { background: var(--hero-reg); color: var(--page-bg); }
+.sidebar-title { margin-top: .5rem; line-height: 1.8; }
+/* Two inline levels: permanent categories, then project descriptions. */
+#sidebar .sidebar-category-toggle { display: flex; gap: .5rem; align-items: baseline; width: 100%; padding: 0; border: 0; border-radius: 0; background: transparent; color: var(--link-color); font: inherit; font-size: 1rem; font-weight: 700; text-align: left; line-height: 1.4; }
+#sidebar .sidebar-category-toggle:hover { background: transparent; color: var(--hero-reg); text-decoration: underline; }
+.category-arrow { display: inline-block; flex: 0 0 .65rem; font-size: .85rem; transform-origin: center; transition: transform .15s ease; }
+.sidebar-category-toggle[aria-expanded="true"] .category-arrow { transform: rotate(90deg); }
+.sidebar-project-list { display: flex; flex-direction: column; gap: .4rem; padding-left: 1.15rem; }
+.sidebar-project-list[hidden] { display: none; }
+@media (min-width: 1150px) {
+  :root { --sidebar-width: 380px; }
+  .sidebar { width: calc(var(--sidebar-width) + 44px); }
+  .sidebar-main { width: var(--sidebar-width); flex-shrink: 0; }
+  .sidebar-hidden { transform: translateX(calc(-1 * var(--sidebar-width))); }
+  .main { left: var(--sidebar-width); width: calc(100% - var(--sidebar-width)); }
+  .main-full-width { left: 0; width: 100%; }
 }

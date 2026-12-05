@@ -1,24 +1,25 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
+    <meta charset="utf-8" />
+    <meta name="description" content="Ming Cao’s portfolio: architecture, urban regeneration, and spatial analysis across cities." />
+    <meta name="author" content="Ming Cao" />
+    <meta name="theme-color" content="#A54836" />
+    <meta property="og:title" content="Ming Cao | Portfolio" />
+    <meta property="og:description" content="Architecture, urban regeneration, and spatial analysis by Ming Cao." />
+    <meta property="og:type" content="website" />
     <!-- Viewport setup for responsive design -->
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     
     <!-- Title -->
-    <title>Jie's Portfolio</title>
+    <title>Ming Cao | Portfolio</title>
     <!-- Title icon -->
-    <link rel="icon" href="assets/title-logo.png" type="image/icon type">
+    <link rel="icon" href="assets/m.svg" type="image/svg+xml">
 
     <!-- Google fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
-    
-    <!-- Font Awesome -->
-    <script src="https://kit.fontawesome.com/c4c24742fe.js" crossorigin="anonymous"></script>
-
-    <!-- Google font icons -->
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@48,400,0,0" />
     
     <!-- Leaflet -->
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.3/dist/leaflet.css" integrity="sha256-kLaT2GOSpHechhsozzB+flnD+zUyjE2LlfWPgU04xyI=" crossorigin=""/>
@@ -29,56 +30,30 @@
   </head>
   <body>
     <main class="main" id="main">
-      <section id="map" class="map">
+      <section id="map" class="map" aria-label="Places in Ming’s journey">
       </section>
       <section class="map title-grid" id="title-block">
         <div class="title-main">
-          <div class="title-name">I'm Jie Li</div>
-          <div class="title-slogan">I think, code,<br />and draw urban_</div>
+          <div class="title-name">Hi, I’m Ming.</div>
+          <div class="title-slogan">I map how cities change.</div>
         </div>
       </section>
       <section id="gallery" class="gallery">
-        <section id="technology-group" class="projects-group">
-          <h1 class="projects-group-title">urban technology</h1>
-          <div class="project-blocks-group" id="technology-blocks-group"></div>
-        </section>
-        <section id="design-group" class="projects-group">
-          <h1 class="projects-group-title">planning & design</h1>
-          <div class="project-blocks-group" id="design-blocks-group"></div>
-        </section>
-
-        <section id="about-me-group" class="projects-group">
-          <div style="display: flex; justify-content: space-between">
-            <a title="resume" href="blog-posts/resume.html">
-              <h1 class="projects-group-title">about me</h1>
-            </a>
-            <div style="display: flex; align-items: center; gap: 0.5rem;">
-              <button><a class="button-link" href="../blog-posts/resume.html"><i class="fas fa-eye"></i> view</a></button>
-              <button><a class="button-link" href="../assets/resume.pdf"><i class="fas fa-file-pdf"></i> PDF</a></button>
-            </div>
-          </div>
-          <div class="project-blocks-group" id="design-blocks-group"></div>
-        </section>
-        
+        <div id="home-project-categories"></div>
         <!-- Footers -->
         <footer></footer>
       </section>
     </main>
 
-    <nav class="sidebar" id="sidebar">
+    <nav class="sidebar" id="sidebar" aria-label="Main navigation">
       <!-- Toggle -->
-      <div class="sidebar-toggle" id="sidebar-toggle">
-        <span class="material-symbols-outlined" title="Collapse sidebar">
-          menu_open
-        </span>
-      </div>
+      <button class="sidebar-toggle" id="sidebar-toggle" type="button" aria-label="Collapse sidebar" aria-expanded="true" aria-controls="sidebar-main">
+        <span aria-hidden="true">&#9776;</span>
+      </button>
     </nav>
 
     <!-- Leaflet script -->
     <script src="https://unpkg.com/leaflet@1.9.3/dist/leaflet.js" integrity="sha256-WBkoXOwTeyKclOHuWtc+i2uENFpDZ9YPdf5Hf+D7ewM=" crossorigin=""></script>
-
-    <!-- Papa Parse -->
-    <script src="https://unpkg.com/papaparse@5.3.2/papaparse.min.js"></script>
 
     <!-- Custom JS -->
     <script type="module" src="js/add-project-blocks.js"></script>
@@ -86,3 +61,4 @@
     <script type="module" src="js/sidebar.js"></script>
 
   </body>
+</html>

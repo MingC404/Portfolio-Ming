@@ -1,294 +1,135 @@
-/**
- * First, main section shares viewport width with sidebar on big screens
- * but not so on smaller screens
- */
+﻿import { categories, visibleProjects } from './project-list.js';
+import { htmlToElement } from './util-html-to-el.js';
 
-import { htmlToElement } from "./util-html-to-el.js";
-import { projects } from "./project-list.js";
-
-/**
- * Makes buttons: linking to more info, github, or web app
- * @param {String} mainLink
- * @param {String} githubLink
- * @param {String} appLink
- * @param {String} markdownLink
- * @returns Element
- */
-function createLinkButtons(mainLink, githubLink, appLink, markdownLink) {
-  const mainButton = `<button><a class="button-link" href="${mainLink}"><i class="fas fa-eye"></i> view</a></button>`;
-  const githubButton = githubLink
-    ? `<button><a class="button-link" href="${githubLink}"><i class="fab fa-github"></i> GitHub</a></button>`
-    : ``;
-  const appButton = appLink
-    ? `<button><a class="button-link" href="${appLink}"><i class="fas fa-desktop"></i> product</a></button>`
-    : ``;
-  const markdownButton = markdownLink
-    ? `<button><a class="button-link" href="${markdownLink}"><i class="fab fa-markdown"></i> markdown</a></button>`
-    : ``;
-
-  return htmlToElement(`
-    <div class="project-buttons-group">
-      ${mainButton}
-      ${githubButton}
-      ${appButton}
-      ${markdownButton}
-    </div>
-  `);
+// Retained for existing archived project pages.
+export function createLinkButtons(mainLink, githubLink, appLink, markdownLink) {
+  const links = [[mainLink, 'view'], [githubLink, 'GitHub'], [appLink, 'Product'], [markdownLink, 'Read']];
+  const group = document.createElement('div');
+  group.className = 'project-buttons-group';
+  for (const [href, text] of links) {
+    if (!href) continue;
+    const link = document.createElement('a');
+    link.href = href; link.textContent = text; link.className = 'button-link'; group.append(link);
+  }
+  return group;
 }
 
-let isSmallScreen = false;
-const mainSection = document.querySelector("#main");
-
-function makeMainFullWidth(mainSection) {
-  if (!mainSection.classList.contains("main-full-width")) {
-    mainSection.classList.add("main-full-width");
-  }
+const prefix = new URL('../', import.meta.url).pathname;
+const sidebar = document.querySelector('#sidebar');
+const main = document.querySelector('#main');
+const toggle = document.querySelector('#sidebar-toggle');
+// Older archive pages used a div for this control.
+if (toggle.tagName !== 'BUTTON') { toggle.setAttribute('role', 'button'); toggle.tabIndex = 0; }
+toggle.setAttribute('aria-controls', 'sidebar-main');
+// Use JL's original Material Symbols and its open/closed icon states.
+const toggleToOpenHTML = '<span class="material-symbols-outlined" aria-hidden="true">menu</span>';
+const toggleToCloseHTML = '<span class="material-symbols-outlined" aria-hidden="true">menu_open</span>';
+if (!document.querySelector('link[href*="family=Material+Symbols+Outlined"]')) {
+  const icons = document.createElement('link'); icons.rel = 'stylesheet';
+  icons.href = 'https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@48,400,0,0';
+  document.head.append(icons);
 }
-
-function makeMainNotFullWidth(mainSection) {
-  if (mainSection.classList.contains("main-full-width")) {
-    mainSection.classList.remove("main-full-width");
-  }
-}
-
-/**
- * Then, add function to sidebar toggle
- */
-
-let sidebarIsOpen = true;
-
-const sidebarToggle = document.querySelector("#sidebar-toggle");
-const sidebarSection = document.querySelector("#sidebar");
-
-const toggleToOpenHTML = `<span class="material-symbols-outlined" title="Open sidebar">menu</span>`;
-const toggleToCloseHTML = `<span class="material-symbols-outlined" title="Collapse sidebar">menu_open</span>`;
-
-function closeSidebar(sidebarSection) {
-  if (!sidebarSection.classList.contains("sidebar-hidden")) {
-    sidebarSection.classList.add("sidebar-hidden");
-  }
-  sidebarIsOpen = false;
-
-  // Change toggle icon
-  sidebarToggle.innerHTML = toggleToOpenHTML;
-
-  // Also adjust main full width
-  makeMainFullWidth(mainSection);
-}
-
-function openSidebar(sidebarSection) {
-  if (sidebarSection.classList.contains("sidebar-hidden")) {
-    sidebarSection.classList.remove("sidebar-hidden");
-  }
-  sidebarIsOpen = true;
-  // Change toggle icon
-  sidebarToggle.innerHTML = toggleToCloseHTML;
-
-  // Adjust main full width if on big screen
-  if (!isSmallScreen) {
-    makeMainNotFullWidth(mainSection);
-  }
-}
-
-// Open or close sidebar on toggle click
-sidebarToggle.addEventListener("click", () => {
-  if (sidebarIsOpen) {
-    closeSidebar(sidebarSection);
-  } else {
-    openSidebar(sidebarSection);
-  }
-});
-
-// Adjusts main width and decides whether to hide sidebar on page load
-function adjustLayoutOnLoad(threshold) {
-  const viewportWidth = document.documentElement.clientWidth;
-  if (viewportWidth < threshold) {
-    // If on smaller screen
-    isSmallScreen = true;
-    makeMainFullWidth(mainSection);
-    // Hide sidebar
-    closeSidebar(sidebarSection);
-  }
-}
-
-function adjustLayoutOnResize(threshold) {
-  visualViewport.addEventListener("resize", () => {
-    const currentViewportWidth = document.documentElement.clientWidth;
-    if (currentViewportWidth < threshold) {
-      isSmallScreen = true;
-      makeMainFullWidth(mainSection);
-      // Also close sidebar
-      closeSidebar(sidebarSection);
-    } else {
-      isSmallScreen = false;
-      makeMainNotFullWidth(mainSection);
-      // Open sidebar
-      openSidebar(sidebarSection);
-    }
-  });
-}
-
-const threshold = 1150;
-adjustLayoutOnResize(threshold);
-adjustLayoutOnLoad(threshold);
-
-/**
- * Add html to sidebar
- */
-
-// Initiates sidebar content, having the initial text
-const sidebarContent = htmlToElement(`
+const content = htmlToElement(`
   <div class="sidebar-main" id="sidebar-main">
-    <div class="sidebar-title">
-      Geospatial Data Scientist, Planner, Designer, and Developer
-    </div>
-    <div class="sidebar-menu">
-      <h1 class="sidebar-menu-title">
-        <a class="sidebar-menu-title" href="../">home</a>
-      </h1>
+    <p class="sidebar-title"><span><strong>Urban &amp; Geospatial Analysis</strong><br>Informed by architectural history and experience in urban redevelopment.</span></p>
+    <div class="primary-navigation">
+      <a class="primary-nav-link" href="${prefix}index.html">Home</a>
+      <div id="sidebar-project-groups"></div>
+      <a class="primary-nav-link" href="${prefix}about.html">About</a>
     </div>
   </div>
 `);
-
+// Reuse the original JL category, project-name and inline-expansion components.
 function makeSidebarMenuCollapsible(project) {
-  const sidebarProjectCollapsible = htmlToElement(`
-    <div class="sidebar-menu-collapsible">
-      <div class="project-description small-text">
-        ${project.description}
-      </div>
-    </div>
-  `);
-  // Button links to places
-  const buttons = createLinkButtons(
-    project.mainLink,
-    project.githubLink,
-    project.appLink
-  );
-  sidebarProjectCollapsible.append(buttons);
-  return sidebarProjectCollapsible;
-}
-
-/**
- * Adds menu content on the sidebar
- * @param {String} category to be shown
- * @param {*} dictionary Object from `projects`
- * @returns Element
- */
-function addSidebarMenuGroup(category, dictionary, hrefId) {
-  const subDictionary = dictionary.filter((item) => item.type === category);
-  const sidebarMenuContent = htmlToElement(`
-    <div class="sidebar-menu">
-      <h1 class="sidebar-menu-title">
-        <a class="sidebar-menu-title" href="../index.html#${hrefId}">${category}</a>
-      </h1>
-    </div>
-  `);
-  for (const project of subDictionary) {
-    const sidebarProjectName = htmlToElement(`
-      <div class="sidebar-menu-item">
-        ${project.name}
-      </div>
-    `);
-    const sidebarProjectCollapsible = makeSidebarMenuCollapsible(project);
-    sidebarMenuContent.append(sidebarProjectName);
-    sidebarMenuContent.append(sidebarProjectCollapsible);
+  const panel = document.createElement('div');
+  panel.className = 'sidebar-menu-collapsible';
+  panel.id = 'sidebar-project-' + project.id;
+  panel.hidden = true;
+  if (project.description) {
+    const description = document.createElement('div');
+    description.className = 'project-description small-text';
+    description.textContent = project.description;
+    panel.append(description);
   }
-  return sidebarMenuContent;
-}
-
-// Add content of projects in the two categories
-const techMenuContent = addSidebarMenuGroup(
-  "urban technology",
-  projects,
-  "technology-group"
-);
-sidebarContent.append(techMenuContent);
-
-const designMenuContent = addSidebarMenuGroup(
-  "planning & design",
-  projects,
-  "design-group"
-);
-sidebarContent.append(designMenuContent);
-
-// Add 'about me'
-const aboutMeContent = htmlToElement(`
-  <div class="sidebar-menu">
-    <h1 class="sidebar-menu-title">
-      <a class="sidebar-menu-title" href="../blog-posts/resume.html">about me</a>
-    </h1>
-  </div>
-`);
-sidebarContent.append(aboutMeContent);
-
-// Add contacts
-const contactsContent = htmlToElement(`
-  <div class="contacts-group">
-    <button><a class="button-link" href="https://github.com/Leejere"><i class="fab fa-github"></i> GitHub</a></button>
-    <button><a class="button-link" href="https://www.linkedin.com/in/jielifj/"><i class="fab fa-linkedin"></i> LinkedIn</a></button>
-    <button><a class="button-link" href="mailto: li.jie.urban@gmail.com"><i class="fas fa-envelope"></i> li.jie.urban@gmail.com</a></button>
-  </div>
-`);
-sidebarContent.append(contactsContent);
-
-sidebarSection.prepend(sidebarContent);
-
-/**
- * Deal with collapsibles
- */
-
-function closeAllCollapsibles() {
-  const allCollapsibles = document.querySelectorAll(
-    ".sidebar-menu-collapsible"
-  );
-  for (const collapsible of allCollapsibles) {
-    collapsible.style.display = "none";
-
-    collapsible.previousElementSibling.classList.remove(
-      "sidebar-menu-item-selected"
-    );
+  const metadata = [...(project.tags || []), project.format, project.role].filter(Boolean);
+  if (metadata.length) {
+    const meta = document.createElement('div'); meta.className = 'small-text';
+    meta.textContent = metadata.join(' | '); panel.append(meta);
   }
+  if (project.mainLink || project.githubLink || project.appLink || project.markdownLink) {
+    panel.append(createLinkButtons(project.mainLink, project.githubLink, project.appLink, project.markdownLink));
+  }
+  return panel;
 }
-
-const collapsibleTitlesEls = document.querySelectorAll(".sidebar-menu-item");
-// Add event listners to each collapsible set
-for (const collapisbleTitleEl of collapsibleTitlesEls) {
-  collapisbleTitleEl.isOpen = false;
-
-  const collapsibleEl = collapisbleTitleEl.nextElementSibling;
-  collapisbleTitleEl.addEventListener("click", () => {
-    // Close all collapsibles no matter what
-    closeAllCollapsibles();
-    // Open this one if currently not open, and make font bigger
-    if (collapisbleTitleEl.isOpen === false) {
-      collapsibleEl.style.display = "flex";
-      collapisbleTitleEl.isOpen = true;
-      collapisbleTitleEl.classList.add("sidebar-menu-item-selected");
-    } else {
-      collapisbleTitleEl.isOpen = false;
-    }
+function addSidebarMenuGroup(category) {
+  const group = document.createElement('section');
+  group.className = 'sidebar-menu';
+  const heading = document.createElement('h2'); heading.className = 'sidebar-menu-title';
+  const categoryToggle = document.createElement('button');
+  categoryToggle.type = 'button'; categoryToggle.className = 'sidebar-category-toggle';
+  const initiallyExpanded = category.id === 'urban-spatial-analytics';
+  categoryToggle.setAttribute('aria-expanded', String(initiallyExpanded));
+  categoryToggle.setAttribute('aria-controls', 'sidebar-category-' + category.id);
+  const arrow = document.createElement('span'); arrow.className = 'category-arrow';
+  arrow.setAttribute('aria-hidden', 'true'); arrow.textContent = '\u25b8';
+  const label = document.createElement('span'); label.textContent = category.name;
+  categoryToggle.append(arrow, label); heading.append(categoryToggle); group.append(heading);
+  const list = document.createElement('div'); list.className = 'sidebar-project-list';
+  list.id = 'sidebar-category-' + category.id; list.hidden = !initiallyExpanded;
+  categoryToggle.addEventListener('click', () => {
+    const expand = categoryToggle.getAttribute('aria-expanded') !== 'true';
+    categoryToggle.setAttribute('aria-expanded', String(expand)); list.hidden = !expand;
   });
+  group.append(list);
+  for (const project of visibleProjects.filter(item => item.category === category.id)) {
+    const name = document.createElement('button'); name.type = 'button';
+    name.className = 'sidebar-menu-item'; name.textContent = project.name;
+    name.setAttribute('aria-expanded', 'false');
+    name.setAttribute('aria-controls', 'sidebar-project-' + project.id);
+    const panel = makeSidebarMenuCollapsible(project);
+    name.addEventListener('click', () => {
+      const expand = name.getAttribute('aria-expanded') !== 'true';
+      // As in JL, opening a project closes the previously open description.
+      content.querySelectorAll('.sidebar-menu-item').forEach(item => {
+        item.setAttribute('aria-expanded', 'false'); item.classList.remove('sidebar-menu-item-selected');
+        item.nextElementSibling.hidden = true;
+      });
+      name.setAttribute('aria-expanded', String(expand));
+      name.classList.toggle('sidebar-menu-item-selected', expand); panel.hidden = !expand;
+    });
+    list.append(name, panel);
+  }
+  return group;
 }
-
-// Close sidebar when clicked on title links
-const sidebarGroupTitlesEls = document.querySelectorAll(".sidebar-menu-title");
-
-for (const sidebarGroupTitle of sidebarGroupTitlesEls) {
-  sidebarGroupTitle.addEventListener("click", () => {
-    if (isSmallScreen) {
-      closeSidebar(sidebarSection);
-    }
-  });
+const projectGroups = content.querySelector('#sidebar-project-groups');
+categories.forEach(category => projectGroups.append(addSidebarMenuGroup(category)));
+sidebar.prepend(content);
+const smallScreen = window.matchMedia('(max-width: 1149px)');
+let open = !smallScreen.matches;
+function setOpen(value) {
+  open = value;
+  toggle.innerHTML = open ? toggleToCloseHTML : toggleToOpenHTML;
+  sidebar.classList.toggle('sidebar-hidden', !open);
+  main.classList.toggle('main-full-width', smallScreen.matches || !open);
+  content.inert = !open;
+  toggle.setAttribute('aria-expanded', String(open));
+  toggle.setAttribute('aria-label', open ? 'Collapse sidebar' : 'Open sidebar');
 }
-
-/**
- * Add footer
- */
-
-const footer = document.querySelector("footer");
-footer.innerHTML = `
-  <span>website by Jie Li</span>
-  <span>@Philadelphia, 2023</span>
-`;
-
-export { createLinkButtons };
+toggle.addEventListener('click', () => setOpen(!open));
+if (toggle.tagName !== 'BUTTON') toggle.addEventListener('keydown', event => {
+  if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); setOpen(!open); }
+});
+smallScreen.addEventListener('change', () => setOpen(!smallScreen.matches));
+setOpen(open);
+content.querySelectorAll('a').forEach(link => {
+  const target = new URL(link.href);
+  if (target.pathname === location.pathname && (!target.hash || target.hash === location.hash)) link.setAttribute('aria-current', 'page');
+  link.addEventListener('click', () => { if (smallScreen.matches) setOpen(false); });
+});
+const footer = document.querySelector('footer');
+if (footer) {
+  // Archived JL case studies retain their original attribution.
+  if (location.pathname.startsWith(prefix + 'blog-posts/')) {
+    footer.innerHTML = '<span>website by Jie Li</span><span>@Philadelphia, 2023</span>';
+  } else footer.textContent = 'Ming Cao';
+}
