@@ -15,8 +15,14 @@ export const projects = [
   { id: '30daymapchallenge', category: categories[1].id, name: '30DayMapChallenge', mainLink: 'https://mingc404.github.io/30DayMapChallenge/', titleImageLink: 'assets/thumbnails/30daymapchallenge-mosaic.jpg', description: 'A gallery of maps from the 30DayMapChallenge.', status: 'published' },
   { id: 'nj-trip-planner', category: categories[1].id, name: 'New Jersey Trip Planner', description: 'A trip planning project for New Jersey.' },
   { id: 'eurosat', category: categories[1].id, name: 'EuroSAT Land Cover Classification', status: 'deferred' },
-  { id: 'station-market', category: categories[2].id, name: 'Station and Market Design', description: 'An architectural design project for a station and market.', originalTitle: '车站市场设计', needs: ['Confirm formal English title'] },
-  { id: 'residential', category: categories[2].id, name: 'Residential Design', description: 'A residential architecture design project.', originalTitle: '住宅设计', needs: ['Confirm formal English title'] },
+  { id: 'station-market', category: categories[2].id, name: 'Crab Field Transit Hub', description: 'An architectural design project for a station and market.', originalTitle: '蟹田车站' },
+  {
+    id: 'residential', category: categories[2].id, name: 'Courtyard Housing', originalTitle: '曲水别院',
+    description: 'Courtyard housing on an island in the Yangtze, inspired by traditional homes south of the lower Yangtze.',
+    mainLink: new URL('../blog-posts/courtyard-housing.html', import.meta.url).href,
+    titleImageLink: new URL('../assets/thumbnails/courtyard-housing.png', import.meta.url).href,
+    status: 'published',
+  },
   {
     id: 'budd', category: categories[2].id, name: 'Budd Works Adaptive Reuse',
     location: 'Philadelphia, PA', tags: ['Real Estate Development'],

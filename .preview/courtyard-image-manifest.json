@@ -1,0 +1,139 @@
+{
+  "original_sha256": {
+    "courtyard-clusters.png": "13dc89615b44404ee5bbeac2ea68f1b95fff787b5126766335fa8af7a93d067c",
+    "unit-types-AB.png": "55ab10ae1e88fe03d1f62b1ded77b8c7f2ed817f9c2e8d27858fef8fad34876f",
+    "unit-types-C.png": "70f0b0bd7e4c0af4aa76bf2da70e437b0f4e7ddef171705d66b6a5afbaf5faa3",
+    "site-plan1.png.pdf": "cd540df8beca72f0304714b6c6959fce623e36bb16e4dbab2607e912327aa1e9",
+    "title-img.png.pdf": "b9393cc77f90edfb56ac7aef897f8cae6176d2981ea937dbf0a1da25404cea85",
+    "unit-types-AB.pdf": "23fd3767cb56d5d99a83ed8d4bb371b0251d05991e8699ed9686eeb2bb34ec91"
+  },
+  "outputs": [
+    {
+      "file": "title-img-web.png",
+      "source": "title-img.png.pdf",
+      "crop_in_1200px_preview": null,
+      "width": 2800,
+      "height": 1449
+    },
+    {
+      "file": "site-strategy-web.png",
+      "source": "site-plan1.png.pdf",
+      "crop_in_1200px_preview": [
+        35,
+        140,
+        445,
+        351
+      ],
+      "width": 2397,
+      "height": 1233
+    },
+    {
+      "file": "ventilation-strategy-web.png",
+      "source": "site-plan1.png.pdf",
+      "crop_in_1200px_preview": [
+        37,
+        33,
+        445,
+        122
+      ],
+      "width": 2386,
+      "height": 520
+    },
+    {
+      "file": "cluster-a-web.png",
+      "source": "courtyard-clusters.png",
+      "crop_in_1200px_preview": [
+        72,
+        44,
+        430,
+        435
+      ],
+      "width": 2093,
+      "height": 2286
+    },
+    {
+      "file": "cluster-b-web.png",
+      "source": "courtyard-clusters.png",
+      "crop_in_1200px_preview": [
+        33,
+        446,
+        430,
+        768
+      ],
+      "width": 2321,
+      "height": 1882
+    },
+    {
+      "file": "cluster-c-web.png",
+      "source": "courtyard-clusters.png",
+      "crop_in_1200px_preview": [
+        725,
+        48,
+        1184,
+        437
+      ],
+      "width": 2683,
+      "height": 2274
+    },
+    {
+      "file": "courtyard-view-web.png",
+      "source": "courtyard-clusters.png",
+      "crop_in_1200px_preview": [
+        728,
+        450,
+        1170,
+        748
+      ],
+      "width": 2585,
+      "height": 1742
+    },
+    {
+      "file": "unit-types-a-web.png",
+      "source": "unit-types-AB.png",
+      "crop_in_1200px_preview": [
+        32,
+        10,
+        611,
+        635
+      ],
+      "width": 2800,
+      "height": 3022
+    },
+    {
+      "file": "unit-types-b-web.png",
+      "source": "unit-types-AB.png",
+      "crop_in_1200px_preview": [
+        630,
+        10,
+        1192,
+        635
+      ],
+      "width": 2800,
+      "height": 3114
+    },
+    {
+      "file": "unit-types-c1-web.png",
+      "source": "unit-types-C.png",
+      "crop_in_1200px_preview": [
+        45,
+        11,
+        619,
+        638
+      ],
+      "width": 2800,
+      "height": 3059
+    },
+    {
+      "file": "unit-types-c2-web.png",
+      "source": "unit-types-C.png",
+      "crop_in_1200px_preview": [
+        634,
+        11,
+        1191,
+        638
+      ],
+      "width": 2800,
+      "height": 3152
+    }
+  ]
+}

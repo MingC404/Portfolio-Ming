@@ -2,6 +2,7 @@
 
 function projectElement(project) {
   const isBuddHomeCard = project.id === 'budd' && document.querySelector('#home-project-categories');
+  const hasLinkedHomeCard = ['budd', 'residential'].includes(project.id) && project.mainLink && document.querySelector('#home-project-categories');
   const article = document.createElement('article');
   article.className = 'project-block';
   article.dataset.project = project.id;
@@ -9,7 +10,7 @@ function projectElement(project) {
     const image = document.createElement('img');
     image.className = 'project-thumbnail'; image.src = project.titleImageLink;
     image.alt = project.name; image.loading = 'lazy';
-    if (isBuddHomeCard) {
+    if (hasLinkedHomeCard) {
       const coverLink = document.createElement('a');
       coverLink.href = project.mainLink; coverLink.append(image); article.append(coverLink);
     } else article.append(image);
@@ -20,7 +21,7 @@ function projectElement(project) {
   }
   const title = document.createElement('h3');
   title.className = 'project-title'; title.textContent = project.name; article.append(title);
-  if (isBuddHomeCard) {
+  if (hasLinkedHomeCard) {
     const titleLink = document.createElement('a');
     titleLink.href = project.mainLink; titleLink.textContent = project.name; title.replaceChildren(titleLink);
   }
