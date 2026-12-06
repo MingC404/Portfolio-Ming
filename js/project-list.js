@@ -18,7 +18,7 @@ export const projects = [
   { id: 'station-market', category: categories[2].id, name: 'Crab Field Transit Hub', description: 'An architectural design project for a station and market.', originalTitle: '蟹田车站' },
   {
     id: 'residential', category: categories[2].id, name: 'Courtyard Housing', originalTitle: '曲水别院',
-    description: 'Courtyard housing on an island in the Yangtze, inspired by traditional homes south of the lower Yangtze.',
+    description: 'A courtyard housing plan for an island in the Yangtze River in Nanjing, drawing on traditional homes of the lower Yangtze and informed by thermal performance, daylight, and ventilation studies.',
     mainLink: new URL('../blog-posts/courtyard-housing.html', import.meta.url).href,
     titleImageLink: new URL('../assets/thumbnails/courtyard-housing.png', import.meta.url).href,
     status: 'published',
@@ -31,7 +31,7 @@ export const projects = [
     role: 'Tenant and market analysis, with contributions to marketing and leasing',
     description: 'A team proposal to adapt a former industrial facility in Philadelphia for biomanufacturing, life sciences labs, and neighborhood retail.',
     mainLink: new URL('../blog-posts/budd-works-adaptive-reuse.html', import.meta.url).href,
-    titleImageLink: new URL('../assets/projects/Budd Works Adaptive Reuse/title-img.png', import.meta.url).href,
+    titleImageLink: new URL('../assets/thumbnails/budd-works-adaptive-reuse-cover.webp', import.meta.url).href,
     status: 'published',
   },
   { id: 'literature-museum', category: categories[2].id, name: '文学馆', description: '' },

@@ -324,6 +324,7 @@ footer { color: var(--text-gray); height: 6rem; }
 #home-project-categories .project-blocks-group, #project-categories .project-blocks-group { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.25rem 2rem; }
 #home-project-categories .project-block, #project-categories .project-block { width: auto; min-width: 0; padding: 0; gap: .5rem; }
 .project-block .project-thumbnail { display: block; flex-shrink: 0; width: 100%; aspect-ratio: 3 / 2; object-fit: contain; margin-bottom: .25rem; background: #F0E7DD; border: 1px solid var(--hero-faded); border-radius: .65rem; }
+#home-project-categories .project-block img.project-thumbnail { object-fit: cover; }
 .project-block .project-title { margin: 0; font-size: .95rem; font-weight: 700; line-height: 1.45; overflow-wrap: anywhere; }
 .project-block p { margin: 0; line-height: 1.65; }
 .project-block .project-view { align-self: flex-start; font-size: .8rem; }

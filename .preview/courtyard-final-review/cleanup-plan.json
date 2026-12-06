@@ -1,0 +1,1205 @@
+{
+  "beforeAssetBytes": 175851189,
+  "beforeAssetCount": 61,
+  "published": [
+    "title-img.webp",
+    "site-analysis-roads.webp",
+    "site-analysis-context.webp",
+    "site-strategy.webp",
+    "design-strategy.webp",
+    "households-a.webp",
+    "households-b.webp",
+    "households-c.webp",
+    "ventilation-strategy.webp",
+    "unit-types-a.webp",
+    "unit-types-b.webp",
+    "unit-types-c1.webp",
+    "unit-types-c2.webp",
+    "cluster-a.webp",
+    "cluster-b.webp",
+    "cluster-c.webp",
+    "courtyard-view.webp"
+  ],
+  "sources": [
+    "courtyard-clusters.png",
+    "site-analysis.png",
+    "site-analysis1.png",
+    "site-plan1.png.pdf",
+    "title-img.png.pdf",
+    "unit-types-AB.pdf",
+    "unit-types-AB.png",
+    "unit-types-C.png"
+  ],
+  "assetDeletes": [
+    {
+      "path": "assets/projects/courtyard-housing/.gitkeep",
+      "bytes": 1
+    },
+    {
+      "path": "assets/projects/courtyard-housing/cluster-a-clear.webp",
+      "bytes": 480194
+    },
+    {
+      "path": "assets/projects/courtyard-housing/cluster-a-web.png",
+      "bytes": 881369
+    },
+    {
+      "path": "assets/projects/courtyard-housing/cluster-a-web.webp",
+      "bytes": 468720
+    },
+    {
+      "path": "assets/projects/courtyard-housing/cluster-b-clear.webp",
+      "bytes": 724584
+    },
+    {
+      "path": "assets/projects/courtyard-housing/cluster-b-web.png",
+      "bytes": 1287512
+    },
+    {
+      "path": "assets/projects/courtyard-housing/cluster-b-web.webp",
+      "bytes": 712818
+    },
+    {
+      "path": "assets/projects/courtyard-housing/cluster-c-clear.webp",
+      "bytes": 833880
+    },
+    {
+      "path": "assets/projects/courtyard-housing/cluster-c-web.png",
+      "bytes": 1472002
+    },
+    {
+      "path": "assets/projects/courtyard-housing/cluster-c-web.webp",
+      "bytes": 814926
+    },
+    {
+      "path": "assets/projects/courtyard-housing/courtyard-view-web.png",
+      "bytes": 7197102
+    },
+    {
+      "path": "assets/projects/courtyard-housing/courtyard-view-web.webp",
+      "bytes": 1335272
+    },
+    {
+      "path": "assets/projects/courtyard-housing/design-strategy-alpha.webp",
+      "bytes": 673004
+    },
+    {
+      "path": "assets/projects/courtyard-housing/design-strategy-clear.webp",
+      "bytes": 658866
+    },
+    {
+      "path": "assets/projects/courtyard-housing/households-a-clear.webp",
+      "bytes": 27326
+    },
+    {
+      "path": "assets/projects/courtyard-housing/households-a-diagram-alpha.webp",
+      "bytes": 18094
+    },
+    {
+      "path": "assets/projects/courtyard-housing/households-a-web.webp",
+      "bytes": 27402
+    },
+    {
+      "path": "assets/projects/courtyard-housing/households-b-clear.webp",
+      "bytes": 25676
+    },
+    {
+      "path": "assets/projects/courtyard-housing/households-b-diagram-alpha.webp",
+      "bytes": 17036
+    },
+    {
+      "path": "assets/projects/courtyard-housing/households-b-web.webp",
+      "bytes": 25530
+    },
+    {
+      "path": "assets/projects/courtyard-housing/households-c-clear.webp",
+      "bytes": 43826
+    },
+    {
+      "path": "assets/projects/courtyard-housing/households-c-diagram-alpha.webp",
+      "bytes": 34256
+    },
+    {
+      "path": "assets/projects/courtyard-housing/households-c-web.webp",
+      "bytes": 41960
+    },
+    {
+      "path": "assets/projects/courtyard-housing/site-analysis-context-group.webp",
+      "bytes": 166690
+    },
+    {
+      "path": "assets/projects/courtyard-housing/site-analysis-roads-group.webp",
+      "bytes": 212194
+    },
+    {
+      "path": "assets/projects/courtyard-housing/site-analysis-web.webp",
+      "bytes": 641228
+    },
+    {
+      "path": "assets/projects/courtyard-housing/site-context-detail.webp",
+      "bytes": 160298
+    },
+    {
+      "path": "assets/projects/courtyard-housing/site-daylight-detail.webp",
+      "bytes": 132430
+    },
+    {
+      "path": "assets/projects/courtyard-housing/site-strategy-clear.webp",
+      "bytes": 108168
+    },
+    {
+      "path": "assets/projects/courtyard-housing/site-strategy-web.png",
+      "bytes": 214262
+    },
+    {
+      "path": "assets/projects/courtyard-housing/site-strategy-web.webp",
+      "bytes": 109286
+    },
+    {
+      "path": "assets/projects/courtyard-housing/title-img-web.png",
+      "bytes": 5097415
+    },
+    {
+      "path": "assets/projects/courtyard-housing/title-img-web.webp",
+      "bytes": 903576
+    },
+    {
+      "path": "assets/projects/courtyard-housing/unit-types-a-alpha.webp",
+      "bytes": 2821868
+    },
+    {
+      "path": "assets/projects/courtyard-housing/unit-types-a-clear.webp",
+      "bytes": 2817120
+    },
+    {
+      "path": "assets/projects/courtyard-housing/unit-types-a-web.png",
+      "bytes": 4084659
+    },
+    {
+      "path": "assets/projects/courtyard-housing/unit-types-a-web.webp",
+      "bytes": 2744778
+    },
+    {
+      "path": "assets/projects/courtyard-housing/unit-types-b-alpha.webp",
+      "bytes": 3985544
+    },
+    {
+      "path": "assets/projects/courtyard-housing/unit-types-b-clear.webp",
+      "bytes": 3978668
+    },
+    {
+      "path": "assets/projects/courtyard-housing/unit-types-b-web.png",
+      "bytes": 5904989
+    },
+    {
+      "path": "assets/projects/courtyard-housing/unit-types-b-web.webp",
+      "bytes": 3837066
+    },
+    {
+      "path": "assets/projects/courtyard-housing/unit-types-c1-alpha.webp",
+      "bytes": 2856432
+    },
+    {
+      "path": "assets/projects/courtyard-housing/unit-types-c1-clear.webp",
+      "bytes": 2839918
+    },
+    {
+      "path": "assets/projects/courtyard-housing/unit-types-c1-web.png",
+      "bytes": 4193467
+    },
+    {
+      "path": "assets/projects/courtyard-housing/unit-types-c1-web.webp",
+      "bytes": 2755128
+    },
+    {
+      "path": "assets/projects/courtyard-housing/unit-types-c2-alpha.webp",
+      "bytes": 2673122
+    },
+    {
+      "path": "assets/projects/courtyard-housing/unit-types-c2-clear.webp",
+      "bytes": 2662464
+    },
+    {
+      "path": "assets/projects/courtyard-housing/unit-types-c2-web.png",
+      "bytes": 3838814
+    },
+    {
+      "path": "assets/projects/courtyard-housing/unit-types-c2-web.webp",
+      "bytes": 2588748
+    },
+    {
+      "path": "assets/projects/courtyard-housing/ventilation-strategy-clear.webp",
+      "bytes": 37508
+    },
+    {
+      "path": "assets/projects/courtyard-housing/ventilation-strategy-web.png",
+      "bytes": 81427
+    },
+    {
+      "path": "assets/projects/courtyard-housing/ventilation-strategy-web.webp",
+      "bytes": 37806
+    }
+  ],
+  "temporaryDeletes": [
+    {
+      "path": ".preview/a-callout.png",
+      "bytes": 125487
+    },
+    {
+      "path": ".preview/audit-courtyard-v3.cjs",
+      "bytes": 1729
+    },
+    {
+      "path": ".preview/b-callout.png",
+      "bytes": 157348
+    },
+    {
+      "path": ".preview/b-header.png",
+      "bytes": 234494
+    },
+    {
+      "path": ".preview/build-audit-courtyard-v3.cjs",
+      "bytes": 939
+    },
+    {
+      "path": ".preview/build-courtyard-v2-check.cjs",
+      "bytes": 4344
+    },
+    {
+      "path": ".preview/build-courtyard-v3-check.cjs",
+      "bytes": 4788
+    },
+    {
+      "path": ".preview/build-courtyard-v4-check.cjs",
+      "bytes": 5906
+    },
+    {
+      "path": ".preview/c-header.png",
+      "bytes": 323442
+    },
+    {
+      "path": ".preview/c2-original-header-grid.png",
+      "bytes": 410962
+    },
+    {
+      "path": ".preview/check-courtyard-sources-v2.cjs",
+      "bytes": 934
+    },
+    {
+      "path": ".preview/clear-courtyard-v3-refined.py",
+      "bytes": 7323
+    },
+    {
+      "path": ".preview/clear-courtyard-v3.py",
+      "bytes": 5667
+    },
+    {
+      "path": ".preview/compare-courtyard-originals.py",
+      "bytes": 1423
+    },
+    {
+      "path": ".preview/courtyard-ab-labels.png",
+      "bytes": 265430
+    },
+    {
+      "path": ".preview/courtyard-analysis-v2-1536.png",
+      "bytes": 316367
+    },
+    {
+      "path": ".preview/courtyard-analysis-v2-1920.png",
+      "bytes": 332690
+    },
+    {
+      "path": ".preview/courtyard-analysis-v2-390.png",
+      "bytes": 171269
+    },
+    {
+      "path": ".preview/courtyard-banner-info-v2-1536.png",
+      "bytes": 900105
+    },
+    {
+      "path": ".preview/courtyard-banner-info-v2-1920.png",
+      "bytes": 1483376
+    },
+    {
+      "path": ".preview/courtyard-banner-info-v2-390.png",
+      "bytes": 185830
+    },
+    {
+      "path": ".preview/courtyard-c-labels.png",
+      "bytes": 356713
+    },
+    {
+      "path": ".preview/courtyard-card-v2-1536.png",
+      "bytes": 106566
+    },
+    {
+      "path": ".preview/courtyard-card-v2-1920.png",
+      "bytes": 109266
+    },
+    {
+      "path": ".preview/courtyard-card-v2-390.png",
+      "bytes": 102394
+    },
+    {
+      "path": ".preview/courtyard-clusters-coordinates.jpg",
+      "bytes": 361478
+    },
+    {
+      "path": ".preview/courtyard-compression-report.json",
+      "bytes": 2747
+    },
+    {
+      "path": ".preview/courtyard-coordinate-grid.py",
+      "bytes": 672
+    },
+    {
+      "path": ".preview/courtyard-detail-head-1536.png",
+      "bytes": 1050601
+    },
+    {
+      "path": ".preview/courtyard-detail-head-390.png",
+      "bytes": 191134
+    },
+    {
+      "path": ".preview/courtyard-detail-housing-clusters-1536.png",
+      "bytes": 219111
+    },
+    {
+      "path": ".preview/courtyard-detail-housing-clusters-390.png",
+      "bytes": 117404
+    },
+    {
+      "path": ".preview/courtyard-detail-site-planning-1536.png",
+      "bytes": 156777
+    },
+    {
+      "path": ".preview/courtyard-detail-site-planning-390.png",
+      "bytes": 82196
+    },
+    {
+      "path": ".preview/courtyard-detail-unit-types-1536.png",
+      "bytes": 459433
+    },
+    {
+      "path": ".preview/courtyard-detail-unit-types-390.png",
+      "bytes": 218441
+    },
+    {
+      "path": ".preview/courtyard-extracted-site-plan1.png.jpeg",
+      "bytes": 13806831
+    },
+    {
+      "path": ".preview/courtyard-extracted-title-img.png.jpx",
+      "bytes": 2176768
+    },
+    {
+      "path": ".preview/courtyard-final-cluster-a-web.jpg",
+      "bytes": 170822
+    },
+    {
+      "path": ".preview/courtyard-final-cluster-b-web.jpg",
+      "bytes": 196762
+    },
+    {
+      "path": ".preview/courtyard-final-cluster-c-web.jpg",
+      "bytes": 153092
+    },
+    {
+      "path": ".preview/courtyard-final-courtyard-view-web.jpg",
+      "bytes": 305514
+    },
+    {
+      "path": ".preview/courtyard-final-site-strategy-web.jpg",
+      "bytes": 87673
+    },
+    {
+      "path": ".preview/courtyard-final-title-img-web.jpg",
+      "bytes": 175264
+    },
+    {
+      "path": ".preview/courtyard-final-unit-types-a-web.jpg",
+      "bytes": 199071
+    },
+    {
+      "path": ".preview/courtyard-final-unit-types-b-web.jpg",
+      "bytes": 239016
+    },
+    {
+      "path": ".preview/courtyard-final-unit-types-c1-web.jpg",
+      "bytes": 200109
+    },
+    {
+      "path": ".preview/courtyard-final-unit-types-c2-web.jpg",
+      "bytes": 200545
+    },
+    {
+      "path": ".preview/courtyard-final-ventilation-strategy-web.jpg",
+      "bytes": 30286
+    },
+    {
+      "path": ".preview/courtyard-home-card-1536.png",
+      "bytes": 100689
+    },
+    {
+      "path": ".preview/courtyard-home-card-390.png",
+      "bytes": 96325
+    },
+    {
+      "path": ".preview/courtyard-image-dimensions.py",
+      "bytes": 575
+    },
+    {
+      "path": ".preview/courtyard-image-manifest.json",
+      "bytes": 3168
+    },
+    {
+      "path": ".preview/courtyard-info-v2-1536.png",
+      "bytes": 207737
+    },
+    {
+      "path": ".preview/courtyard-info-v2-1920.png",
+      "bytes": 217309
+    },
+    {
+      "path": ".preview/courtyard-info-v2-390.png",
+      "bytes": 92954
+    },
+    {
+      "path": ".preview/courtyard-metric-source.png",
+      "bytes": 186046
+    },
+    {
+      "path": ".preview/courtyard-pdf-site-plan1.png-0.png",
+      "bytes": 1701695
+    },
+    {
+      "path": ".preview/courtyard-pdf-title-img.png-0.png",
+      "bytes": 1791767
+    },
+    {
+      "path": ".preview/courtyard-pdf-unit-types-AB-0.png",
+      "bytes": 863097
+    },
+    {
+      "path": ".preview/courtyard-population-source.png",
+      "bytes": 163666
+    },
+    {
+      "path": ".preview/courtyard-processing-log.json",
+      "bytes": 4596
+    },
+    {
+      "path": ".preview/courtyard-site-analysis-final.jpg",
+      "bytes": 127755
+    },
+    {
+      "path": ".preview/courtyard-site-analysis-source.png",
+      "bytes": 584086
+    },
+    {
+      "path": ".preview/courtyard-site-metrics-v2-1536.png",
+      "bytes": 161176
+    },
+    {
+      "path": ".preview/courtyard-site-metrics-v2-1920.png",
+      "bytes": 163304
+    },
+    {
+      "path": ".preview/courtyard-site-metrics-v2-390.png",
+      "bytes": 89038
+    },
+    {
+      "path": ".preview/courtyard-source-courtyard-clusters.jpg",
+      "bytes": 218648
+    },
+    {
+      "path": ".preview/courtyard-source-unit-types-AB.jpg",
+      "bytes": 176276
+    },
+    {
+      "path": ".preview/courtyard-source-unit-types-C.jpg",
+      "bytes": 171369
+    },
+    {
+      "path": ".preview/courtyard-strategy-labels.png",
+      "bytes": 201773
+    },
+    {
+      "path": ".preview/courtyard-unit-types-v2-1536.png",
+      "bytes": 358196
+    },
+    {
+      "path": ".preview/courtyard-unit-types-v2-1920.png",
+      "bytes": 371859
+    },
+    {
+      "path": ".preview/courtyard-unit-types-v2-390.png",
+      "bytes": 126812
+    },
+    {
+      "path": ".preview/courtyard-v3-1536-00-site-context-detail.png",
+      "bytes": 36058
+    },
+    {
+      "path": ".preview/courtyard-v3-1536-01-site-daylight-detail.png",
+      "bytes": 50308
+    },
+    {
+      "path": ".preview/courtyard-v3-1536-02-site-strategy-clear.png",
+      "bytes": 50582
+    },
+    {
+      "path": ".preview/courtyard-v3-1536-03-design-strategy-clear.png",
+      "bytes": 178528
+    },
+    {
+      "path": ".preview/courtyard-v3-1536-04-households-a-clear.png",
+      "bytes": 15776
+    },
+    {
+      "path": ".preview/courtyard-v3-1536-05-households-b-clear.png",
+      "bytes": 17133
+    },
+    {
+      "path": ".preview/courtyard-v3-1536-06-households-c-clear.png",
+      "bytes": 12732
+    },
+    {
+      "path": ".preview/courtyard-v3-1536-07-ventilation-strategy-clear.png",
+      "bytes": 20644
+    },
+    {
+      "path": ".preview/courtyard-v3-1536-08-unit-types-a-clear.png",
+      "bytes": 401652
+    },
+    {
+      "path": ".preview/courtyard-v3-1536-09-unit-types-b-clear.png",
+      "bytes": 493793
+    },
+    {
+      "path": ".preview/courtyard-v3-1536-10-unit-types-c1-clear.png",
+      "bytes": 392852
+    },
+    {
+      "path": ".preview/courtyard-v3-1536-11-unit-types-c2-clear.png",
+      "bytes": 376541
+    },
+    {
+      "path": ".preview/courtyard-v3-1536-12-cluster-a-clear.png",
+      "bytes": 190049
+    },
+    {
+      "path": ".preview/courtyard-v3-1536-13-cluster-b-clear.png",
+      "bytes": 196315
+    },
+    {
+      "path": ".preview/courtyard-v3-1536-14-cluster-c-clear.png",
+      "bytes": 167134
+    },
+    {
+      "path": ".preview/courtyard-v3-1536-15-courtyard-view-web.png",
+      "bytes": 655696
+    },
+    {
+      "path": ".preview/courtyard-v3-390-00-site-context-detail.png",
+      "bytes": 36073
+    },
+    {
+      "path": ".preview/courtyard-v3-390-01-site-daylight-detail.png",
+      "bytes": 50336
+    },
+    {
+      "path": ".preview/courtyard-v3-390-02-site-strategy-clear.png",
+      "bytes": 29426
+    },
+    {
+      "path": ".preview/courtyard-v3-390-03-design-strategy-clear.png",
+      "bytes": 138991
+    },
+    {
+      "path": ".preview/courtyard-v3-390-04-households-a-clear.png",
+      "bytes": 16107
+    },
+    {
+      "path": ".preview/courtyard-v3-390-05-households-b-clear.png",
+      "bytes": 16370
+    },
+    {
+      "path": ".preview/courtyard-v3-390-06-households-c-clear.png",
+      "bytes": 12417
+    },
+    {
+      "path": ".preview/courtyard-v3-390-07-ventilation-strategy-clear.png",
+      "bytes": 16389
+    },
+    {
+      "path": ".preview/courtyard-v3-390-08-unit-types-a-clear.png",
+      "bytes": 101200
+    },
+    {
+      "path": ".preview/courtyard-v3-390-09-unit-types-b-clear.png",
+      "bytes": 118758
+    },
+    {
+      "path": ".preview/courtyard-v3-390-10-unit-types-c1-clear.png",
+      "bytes": 100613
+    },
+    {
+      "path": ".preview/courtyard-v3-390-11-unit-types-c2-clear.png",
+      "bytes": 96212
+    },
+    {
+      "path": ".preview/courtyard-v3-390-12-cluster-a-clear.png",
+      "bytes": 67855
+    },
+    {
+      "path": ".preview/courtyard-v3-390-13-cluster-b-clear.png",
+      "bytes": 64283
+    },
+    {
+      "path": ".preview/courtyard-v3-390-14-cluster-c-clear.png",
+      "bytes": 58557
+    },
+    {
+      "path": ".preview/courtyard-v3-390-15-courtyard-view-web.png",
+      "bytes": 161723
+    },
+    {
+      "path": ".preview/courtyard-v3-browser-audit.json",
+      "bytes": 9904
+    },
+    {
+      "path": ".preview/courtyard-v3-clear-assets.json",
+      "bytes": 2740
+    },
+    {
+      "path": ".preview/courtyard-v3-design-start-1536.png",
+      "bytes": 211550
+    },
+    {
+      "path": ".preview/courtyard-v3-design-start-390.png",
+      "bytes": 131386
+    },
+    {
+      "path": ".preview/courtyard-v3-final-assets.json",
+      "bytes": 3987
+    },
+    {
+      "path": ".preview/courtyard-v3-households-1536.png",
+      "bytes": 45425
+    },
+    {
+      "path": ".preview/courtyard-v3-households-390.png",
+      "bytes": 49019
+    },
+    {
+      "path": ".preview/courtyard-v3-original-loaded-assets.json",
+      "bytes": 2345
+    },
+    {
+      "path": ".preview/courtyard-v3-page-review-housing-clusters.jpg",
+      "bytes": 344445
+    },
+    {
+      "path": ".preview/courtyard-v3-page-review-unit-design.jpg",
+      "bytes": 353148
+    },
+    {
+      "path": ".preview/courtyard-v3-site-analysis-1536.png",
+      "bytes": 105178
+    },
+    {
+      "path": ".preview/courtyard-v3-site-analysis-390.png",
+      "bytes": 99066
+    },
+    {
+      "path": ".preview/courtyard-v4-1536-cluster-a-clear.png",
+      "bytes": 123208
+    },
+    {
+      "path": ".preview/courtyard-v4-1536-cluster-b-clear.png",
+      "bytes": 160839
+    },
+    {
+      "path": ".preview/courtyard-v4-1536-cluster-c-clear.png",
+      "bytes": 167144
+    },
+    {
+      "path": ".preview/courtyard-v4-1536-unit-types-a-alpha.png",
+      "bytes": 402050
+    },
+    {
+      "path": ".preview/courtyard-v4-1536-unit-types-b-alpha.png",
+      "bytes": 493989
+    },
+    {
+      "path": ".preview/courtyard-v4-1536-unit-types-c1-alpha.png",
+      "bytes": 393676
+    },
+    {
+      "path": ".preview/courtyard-v4-1536-unit-types-c2-alpha.png",
+      "bytes": 376907
+    },
+    {
+      "path": ".preview/courtyard-v4-390-cluster-a-clear.png",
+      "bytes": 46413
+    },
+    {
+      "path": ".preview/courtyard-v4-390-cluster-b-clear.png",
+      "bytes": 53982
+    },
+    {
+      "path": ".preview/courtyard-v4-390-cluster-c-clear.png",
+      "bytes": 58557
+    },
+    {
+      "path": ".preview/courtyard-v4-390-unit-types-a-alpha.png",
+      "bytes": 101354
+    },
+    {
+      "path": ".preview/courtyard-v4-390-unit-types-b-alpha.png",
+      "bytes": 118809
+    },
+    {
+      "path": ".preview/courtyard-v4-390-unit-types-c1-alpha.png",
+      "bytes": 100762
+    },
+    {
+      "path": ".preview/courtyard-v4-390-unit-types-c2-alpha.png",
+      "bytes": 96194
+    },
+    {
+      "path": ".preview/courtyard-v4-assets.json",
+      "bytes": 1578
+    },
+    {
+      "path": ".preview/courtyard-v4-browser-checks.json",
+      "bytes": 6519
+    },
+    {
+      "path": ".preview/courtyard-v4-cluster-calibration.json",
+      "bytes": 642
+    },
+    {
+      "path": ".preview/courtyard-v4-cluster-scale-comparison.jpg",
+      "bytes": 291054
+    },
+    {
+      "path": ".preview/courtyard-v4-design-overview-1536.png",
+      "bytes": 153450
+    },
+    {
+      "path": ".preview/courtyard-v4-design-overview-390.png",
+      "bytes": 139206
+    },
+    {
+      "path": ".preview/courtyard-v4-household-calibration.json",
+      "bytes": 502
+    },
+    {
+      "path": ".preview/courtyard-v4-households-1536.png",
+      "bytes": 44411
+    },
+    {
+      "path": ".preview/courtyard-v4-households-390.png",
+      "bytes": 46437
+    },
+    {
+      "path": ".preview/courtyard-v4-letter-a-1536.png",
+      "bytes": 754
+    },
+    {
+      "path": ".preview/courtyard-v4-letter-a-390.png",
+      "bytes": 777
+    },
+    {
+      "path": ".preview/courtyard-v4-letter-b-1536.png",
+      "bytes": 691
+    },
+    {
+      "path": ".preview/courtyard-v4-letter-b-390.png",
+      "bytes": 691
+    },
+    {
+      "path": ".preview/courtyard-v4-letter-c-1536.png",
+      "bytes": 713
+    },
+    {
+      "path": ".preview/courtyard-v4-letter-c-390.png",
+      "bytes": 686
+    },
+    {
+      "path": ".preview/courtyard-v4-letter-counter-checks.json",
+      "bytes": 591
+    },
+    {
+      "path": ".preview/courtyard-v4-metrics-1536.png",
+      "bytes": 42523
+    },
+    {
+      "path": ".preview/courtyard-v4-metrics-390.png",
+      "bytes": 36065
+    },
+    {
+      "path": ".preview/courtyard-v4-pixel-probes.json",
+      "bytes": 2279
+    },
+    {
+      "path": ".preview/courtyard-v4-site-analysis-1536.png",
+      "bytes": 80683
+    },
+    {
+      "path": ".preview/courtyard-v4-site-analysis-390.png",
+      "bytes": 81112
+    },
+    {
+      "path": ".preview/document-courtyard-v3.py",
+      "bytes": 5489
+    },
+    {
+      "path": ".preview/document-courtyard-v4.py",
+      "bytes": 5157
+    },
+    {
+      "path": ".preview/extract-courtyard.py",
+      "bytes": 458
+    },
+    {
+      "path": ".preview/finalize-courtyard-images.py",
+      "bytes": 1119
+    },
+    {
+      "path": ".preview/finalize-courtyard-v2.py",
+      "bytes": 3930
+    },
+    {
+      "path": ".preview/fix-alpha-copy.py",
+      "bytes": 279
+    },
+    {
+      "path": ".preview/fix-courtyard-label-coordinates.py",
+      "bytes": 1507
+    },
+    {
+      "path": ".preview/fix-courtyard-v3-selector.cjs",
+      "bytes": 393
+    },
+    {
+      "path": ".preview/inspect-courtyard-labels.py",
+      "bytes": 540
+    },
+    {
+      "path": ".preview/inspect-courtyard-pdfs.py",
+      "bytes": 665
+    },
+    {
+      "path": ".preview/inspect-courtyard-v3.py",
+      "bytes": 297
+    },
+    {
+      "path": ".preview/inspect-new-courtyard.py",
+      "bytes": 363
+    },
+    {
+      "path": ".preview/inspect-raw-captions.py",
+      "bytes": 367
+    },
+    {
+      "path": ".preview/inspect-unit-callouts.py",
+      "bytes": 349
+    },
+    {
+      "path": ".preview/inspect-unit-headers.py",
+      "bytes": 372
+    },
+    {
+      "path": ".preview/metrics-centered-left-bullets-1536.png",
+      "bytes": 43175
+    },
+    {
+      "path": ".preview/metrics-centered-left-bullets-390.png",
+      "bytes": 35025
+    },
+    {
+      "path": ".preview/optimize-courtyard-v2.py",
+      "bytes": 2863
+    },
+    {
+      "path": ".preview/prepare-courtyard-images.py",
+      "bytes": 7515
+    },
+    {
+      "path": ".preview/prepare-courtyard-v4.py",
+      "bytes": 7604
+    },
+    {
+      "path": ".preview/raw-cluster-a.png",
+      "bytes": 209416
+    },
+    {
+      "path": ".preview/raw-cluster-b.png",
+      "bytes": 482764
+    },
+    {
+      "path": ".preview/raw-cluster-c.png",
+      "bytes": 165767
+    },
+    {
+      "path": ".preview/refine-courtyard-whitespace.py",
+      "bytes": 1228
+    },
+    {
+      "path": ".preview/reorder-courtyard-v3.py",
+      "bytes": 5754
+    },
+    {
+      "path": ".preview/report-courtyard-v2.py",
+      "bytes": 393
+    },
+    {
+      "path": ".preview/resume-courtyard-v4.py",
+      "bytes": 744
+    },
+    {
+      "path": ".preview/review-courtyard-v3-figures.py",
+      "bytes": 758
+    },
+    {
+      "path": ".preview/site-analysis1-inspect.png",
+      "bytes": 1405868
+    },
+    {
+      "path": ".preview/site-context-source.png",
+      "bytes": 250626
+    },
+    {
+      "path": ".preview/site-daylight-source.png",
+      "bytes": 282322
+    },
+    {
+      "path": ".preview/site-plan1.png-text.json",
+      "bytes": 83
+    },
+    {
+      "path": ".preview/site-wind-source.png",
+      "bytes": 132676
+    },
+    {
+      "path": ".preview/sync-courtyard-dimensions.py",
+      "bytes": 511
+    },
+    {
+      "path": ".preview/sync-courtyard-v3.py",
+      "bytes": 634
+    },
+    {
+      "path": ".preview/test-flood.py",
+      "bytes": 515
+    },
+    {
+      "path": ".preview/title-img.png-text.json",
+      "bytes": 83
+    },
+    {
+      "path": ".preview/unit-types-AB-text.json",
+      "bytes": 85
+    },
+    {
+      "path": ".preview/update-courtyard-v2.py",
+      "bytes": 5062
+    },
+    {
+      "path": ".preview/update-courtyard-v4.py",
+      "bytes": 4084
+    },
+    {
+      "path": ".preview/v3-cluster-a-clear.jpg",
+      "bytes": 185947
+    },
+    {
+      "path": ".preview/v3-cluster-b-clear.jpg",
+      "bytes": 199608
+    },
+    {
+      "path": ".preview/v3-cluster-c-clear.jpg",
+      "bytes": 157836
+    },
+    {
+      "path": ".preview/v3-households-a-clear.jpg",
+      "bytes": 24814
+    },
+    {
+      "path": ".preview/v3-households-b-clear.jpg",
+      "bytes": 24152
+    },
+    {
+      "path": ".preview/v3-households-c-clear.jpg",
+      "bytes": 35009
+    },
+    {
+      "path": ".preview/v3-site-analysis-clear.jpg",
+      "bytes": 154415
+    },
+    {
+      "path": ".preview/v3-site-context-detail.jpg",
+      "bytes": 66689
+    },
+    {
+      "path": ".preview/v3-site-daylight-detail.jpg",
+      "bytes": 72522
+    },
+    {
+      "path": ".preview/v3-site-strategy-clear.jpg",
+      "bytes": 68583
+    },
+    {
+      "path": ".preview/v3-unit-types-a-clear.jpg",
+      "bytes": 203633
+    },
+    {
+      "path": ".preview/v3-unit-types-b-clear.jpg",
+      "bytes": 240333
+    },
+    {
+      "path": ".preview/v3-unit-types-c1-clear.jpg",
+      "bytes": 203564
+    },
+    {
+      "path": ".preview/v3-unit-types-c2-clear.jpg",
+      "bytes": 200680
+    },
+    {
+      "path": ".preview/v3-ventilation-strategy-clear.jpg",
+      "bytes": 30290
+    },
+    {
+      "path": ".preview/v4-design-strategy-alpha.jpg",
+      "bytes": 168782
+    },
+    {
+      "path": ".preview/v4-households-a-diagram-alpha.jpg",
+      "bytes": 16335
+    },
+    {
+      "path": ".preview/v4-households-b-diagram-alpha.jpg",
+      "bytes": 15608
+    },
+    {
+      "path": ".preview/v4-households-c-diagram-alpha.jpg",
+      "bytes": 25477
+    },
+    {
+      "path": ".preview/v4-site-analysis-context-group.jpg",
+      "bytes": 65092
+    },
+    {
+      "path": ".preview/v4-site-analysis-roads-group.jpg",
+      "bytes": 78910
+    },
+    {
+      "path": ".preview/v4-unit-a-bottom-coordinates.png",
+      "bytes": 319010
+    },
+    {
+      "path": ".preview/v4-unit-a-coordinates.png",
+      "bytes": 671852
+    },
+    {
+      "path": ".preview/v4-unit-b-coordinates.png",
+      "bytes": 681564
+    },
+    {
+      "path": ".preview/v4-unit-c1-coordinates.png",
+      "bytes": 976399
+    },
+    {
+      "path": ".preview/v4-unit-c2-coordinates.png",
+      "bytes": 759286
+    },
+    {
+      "path": ".preview/v4-unit-types-a-alpha.jpg",
+      "bytes": 186549
+    },
+    {
+      "path": ".preview/v4-unit-types-b-alpha.jpg",
+      "bytes": 220953
+    },
+    {
+      "path": ".preview/v4-unit-types-c1-alpha.jpg",
+      "bytes": 185921
+    },
+    {
+      "path": ".preview/v4-unit-types-c2-alpha.jpg",
+      "bytes": 186475
+    },
+    {
+      "path": ".preview/verify-courtyard-v2.cjs",
+      "bytes": 5320
+    },
+    {
+      "path": ".preview/verify-courtyard-v3.cjs",
+      "bytes": 5583
+    },
+    {
+      "path": ".preview/verify-courtyard-v4.cjs",
+      "bytes": 6869
+    },
+    {
+      "path": ".preview/verify-courtyard.cjs",
+      "bytes": 4196
+    },
+    {
+      "path": ".preview/courtyard-final-review/c2-restored-working.png",
+      "bytes": 4397360
+    },
+    {
+      "path": ".preview/courtyard-final-review/process-assets.py",
+      "bytes": 7629
+    },
+    {
+      "path": ".preview/courtyard-final-review/update-page.py",
+      "bytes": 1512
+    },
+    {
+      "path": ".preview/courtyard-final-review/report-compression.py",
+      "bytes": 237
+    },
+    {
+      "path": ".preview/courtyard-final-review/build-check.cjs",
+      "bytes": 3800
+    },
+    {
+      "path": ".preview/courtyard-final-review/before-browser-audit.json",
+      "bytes": 7204
+    },
+    {
+      "path": ".preview/courtyard-final-review/before-c2-1536.png",
+      "bytes": 334713
+    },
+    {
+      "path": ".preview/courtyard-final-review/before-c2-390.png",
+      "bytes": 90384
+    },
+    {
+      "path": ".preview/courtyard-final-review/before-cluster-a-1536.png",
+      "bytes": 115838
+    },
+    {
+      "path": ".preview/courtyard-final-review/before-cluster-a-390.png",
+      "bytes": 38439
+    },
+    {
+      "path": ".preview/courtyard-final-review/before-home-card-1536.png",
+      "bytes": 106566
+    },
+    {
+      "path": ".preview/courtyard-final-review/before-home-card-390.png",
+      "bytes": 102394
+    }
+  ],
+  "temporaryDirectories": [
+    ".preview/courtyard-cleanup-libs",
+    ".preview/courtyard-cleanup-cache"
+  ]
+}

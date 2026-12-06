@@ -1,0 +1,59 @@
+[
+  {
+    "source": "unit-types-a-alpha.webp",
+    "file": "unit-types-a.webp",
+    "before": 2821868,
+    "after": 1989658,
+    "width": 2160,
+    "height": 2320,
+    "encoding": "lossless WebP, 2160 px wide",
+    "mean_display_difference_0_255": 0.21628455752000383
+  },
+  {
+    "source": "unit-types-b-alpha.webp",
+    "file": "unit-types-b.webp",
+    "before": 3985544,
+    "after": 2699692,
+    "width": 2160,
+    "height": 2390,
+    "encoding": "lossless WebP, 2160 px wide",
+    "mean_display_difference_0_255": 0.2618087504066174
+  },
+  {
+    "source": "unit-types-c1-alpha.webp",
+    "file": "unit-types-c1.webp",
+    "before": 2856432,
+    "after": 2041466,
+    "width": 2160,
+    "height": 2304,
+    "encoding": "lossless WebP, 2160 px wide",
+    "mean_display_difference_0_255": 0.27141927083333334
+  },
+  {
+    "source": "unit-types-c2-alpha.webp",
+    "file": "unit-types-c2.webp",
+    "before": 2673122,
+    "after": 1716458,
+    "width": 2160,
+    "height": 2273,
+    "encoding": "lossless WebP, 2160 px wide"
+  },
+  {
+    "source": "title-img-web.webp",
+    "file": "title-img.webp",
+    "before": 903576,
+    "after": 793418,
+    "width": 2800,
+    "height": 1449,
+    "encoding": "photo WebP, quality 90"
+  },
+  {
+    "source": "courtyard-view-web.webp",
+    "file": "courtyard-view.webp",
+    "before": 1335272,
+    "after": 702192,
+    "width": 1800,
+    "height": 1213,
+    "encoding": "photo WebP, quality 90"
+  }
+]

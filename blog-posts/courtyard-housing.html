@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Courtyard Housing | Ming Cao</title>
-    <meta name="description" content="Courtyard housing on an island in the Yangtze, inspired by traditional homes south of the lower Yangtze.">
+    <meta name="description" content="A courtyard housing plan for an island in the Yangtze River in Nanjing, drawing on traditional homes of the lower Yangtze and informed by thermal performance, daylight, and ventilation studies.">
     <meta name="author" content="Ming Cao">
     <meta name="theme-color" content="#A54836">
     <link rel="icon" href="../assets/m.svg" type="image/svg+xml">
@@ -15,75 +15,171 @@
     <link rel="stylesheet" href="../css/blog-post.css">
     <link rel="stylesheet" href="../css/sidebar.css">
     <style>
-      .courtyard-page .title-img { object-fit: contain; object-position: center; }
+      .courtyard-page { --courtyard-banner-height: clamp(12rem, calc((100vw - var(--sidebar-width)) / 2.6), 42rem); }
+      .courtyard-page .title-img-container { height: var(--courtyard-banner-height); }
+      .courtyard-page .main-blog { top: var(--courtyard-banner-height); }
+      .courtyard-page .title-img { object-fit: cover; object-position: 50% 60%; }
       .courtyard-page .main-blog { padding-bottom: 3rem; }
       .courtyard-page .blog-title { text-align: center; overflow-wrap: anywhere; font-weight: 400; }
+      .courtyard-page .info { max-width: 100%; margin: .5rem 0 1.25rem; }
+      .courtyard-page .info-item { flex-wrap: wrap; text-align: center; }
+      .courtyard-page .info-item dt { font-weight: 600; font-style: italic; }
+      .courtyard-page .info-item dd { margin: 0; max-width: 100%; overflow-wrap: anywhere; }
       .courtyard-content { line-height: 1.8; text-align: left; }
       .courtyard-content p { margin: .75rem 0; }
       .courtyard-content h2 { color: var(--hero-reg); font-weight: 400; text-align: center; font-size: 1.35rem; margin: 1.75rem 0 .75rem; }
       .courtyard-content figure { margin: 1.5rem auto; width: 100%; min-width: 0; }
       .courtyard-content figure img { display: block; width: 100%; height: auto; margin: 0 auto; }
       .courtyard-content figcaption { color: var(--text-gray); font-size: .75rem; line-height: 1.7; margin-top: .65rem; }
-      @media (max-width: 530px) { .courtyard-page .blog-title { font-size: 1.65rem; } }
+      .courtyard-content .household-diagram { width: min(17rem, 100%); }
+      .courtyard-content .household-diagram figcaption { font-size: .85rem; }
+      .courtyard-content .site-metrics { width: fit-content; max-width: 100%; margin: .75rem auto; padding-left: 1.4rem; list-style: disc outside; text-align: left; }
+      .courtyard-content .site-metrics li { margin: .25rem 0; }
+      .courtyard-content .site-metrics strong { color: var(--hero-reg); font-weight: 600; }
+      .courtyard-content .site-analysis-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 1.5rem; width: min(36rem, 100%); margin: 1.5rem auto; align-items: start; }
+      .courtyard-content .site-analysis-grid figure { width: 100%; max-width: 17rem; margin: 0 auto; }
+      .courtyard-content .site-analysis-grid img { height: 13rem; max-height: 13rem; object-fit: contain; }
+      .courtyard-content .design-overview { width: min(20rem, 88%); }
+      .courtyard-content #site-strategy-figure { width: min(34rem, 100%); }
+      .courtyard-content .household-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: 1.25rem; width: min(42rem, 100%); margin: 1.5rem auto; align-items: start; }
+      .courtyard-content .household-grid .household-diagram { width: 100%; max-width: 14rem; margin: 0 auto; }
+      .courtyard-content .household-grid img { height: 8rem; object-fit: contain; }
+      .courtyard-content .ventilation-figure { width: min(32rem, 100%); }
+      .courtyard-content .household-drawing { height: 8rem; display: flex; align-items: center; justify-content: center; }
+      .courtyard-content .household-grid .household-drawing img { width: var(--household-display-width); max-width: 100%; height: auto; object-fit: contain; }
+      .courtyard-content .household-type-label { display: flex; justify-content: center; align-items: baseline; gap: .35rem; height: 3rem; margin: .35rem 0 .65rem; }
+      .courtyard-content .household-type-label span { font-size: 1.25rem; color: #9C938A; }
+      .courtyard-content .household-type-label strong { font-size: 2.25rem; line-height: 1.2; font-weight: 400; color: #29231F; }
+      .courtyard-content .cluster-scale { width: var(--cluster-display-width); }
+      @media (max-width: 530px) {
+        .courtyard-page { --courtyard-banner-height: clamp(11rem, 50vw, 17rem); }
+        .courtyard-page .blog-title { font-size: 1.65rem; }
+      }
     </style>
   </head>
   <body class="courtyard-page">
     <main class="main" id="main" title="Courtyard Housing">
       <section class="title-img-container" aria-label="Project head image">
-        <img class="title-img" src="../assets/projects/courtyard-housing/title-img-web.png" alt="Physical site model showing taller buildings to the north and lower courtyard housing around shared open spaces." fetchpriority="high" decoding="async" width="2800" height="1449">
+        <img class="title-img" src="../assets/projects/courtyard-housing/title-img.webp" alt="Physical site model showing taller buildings to the north and lower courtyard housing around shared open spaces." fetchpriority="high" decoding="async" width="2800" height="1449">
       </section>
       <section class="gallery main-blog">
-        <header class="title-block"><h1 class="blog-title">Courtyard Housing</h1></header>
+        <header class="title-block">
+          <h1 class="blog-title">Courtyard Housing</h1>
+          <dl class="info">
+            <div class="info-item"><dt>year</dt><dd>2018</dd></div>
+            <div class="info-item"><dt>type</dt><dd>Sustainable Housing Planning and Design</dd></div>
+            <div class="info-item"><dt>by</dt><dd>Ming Cao, Yanru Gao</dd></div>
+            <div class="info-item"><dt>role</dt><dd>Building Design, Technical Drawings, and Physical Model Making</dd></div>
+          </dl>
+        </header>
         <md-block class="courtyard-content" aria-label="Project narrative">
           <section aria-labelledby="site-planning">
-            <h2 id="site-planning">Site Planning Strategy</h2>
-            <p>I designed this housing neighborhood on an island in the Yangtze River in Nanjing. Shaded arcades and the staggered courtyard layout of a Qing-era residence informed the site plan. I used daylight and ventilation studies to refine the layout, placing taller buildings to the north to shelter the neighborhood from winter winds and stepping down toward the south.</p>
+            <h2 id="site-planning">Site Analysis</h2>
+            <p>I designed this housing neighborhood on an island in the Yangtze River in Nanjing.</p>
+            <div class="site-analysis-grid" id="site-analysis-grid">
             <figure>
-              <img src="../assets/projects/courtyard-housing/site-strategy-web.png" alt="Site planning diagrams connect shaded arcades and staggered courtyard layouts to building massing, and garden pools and water streets to the water network." loading="lazy" decoding="async" width="2397" height="1233">
-              <figcaption>Site planning strategy: shaded arcades, staggered courtyards and a connected water network.</figcaption>
+              <img src="../assets/projects/courtyard-housing/site-analysis-roads.webp" alt="First diagram in the original Site Analysis pair: road hierarchy, green connections and the site outline, with its original legend." loading="lazy" decoding="async" width="958" height="736">
+              <figcaption>Site Analysis: road hierarchy and green connections.</figcaption>
             </figure>
-            <figure>
-              <img src="../assets/projects/courtyard-housing/ventilation-strategy-web.png" alt="Section diagram showing air entering a shaded courtyard and rising through a sun-warmed opening." loading="lazy" decoding="async" width="2386" height="520">
+<figure>
+              <img src="../assets/projects/courtyard-housing/site-analysis-context.webp" alt="Second diagram in the original Site Analysis pair: wetland park, site boundary and the main river view." loading="lazy" decoding="async" width="888" height="730">
+              <figcaption>Site Analysis: wetland park and river views.</figcaption>
+            </figure>
+            </div>
+          </section>
+          <section aria-labelledby="design-strategy">
+            <h2 id="design-strategy">Design Strategy</h2>
+            <p>Shaded arcades and the staggered courtyard layout of a Qing-era residence informed the site plan. I used daylight and ventilation studies to refine the layout, placing taller buildings to the north to shelter the neighborhood from winter winds and stepping down toward the south.</p>
+            <figure id="site-strategy-figure">
+              <img src="../assets/projects/courtyard-housing/site-strategy.webp" alt="Site planning diagrams connect shaded arcades and staggered courtyard layouts to building massing, and garden pools and water streets to the water network." loading="lazy" decoding="async" width="2216" height="1151">
+              <figcaption>Design strategy: shaded arcades, staggered courtyard layouts and a connected water network.</figcaption>
+            </figure>
+<figure class="design-overview" id="design-strategy-figure">
+              <img src="../assets/projects/courtyard-housing/design-strategy.webp" alt="Exploded design strategy showing water and landscape, green space, road connections and the distribution of housing Areas A, B and C." loading="lazy" decoding="async" width="1029" height="2166">
+              <figcaption>Design strategy: water and landscape, green space, circulation and housing type distribution. Areas A, B and C retain their original relationships.</figcaption>
+            </figure>
+            <div class="household-grid" aria-label="Households served by housing types A, B and C">
+            <figure class="household-diagram" id="households-a">
+              <div class="household-drawing" style="--household-display-width: 11.2962138085rem;"><img src="../assets/projects/courtyard-housing/households-a.webp" alt="Section concept for housing type A." loading="lazy" decoding="async" width="634" height="198"></div>
+              <div class="household-type-label" aria-label="Area A"><span>Area</span><strong>A</strong></div>
+              <figcaption>Three generations living together (grandparents, parents, and children), and older residents living independently.</figcaption>
+            </figure>
+<figure class="household-diagram" id="households-b">
+              <div class="household-drawing" style="--household-display-width: 11.3140311804rem;"><img src="../assets/projects/courtyard-housing/households-b.webp" alt="Section concept for housing type B." loading="lazy" decoding="async" width="635" height="196"></div>
+              <div class="household-type-label" aria-label="Area B"><span>Area</span><strong>B</strong></div>
+              <figcaption>Three generations living together (grandparents, parents, and children), and two generations living together (parents and children).</figcaption>
+            </figure>
+<figure class="household-diagram" id="households-c">
+              <div class="household-drawing" style="--household-display-width: 9.9420935412rem;"><img src="../assets/projects/courtyard-housing/households-c.webp" alt="Section concept for housing type C." loading="lazy" decoding="async" width="558" height="449"></div>
+              <div class="household-type-label" aria-label="Area C"><span>Area</span><strong>C</strong></div>
+              <figcaption>Three generations living together (grandparents, parents, and children).</figcaption>
+            </figure>
+            </div>
+            <figure class="ventilation-figure">
+              <img src="../assets/projects/courtyard-housing/ventilation-strategy.webp" alt="Section diagram showing air entering a shaded courtyard and rising through a sun-warmed opening." loading="lazy" decoding="async" width="1914" height="365">
               <figcaption>Courtyard ventilation strategy, informed by traditional homes south of the lower Yangtze.</figcaption>
+            </figure>
+<section aria-labelledby="site-metrics">
+              <h3 id="site-metrics">Site &amp; Development Metrics</h3>
+              <ul class="site-metrics">
+                <li>Total Floor Area: <strong>47,225 m²</strong></li>
+                <li>Residential Floor Area: <strong>45,785 m²</strong></li>
+                <li>Public-facility Floor Area: <strong>1,440 m²</strong></li>
+                <li>Average Residential Storeys: <strong>5 storeys</strong></li>
+                <li>Floor Area Ratio (FAR): <strong>1.18</strong></li>
+                <li>Building Coverage Ratio: <strong>0.24</strong></li>
+                <li>Green Space Ratio: <strong>0.31</strong></li>
+                <li>Households: <strong>224 households</strong></li>
+                <li>Residential Population: <strong>1,008 people</strong></li>
+                <li>Parking Ratio: <strong>1.87</strong></li>
+                <li>Surface Parking Spaces: <strong>13</strong></li>
+              </ul>
+            </section>
+          </section>
+          <section aria-labelledby="unit-types">
+            <h2 id="unit-types">Unit Design</h2>
+            <p>Three housing clusters accommodate different household needs, from older residents living independently to multigenerational families.</p>
+            <h3 id="unit-a">A</h3>
+            <figure>
+              <img src="../assets/projects/courtyard-housing/unit-types-a.webp" alt="Type A housing models, floor plans and interior perspectives for multigenerational families and older residents living independently." loading="lazy" decoding="async" width="2160" height="2320">
+              <figcaption>Type A: homes for multigenerational families and older residents living independently.</figcaption>
+            </figure>
+            <h3 id="unit-b">B</h3>
+            <figure>
+              <img src="../assets/projects/courtyard-housing/unit-types-b.webp" alt="Type B housing models, floor plans and interior perspectives with different household arrangements." loading="lazy" decoding="async" width="2160" height="2390">
+              <figcaption>Type B: alternative household arrangements and interior spaces.</figcaption>
+            </figure>
+            <h3 id="unit-c">C</h3>
+            <figure>
+              <img src="../assets/projects/courtyard-housing/unit-types-c1.webp" alt="Type C courtyard unit model, floor plans and interior perspectives for a multigenerational household." loading="lazy" decoding="async" width="2160" height="2304">
+              <figcaption>Type C: larger courtyard homes for multigenerational households.</figcaption>
+            </figure>
+<figure>
+              <img src="../assets/projects/courtyard-housing/unit-types-c2.webp" alt="An alternative Type C courtyard unit model with floor plans and interior perspectives." loading="lazy" decoding="async" width="2160" height="2273">
+              <figcaption>An alternative Type C arrangement around a private courtyard.</figcaption>
             </figure>
           </section>
           <section aria-labelledby="housing-clusters">
-            <h2 id="housing-clusters">Housing Cluster Layout</h2>
-            <p>Three housing clusters accommodate different household needs, from older residents living independently to multigenerational families. The main entrance frames a view toward the nearby wetlands. Within the neighborhood, a central pool and narrower waterways draw on local garden traditions and Nanjing’s historic riverfront.</p>
-            <figure>
-              <img src="../assets/projects/courtyard-housing/cluster-a-web.png" alt="Cluster A floor plans, elevations and section showing buildings arranged around a courtyard." loading="lazy" decoding="async" width="2093" height="2286">
+            <h2 id="housing-clusters">Housing Clusters</h2>
+            <p>The main entrance frames a view toward the nearby wetlands. Within the neighborhood, a central pool and narrower waterways draw on local garden traditions and Nanjing’s historic riverfront.</p>
+            <h3 id="cluster-a">A</h3>
+            <figure class="cluster-scale cluster-scale-a" data-original-scale="1:300" style="--cluster-display-width: 75.08677208%;">
+              <img src="../assets/projects/courtyard-housing/cluster-a.webp" alt="Cluster A floor plans, elevations and section showing buildings arranged around a courtyard." loading="lazy" decoding="async" width="1947" height="2223">
               <figcaption>Cluster A: courtyard organization, floor plans, elevations and section. Scale labels are retained from the original drawing.</figcaption>
             </figure>
-            <figure>
-              <img src="../assets/projects/courtyard-housing/cluster-b-web.png" alt="Cluster B floor plans, elevations and section around a shared pedestrian courtyard." loading="lazy" decoding="async" width="2321" height="1882">
+            <h3 id="cluster-b">B</h3>
+            <figure class="cluster-scale cluster-scale-b" data-original-scale="1:300" style="--cluster-display-width: 88.16043193%;">
+              <img src="../assets/projects/courtyard-housing/cluster-b.webp" alt="Cluster B floor plans, elevations and section around a shared pedestrian courtyard." loading="lazy" decoding="async" width="2286" height="1832">
               <figcaption>Cluster B: housing organized around a shared courtyard and pedestrian space.</figcaption>
             </figure>
-            <figure>
-              <img src="../assets/projects/courtyard-housing/cluster-c-web.png" alt="Cluster C staggered courtyard floor plans with elevations and sections." loading="lazy" decoding="async" width="2683" height="2274">
+            <h3 id="cluster-c">C</h3>
+            <figure class="cluster-scale cluster-scale-c" data-original-scale="1:300" style="--cluster-display-width: 100.00000000%;">
+              <img src="../assets/projects/courtyard-housing/cluster-c.webp" alt="Cluster C staggered courtyard floor plans with elevations and sections." loading="lazy" decoding="async" width="2593" height="2164">
               <figcaption>Cluster C: staggered courtyard buildings for multigenerational households.</figcaption>
             </figure>
-            <figure>
-              <img src="../assets/projects/courtyard-housing/courtyard-view-web.png" alt="Courtyard perspective with low-rise buildings, trees, a planted edge and a shared pedestrian space." loading="lazy" decoding="async" width="2585" height="1742">
+<figure>
+              <img src="../assets/projects/courtyard-housing/courtyard-view.webp" alt="Courtyard perspective with low-rise buildings, trees, a planted edge and a shared pedestrian space." loading="lazy" decoding="async" width="1800" height="1213">
               <figcaption>A shared courtyard framed by housing and planting.</figcaption>
-            </figure>
-          </section>
-          <section aria-labelledby="unit-types">
-            <h2 id="unit-types">Unit Types</h2>
-            <figure>
-              <img src="../assets/projects/courtyard-housing/unit-types-a-web.png" alt="Type A housing models, floor plans and interior perspectives for multigenerational families and older residents living independently." loading="lazy" decoding="async" width="2800" height="3022">
-              <figcaption>Type A: homes for multigenerational families and older residents living independently.</figcaption>
-            </figure>
-            <figure>
-              <img src="../assets/projects/courtyard-housing/unit-types-b-web.png" alt="Type B housing models, floor plans and interior perspectives with different household arrangements." loading="lazy" decoding="async" width="2800" height="3114">
-              <figcaption>Type B: alternative household arrangements and interior spaces.</figcaption>
-            </figure>
-            <figure>
-              <img src="../assets/projects/courtyard-housing/unit-types-c1-web.png" alt="Type C courtyard unit model, floor plans and interior perspectives for a multigenerational household." loading="lazy" decoding="async" width="2800" height="3059">
-              <figcaption>Type C: larger courtyard homes for multigenerational households.</figcaption>
-            </figure>
-            <figure>
-              <img src="../assets/projects/courtyard-housing/unit-types-c2-web.png" alt="An alternative Type C courtyard unit model with floor plans and interior perspectives." loading="lazy" decoding="async" width="2800" height="3152">
-              <figcaption>An alternative Type C arrangement around a private courtyard.</figcaption>
             </figure>
           </section>
           <p><a href="../index.html#architecture-urban-design">← Back to Projects</a></p>

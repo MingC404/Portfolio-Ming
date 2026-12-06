@@ -1,0 +1,264 @@
+[
+  {
+    "width": 1536,
+    "container": {
+      "fit": "contain",
+      "rendered": [
+        720,
+        757.65625
+      ],
+      "native": [
+        2160,
+        2273
+      ],
+      "figureOverflow": [
+        "visible",
+        "visible"
+      ]
+    },
+    "triangle": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "sources": [
+      {
+        "file": "title-img.webp",
+        "width": 2800,
+        "height": 1449
+      },
+      {
+        "file": "site-analysis-roads.webp",
+        "width": 958,
+        "height": 736
+      },
+      {
+        "file": "site-analysis-context.webp",
+        "width": 888,
+        "height": 730
+      },
+      {
+        "file": "site-strategy.webp",
+        "width": 2216,
+        "height": 1151
+      },
+      {
+        "file": "design-strategy.webp",
+        "width": 1029,
+        "height": 2166
+      },
+      {
+        "file": "households-a.webp",
+        "width": 634,
+        "height": 198
+      },
+      {
+        "file": "households-b.webp",
+        "width": 635,
+        "height": 196
+      },
+      {
+        "file": "households-c.webp",
+        "width": 558,
+        "height": 449
+      },
+      {
+        "file": "ventilation-strategy.webp",
+        "width": 1914,
+        "height": 365
+      },
+      {
+        "file": "unit-types-a.webp",
+        "width": 2160,
+        "height": 2320
+      },
+      {
+        "file": "unit-types-b.webp",
+        "width": 2160,
+        "height": 2390
+      },
+      {
+        "file": "unit-types-c1.webp",
+        "width": 2160,
+        "height": 2304
+      },
+      {
+        "file": "unit-types-c2.webp",
+        "width": 2160,
+        "height": 2273
+      },
+      {
+        "file": "cluster-a.webp",
+        "width": 1947,
+        "height": 2223
+      },
+      {
+        "file": "cluster-b.webp",
+        "width": 2286,
+        "height": 1832
+      },
+      {
+        "file": "cluster-c.webp",
+        "width": 2593,
+        "height": 2164
+      },
+      {
+        "file": "courtyard-view.webp",
+        "width": 1800,
+        "height": 1213
+      }
+    ],
+    "requests": [
+      "http://127.0.0.1:62061/assets/thumbnails/courtyard-housing.png",
+      "http://127.0.0.1:62061/assets/projects/courtyard-housing/title-img.webp",
+      "http://127.0.0.1:62061/assets/projects/courtyard-housing/site-analysis-roads.webp",
+      "http://127.0.0.1:62061/assets/projects/courtyard-housing/site-strategy.webp",
+      "http://127.0.0.1:62061/assets/projects/courtyard-housing/site-analysis-context.webp",
+      "http://127.0.0.1:62061/assets/projects/courtyard-housing/households-a.webp",
+      "http://127.0.0.1:62061/assets/projects/courtyard-housing/design-strategy.webp",
+      "http://127.0.0.1:62061/assets/projects/courtyard-housing/households-b.webp",
+      "http://127.0.0.1:62061/assets/projects/courtyard-housing/households-c.webp",
+      "http://127.0.0.1:62061/assets/projects/courtyard-housing/ventilation-strategy.webp",
+      "http://127.0.0.1:62061/assets/projects/courtyard-housing/unit-types-a.webp",
+      "http://127.0.0.1:62061/assets/projects/courtyard-housing/cluster-a.webp",
+      "http://127.0.0.1:62061/assets/projects/courtyard-housing/cluster-b.webp",
+      "http://127.0.0.1:62061/assets/projects/courtyard-housing/cluster-c.webp",
+      "http://127.0.0.1:62061/assets/projects/courtyard-housing/unit-types-c1.webp",
+      "http://127.0.0.1:62061/assets/projects/courtyard-housing/unit-types-c2.webp",
+      "http://127.0.0.1:62061/assets/projects/courtyard-housing/unit-types-b.webp",
+      "http://127.0.0.1:62061/assets/projects/courtyard-housing/courtyard-view.webp"
+    ]
+  },
+  {
+    "width": 390,
+    "container": {
+      "fit": "contain",
+      "rendered": [
+        343.796875,
+        361.78125
+      ],
+      "native": [
+        2160,
+        2273
+      ],
+      "figureOverflow": [
+        "visible",
+        "visible"
+      ]
+    },
+    "triangle": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "sources": [
+      {
+        "file": "title-img.webp",
+        "width": 2800,
+        "height": 1449
+      },
+      {
+        "file": "site-analysis-roads.webp",
+        "width": 958,
+        "height": 736
+      },
+      {
+        "file": "site-analysis-context.webp",
+        "width": 888,
+        "height": 730
+      },
+      {
+        "file": "site-strategy.webp",
+        "width": 2216,
+        "height": 1151
+      },
+      {
+        "file": "design-strategy.webp",
+        "width": 1029,
+        "height": 2166
+      },
+      {
+        "file": "households-a.webp",
+        "width": 634,
+        "height": 198
+      },
+      {
+        "file": "households-b.webp",
+        "width": 635,
+        "height": 196
+      },
+      {
+        "file": "households-c.webp",
+        "width": 558,
+        "height": 449
+      },
+      {
+        "file": "ventilation-strategy.webp",
+        "width": 1914,
+        "height": 365
+      },
+      {
+        "file": "unit-types-a.webp",
+        "width": 2160,
+        "height": 2320
+      },
+      {
+        "file": "unit-types-b.webp",
+        "width": 2160,
+        "height": 2390
+      },
+      {
+        "file": "unit-types-c1.webp",
+        "width": 2160,
+        "height": 2304
+      },
+      {
+        "file": "unit-types-c2.webp",
+        "width": 2160,
+        "height": 2273
+      },
+      {
+        "file": "cluster-a.webp",
+        "width": 1947,
+        "height": 2223
+      },
+      {
+        "file": "cluster-b.webp",
+        "width": 2286,
+        "height": 1832
+      },
+      {
+        "file": "cluster-c.webp",
+        "width": 2593,
+        "height": 2164
+      },
+      {
+        "file": "courtyard-view.webp",
+        "width": 1800,
+        "height": 1213
+      }
+    ],
+    "requests": [
+      "http://127.0.0.1:62061/assets/thumbnails/courtyard-housing.png",
+      "http://127.0.0.1:62061/assets/projects/courtyard-housing/title-img.webp",
+      "http://127.0.0.1:62061/assets/projects/courtyard-housing/site-analysis-roads.webp",
+      "http://127.0.0.1:62061/assets/projects/courtyard-housing/site-analysis-context.webp",
+      "http://127.0.0.1:62061/assets/projects/courtyard-housing/site-strategy.webp",
+      "http://127.0.0.1:62061/assets/projects/courtyard-housing/design-strategy.webp",
+      "http://127.0.0.1:62061/assets/projects/courtyard-housing/households-b.webp",
+      "http://127.0.0.1:62061/assets/projects/courtyard-housing/households-a.webp",
+      "http://127.0.0.1:62061/assets/projects/courtyard-housing/households-c.webp",
+      "http://127.0.0.1:62061/assets/projects/courtyard-housing/ventilation-strategy.webp",
+      "http://127.0.0.1:62061/assets/projects/courtyard-housing/cluster-a.webp",
+      "http://127.0.0.1:62061/assets/projects/courtyard-housing/unit-types-a.webp",
+      "http://127.0.0.1:62061/assets/projects/courtyard-housing/cluster-b.webp",
+      "http://127.0.0.1:62061/assets/projects/courtyard-housing/unit-types-c1.webp",
+      "http://127.0.0.1:62061/assets/projects/courtyard-housing/unit-types-c2.webp",
+      "http://127.0.0.1:62061/assets/projects/courtyard-housing/unit-types-b.webp",
+      "http://127.0.0.1:62061/assets/projects/courtyard-housing/cluster-c.webp",
+      "http://127.0.0.1:62061/assets/projects/courtyard-housing/courtyard-view.webp"
+    ]
+  }
+]
