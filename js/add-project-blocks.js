@@ -1,13 +1,18 @@
 ﻿import { categories, visibleProjects } from './project-list.js';
 
 function projectElement(project) {
+  const isBuddHomeCard = project.id === 'budd' && document.querySelector('#home-project-categories');
   const article = document.createElement('article');
   article.className = 'project-block';
   article.dataset.project = project.id;
   if (project.titleImageLink) {
     const image = document.createElement('img');
     image.className = 'project-thumbnail'; image.src = project.titleImageLink;
-    image.alt = project.name; image.loading = 'lazy'; article.append(image);
+    image.alt = project.name; image.loading = 'lazy';
+    if (isBuddHomeCard) {
+      const coverLink = document.createElement('a');
+      coverLink.href = project.mainLink; coverLink.append(image); article.append(coverLink);
+    } else article.append(image);
   } else {
     const cover = document.createElement('div');
     cover.className = 'project-thumbnail project-cover-placeholder';
@@ -15,12 +20,18 @@ function projectElement(project) {
   }
   const title = document.createElement('h3');
   title.className = 'project-title'; title.textContent = project.name; article.append(title);
+  if (isBuddHomeCard) {
+    const titleLink = document.createElement('a');
+    titleLink.href = project.mainLink; titleLink.textContent = project.name; title.replaceChildren(titleLink);
+  }
   const description = document.createElement('p');
   description.className = 'regular-text'; description.textContent = project.description;
   article.append(description);
   if (project.tags?.length || project.role || project.format) {
     const meta = document.createElement('p'); meta.className = 'small-text';
-    meta.textContent = [...(project.tags || []), project.format, project.role].filter(Boolean).join(' | '); article.append(meta);
+    meta.textContent = (isBuddHomeCard ? project.tags : [...(project.tags || []), project.format, project.role]).filter(Boolean).join(' | ');
+    if (isBuddHomeCard) meta.style.whiteSpace = 'nowrap';
+    article.append(meta);
   }
   if (project.mainLink) {
     const view = document.createElement('a');

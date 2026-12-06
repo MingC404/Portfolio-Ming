@@ -1,0 +1,46 @@
+﻿{
+    "Method":  "Exterior-connected white pixels only; original RGB retained, enclosed white detail preserved",
+    "Assets":  [
+                   {
+                       "Output":  "E:\\MUSA\\Portfolio-Ming\\assets\\projects\\Budd Works Adaptive Reuse\\budd-breakthrough-transparent.png",
+                       "Width":  2726,
+                       "Height":  2129,
+                       "ClearedPixels":  4886630,
+                       "PreservedWhitePixels":  86855,
+                       "UnchangedPixelMismatches":  0,
+                       "ColorMismatches":  0
+                   },
+                   {
+                       "Output":  "E:\\MUSA\\Portfolio-Ming\\assets\\projects\\Budd Works Adaptive Reuse\\marketing-leasing-transparent.png",
+                       "Width":  6816,
+                       "Height":  3713,
+                       "ClearedPixels":  330214,
+                       "PreservedWhitePixels":  59146,
+                       "UnchangedPixelMismatches":  0,
+                       "ColorMismatches":  0
+                   },
+                   {
+                       "Output":  "E:\\MUSA\\Portfolio-Ming\\assets\\projects\\Budd Works Adaptive Reuse\\target-tenants-transparent.png",
+                       "Width":  6477,
+                       "Height":  3713,
+                       "ClearedPixels":  1636890,
+                       "PreservedWhitePixels":  52553,
+                       "UnchangedPixelMismatches":  0,
+                       "ColorMismatches":  0
+                   }
+               ],
+    "Originals":  [
+                      {
+                          "File":  "development-strategy.png",
+                          "Unchanged":  true
+                      },
+                      {
+                          "File":  "marketing-leasing.png",
+                          "Unchanged":  true
+                      },
+                      {
+                          "File":  "target-tenants.png",
+                          "Unchanged":  true
+                      }
+                  ]
+}
