@@ -15,7 +15,13 @@ export const projects = [
   { id: '30daymapchallenge', category: categories[1].id, name: '30DayMapChallenge', mainLink: 'https://mingc404.github.io/30DayMapChallenge/', titleImageLink: 'assets/thumbnails/30daymapchallenge-mosaic.jpg', description: 'A gallery of maps from the 30DayMapChallenge.', status: 'published' },
   { id: 'nj-trip-planner', category: categories[1].id, name: 'New Jersey Trip Planner', description: 'A trip planning project for New Jersey.' },
   { id: 'eurosat', category: categories[1].id, name: 'EuroSAT Land Cover Classification', status: 'deferred' },
-  { id: 'station-market', category: categories[2].id, name: 'Crab Field Transit Hub', description: 'An architectural design project for a station and market.', originalTitle: '蟹田车站' },
+  {
+    id: 'station-market', category: categories[2].id, name: 'Crab Field Transit Hub', originalTitle: '蟹田车站',
+    description: 'A multimodal transit hub with a market where passengers can discover local crab and farm products while waiting or changing modes.',
+    mainLink: new URL('../blog-posts/crab-field-transit-hub.html', import.meta.url).href,
+    titleImageLink: new URL('../assets/thumbnails/crab-field-transit-hub.webp', import.meta.url).href,
+    status: 'published',
+  },
   {
     id: 'residential', category: categories[2].id, name: 'Courtyard Housing', originalTitle: '曲水别院',
     description: 'A courtyard housing plan for an island in the Yangtze River in Nanjing, drawing on traditional homes of the lower Yangtze and informed by thermal performance, daylight, and ventilation studies.',

@@ -1,0 +1,430 @@
+{
+  "deleted": [
+    {
+      "path": "assets/projects/crab-field-transit-hub/title-img.png",
+      "bytes": 14501197,
+      "kind": "duplicate original"
+    },
+    {
+      "path": "assets/thumbnails/crab-field-transit-hub.png",
+      "bytes": 14501197,
+      "kind": "duplicate original"
+    },
+    {
+      "path": ".preview/crab-build/browser-audit.json",
+      "bytes": 6556,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/check.cjs",
+      "bytes": 6000,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/circulation-analysis-part0.png",
+      "bytes": 767223,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/circulation-analysis-part1.png",
+      "bytes": 704292,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/circulation-analysis-part2.png",
+      "bytes": 685587,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/circulation-analysis-source.png",
+      "bytes": 419449,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/circulation-grid0.jpg",
+      "bytes": 401081,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/circulation-grid1.jpg",
+      "bytes": 381929,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/circulation-grid2.jpg",
+      "bytes": 372598,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/coach-label.png",
+      "bytes": 23546,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/crab-labels.png",
+      "bytes": 250096,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/design-strategy-source.png",
+      "bytes": 241909,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/detail-column-review.jpg",
+      "bytes": 132056,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/detail-front-review.jpg",
+      "bytes": 138225,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/detail-model-source.png",
+      "bytes": 1137360,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/details-1536.png",
+      "bytes": 204270,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/details-390.png",
+      "bytes": 200769,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/exports.json",
+      "bytes": 3561,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/ground-floor-review.jpg",
+      "bytes": 158881,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/ground-grid.jpg",
+      "bytes": 642088,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/ground-labels.png",
+      "bytes": 888955,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/ground-market.png",
+      "bytes": 279660,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/ground-route-labels.png",
+      "bytes": 583585,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/header-1536.png",
+      "bytes": 839054,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/header-390.png",
+      "bytes": 212869,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/hero-candidates.jpg",
+      "bytes": 239912,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/hero-review.jpg",
+      "bytes": 81195,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/home-1536.png",
+      "bytes": 115462,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/home-390.png",
+      "bytes": 108590,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/market-1536.png",
+      "bytes": 84901,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/market-390.png",
+      "bytes": 29938,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/market-plan-detail-review.jpg",
+      "bytes": 110367,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/market-space-1-review.jpg",
+      "bytes": 112686,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/market-space-2-review.jpg",
+      "bytes": 125150,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/pedestrian-1536.png",
+      "bytes": 168251,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/pedestrian-390.png",
+      "bytes": 55669,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/pedestrian-routes-review.jpg",
+      "bytes": 145806,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/plan-1536.png",
+      "bytes": 306863,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/plan-390.png",
+      "bytes": 95710,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/plan-part0.png",
+      "bytes": 612518,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/plan-part1.png",
+      "bytes": 473342,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/plan-source.png",
+      "bytes": 362195,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/rail-labels.png",
+      "bytes": 483889,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/site-model-review.jpg",
+      "bytes": 163987,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/site-plan-source.png",
+      "bytes": 1165393,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/site-strategy-1-review.jpg",
+      "bytes": 78341,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/site-strategy-2-review.jpg",
+      "bytes": 78399,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/sources.json",
+      "bytes": 1969,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/stair-source.png",
+      "bytes": 174989,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/structure-model-review.jpg",
+      "bytes": 132960,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/structure-model-source.png",
+      "bytes": 1205231,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/title-img-source.png",
+      "bytes": 1205231,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/title-img1-source.png",
+      "bytes": 572001,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/title-img2-source.png",
+      "bytes": 699944,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/title-img3-source.png",
+      "bytes": 765567,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/transfer-routes-review.jpg",
+      "bytes": 147302,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/transfers-1536.png",
+      "bytes": 168344,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/transfers-390.png",
+      "bytes": 55695,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/upper-floor-review.jpg",
+      "bytes": 139763,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/upper-labels.png",
+      "bytes": 371207,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/utility-label-review.png",
+      "bytes": 410497,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/vehicle-1536.png",
+      "bytes": 183554,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/vehicle-390.png",
+      "bytes": 61565,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build/vehicle-routes-review.jpg",
+      "bytes": 161866,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-material-check/crab-field-transit-hub-preview.png",
+      "bytes": 1044496,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-material-check/thumbnails-preview.png",
+      "bytes": 1044496,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-build.py",
+      "bytes": 1060,
+      "kind": "obsolete preview or temporary file"
+    },
+    {
+      "path": ".preview/crab-material-check.py",
+      "bytes": 510,
+      "kind": "obsolete preview or temporary file"
+    }
+  ],
+  "deleted_count": 70,
+  "deleted_bytes": 52430804,
+  "duplicate_bytes": 29002394,
+  "retained_originals": [
+    {
+      "path": "assets/projects/crab-field-transit-hub/circulation-analysis.png",
+      "bytes": 7581350,
+      "sha256": "038f4654518d8b27c45fbf269c3d2bb6a7595443aeb9c2f8447b5a437a79f0bc"
+    },
+    {
+      "path": "assets/projects/crab-field-transit-hub/design-strategy.png",
+      "bytes": 3527364,
+      "sha256": "2a879be8c825d441f9e6f32991190de228a7adb1e2343629c2c44aa1bff73a10"
+    },
+    {
+      "path": "assets/projects/crab-field-transit-hub/detail-model.png",
+      "bytes": 4141078,
+      "sha256": "6ac6e21e5e99cbf41e5784c381c19024dd1555f05fe88b51cb5c63f2bcbd27ae"
+    },
+    {
+      "path": "assets/projects/crab-field-transit-hub/plan.png",
+      "bytes": 13103876,
+      "sha256": "fd942de50614d2ebf16442c71df92516f0b52bf1fccff8d6bbdd7febff9ba996"
+    },
+    {
+      "path": "assets/projects/crab-field-transit-hub/site-plan.png",
+      "bytes": 4065561,
+      "sha256": "3a79b0260a7889ca33e009f8d6d2570375242282621538d87fd8783de3039390"
+    },
+    {
+      "path": "assets/projects/crab-field-transit-hub/structure-model.png",
+      "bytes": 14501197,
+      "sha256": "e5e8dfe161a0dfc9bbc3c01c7bbdecfebbed0fd875bf62d74ab06a8eee4049ab"
+    },
+    {
+      "path": "assets/projects/crab-field-transit-hub/title-img1.png",
+      "bytes": 330735,
+      "sha256": "7a37b5bab841eec2846792edf3546cd2e6311bf734ccfe0bb87e3587d353d9ad"
+    },
+    {
+      "path": "assets/projects/crab-field-transit-hub/title-img2.png",
+      "bytes": 2392181,
+      "sha256": "11e70102db75c6f72767f5147d3b2b259ef31be7d85310734bc3bbb48a2fc82d"
+    },
+    {
+      "path": "assets/projects/crab-field-transit-hub/title-img3.png",
+      "bytes": 2684985,
+      "sha256": "c6ecd3ee5706ad938de1280a3fe0a1d264c88c1994ed44f4b3ca731326e6438e"
+    }
+  ],
+  "retained_web_images": [
+    "detail-column.webp",
+    "detail-front.webp",
+    "ground-floor.webp",
+    "hero.webp",
+    "market-plan-detail.webp",
+    "market-space-1.webp",
+    "market-space-2.webp",
+    "pedestrian-routes.webp",
+    "site-model.webp",
+    "site-strategy-1.webp",
+    "site-strategy-2.webp",
+    "structure-model.webp",
+    "transfer-routes.webp",
+    "vehicle-routes.webp"
+  ],
+  "retained_thumbnail": "assets/thumbnails/crab-field-transit-hub.webp",
+  "moved_script": ".preview/crab-final-review/export-assets.py",
+  "original_preview_dirs_bytes": 23428410,
+  "new_review_bytes_before": 0,
+  "moved_script_original_bytes": 12422,
+  "unique_original_count": 9,
+  "web_images_recompressed": 0,
+  "net_space_note": "Net saving includes latest review artifacts, moved processing script and asset-documentation size change; website image files are unchanged.",
+  "latest_review_bytes": 856501,
+  "net_saved_bytes": 51585898
+}

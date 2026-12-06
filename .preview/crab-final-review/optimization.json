@@ -1,0 +1,134 @@
+{
+  "before_count": 24,
+  "before_bytes": 61671199,
+  "originals": [
+    {
+      "path": "assets/projects/crab-field-transit-hub/circulation-analysis.png",
+      "sha256": "038f4654518d8b27c45fbf269c3d2bb6a7595443aeb9c2f8447b5a437a79f0bc"
+    },
+    {
+      "path": "assets/projects/crab-field-transit-hub/design-strategy.png",
+      "sha256": "2a879be8c825d441f9e6f32991190de228a7adb1e2343629c2c44aa1bff73a10"
+    },
+    {
+      "path": "assets/projects/crab-field-transit-hub/detail-model.png",
+      "sha256": "6ac6e21e5e99cbf41e5784c381c19024dd1555f05fe88b51cb5c63f2bcbd27ae"
+    },
+    {
+      "path": "assets/projects/crab-field-transit-hub/plan.png",
+      "sha256": "fd942de50614d2ebf16442c71df92516f0b52bf1fccff8d6bbdd7febff9ba996"
+    },
+    {
+      "path": "assets/projects/crab-field-transit-hub/site-plan.png",
+      "sha256": "3a79b0260a7889ca33e009f8d6d2570375242282621538d87fd8783de3039390"
+    },
+    {
+      "path": "assets/projects/crab-field-transit-hub/structure-model.png",
+      "sha256": "e5e8dfe161a0dfc9bbc3c01c7bbdecfebbed0fd875bf62d74ab06a8eee4049ab"
+    },
+    {
+      "path": "assets/projects/crab-field-transit-hub/title-img1.png",
+      "sha256": "7a37b5bab841eec2846792edf3546cd2e6311bf734ccfe0bb87e3587d353d9ad"
+    },
+    {
+      "path": "assets/projects/crab-field-transit-hub/title-img2.png",
+      "sha256": "11e70102db75c6f72767f5147d3b2b259ef31be7d85310734bc3bbb48a2fc82d"
+    },
+    {
+      "path": "assets/projects/crab-field-transit-hub/title-img3.png",
+      "sha256": "c6ecd3ee5706ad938de1280a3fe0a1d264c88c1994ed44f4b3ca731326e6438e"
+    }
+  ],
+  "optimized": [
+    {
+      "name": "ground-floor.webp",
+      "before_bytes": 2790882,
+      "candidate_bytes": 2791368,
+      "pixel_identical": true,
+      "use_candidate": false
+    },
+    {
+      "name": "pedestrian-routes.webp",
+      "before_bytes": 1632778,
+      "candidate_bytes": 1630462,
+      "pixel_identical": true,
+      "use_candidate": true
+    },
+    {
+      "name": "site-strategy-1.webp",
+      "before_bytes": 260978,
+      "candidate_bytes": 260826,
+      "pixel_identical": true,
+      "use_candidate": true
+    },
+    {
+      "name": "site-strategy-2.webp",
+      "before_bytes": 271998,
+      "candidate_bytes": 271960,
+      "pixel_identical": true,
+      "use_candidate": true
+    },
+    {
+      "name": "transfer-routes.webp",
+      "before_bytes": 1629182,
+      "candidate_bytes": 1628984,
+      "pixel_identical": true,
+      "use_candidate": true
+    },
+    {
+      "name": "vehicle-routes.webp",
+      "before_bytes": 1882096,
+      "candidate_bytes": 1879824,
+      "pixel_identical": true,
+      "use_candidate": true
+    }
+  ],
+  "display_optimized": [
+    {
+      "name": "ground-floor.webp",
+      "before_bytes": 2790882,
+      "after_bytes": 2144142,
+      "width": 2400,
+      "height": 3239
+    },
+    {
+      "name": "vehicle-routes.webp",
+      "before_bytes": 1882096,
+      "after_bytes": 1504562,
+      "width": 2000,
+      "height": 1675
+    },
+    {
+      "name": "transfer-routes.webp",
+      "before_bytes": 1629182,
+      "after_bytes": 1319796,
+      "width": 2000,
+      "height": 1693
+    },
+    {
+      "name": "pedestrian-routes.webp",
+      "before_bytes": 1632778,
+      "after_bytes": 1324308,
+      "width": 2000,
+      "height": 1681
+    }
+  ],
+  "after_count": 24,
+  "after_bytes": 60029069,
+  "saved_bytes": 1642130,
+  "order_verified": true,
+  "circulation_content_unchanged": true,
+  "temporary_cleanup": [
+    ".preview/crab-final-review/candidates/ground-floor.webp",
+    ".preview/crab-final-review/candidates/pedestrian-routes.webp",
+    ".preview/crab-final-review/candidates/site-strategy-1.webp",
+    ".preview/crab-final-review/candidates/site-strategy-2.webp",
+    ".preview/crab-final-review/candidates/transfer-routes.webp",
+    ".preview/crab-final-review/candidates/vehicle-routes.webp",
+    ".preview/crab-final-review/ground-visual-test.webp",
+    ".preview/crab-final-review/detail-comparison.png",
+    ".preview/crab-final-review/order-before.json",
+    ".preview/crab-final-review/plan-1536.png",
+    ".preview/crab-final-review/plan-390.png"
+  ]
+}

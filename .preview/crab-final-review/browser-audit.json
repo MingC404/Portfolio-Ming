@@ -1,0 +1,232 @@
+[
+  {
+    "width": 1536,
+    "sizes": [
+      {
+        "file": "vehicle-routes.webp",
+        "width": 576,
+        "center": 962,
+        "bodyCenter": 962,
+        "bodyWidth": 720,
+        "ratio": 1.1940530560684093,
+        "nativeRatio": 1.1940298507462686
+      },
+      {
+        "file": "transfer-routes.webp",
+        "width": 576,
+        "center": 962,
+        "bodyCenter": 962,
+        "bodyWidth": 720,
+        "ratio": 1.1813491427655824,
+        "nativeRatio": 1.1813349084465445
+      },
+      {
+        "file": "pedestrian-routes.webp",
+        "width": 576,
+        "center": 962,
+        "bodyCenter": 962,
+        "bodyWidth": 720,
+        "ratio": 1.1897753679318357,
+        "nativeRatio": 1.189767995240928
+      },
+      {
+        "file": "ground-floor.webp",
+        "width": 640,
+        "center": 962,
+        "bodyCenter": 962,
+        "bodyWidth": 720,
+        "ratio": 0.7409819458012229,
+        "nativeRatio": 0.7409694350108058
+      }
+    ],
+    "hero": "../assets/projects/crab-field-transit-hub/hero.webp",
+    "bad": [],
+    "sources": [
+      {
+        "url": "http://127.0.0.1:55814/assets/projects/crab-field-transit-hub/hero.webp",
+        "width": 1549,
+        "height": 352
+      },
+      {
+        "url": "http://127.0.0.1:55814/assets/projects/crab-field-transit-hub/site-model.webp",
+        "width": 1800,
+        "height": 848
+      },
+      {
+        "url": "http://127.0.0.1:55814/assets/projects/crab-field-transit-hub/site-strategy-1.webp",
+        "width": 1500,
+        "height": 924
+      },
+      {
+        "url": "http://127.0.0.1:55814/assets/projects/crab-field-transit-hub/site-strategy-2.webp",
+        "width": 1500,
+        "height": 939
+      },
+      {
+        "url": "http://127.0.0.1:55814/assets/projects/crab-field-transit-hub/market-plan-detail.webp",
+        "width": 2000,
+        "height": 1100
+      },
+      {
+        "url": "http://127.0.0.1:55814/assets/projects/crab-field-transit-hub/vehicle-routes.webp",
+        "width": 2000,
+        "height": 1675
+      },
+      {
+        "url": "http://127.0.0.1:55814/assets/projects/crab-field-transit-hub/transfer-routes.webp",
+        "width": 2000,
+        "height": 1693
+      },
+      {
+        "url": "http://127.0.0.1:55814/assets/projects/crab-field-transit-hub/pedestrian-routes.webp",
+        "width": 2000,
+        "height": 1681
+      },
+      {
+        "url": "http://127.0.0.1:55814/assets/projects/crab-field-transit-hub/structure-model.webp",
+        "width": 1800,
+        "height": 955
+      },
+      {
+        "url": "http://127.0.0.1:55814/assets/projects/crab-field-transit-hub/market-space-1.webp",
+        "width": 1500,
+        "height": 718
+      },
+      {
+        "url": "http://127.0.0.1:55814/assets/projects/crab-field-transit-hub/market-space-2.webp",
+        "width": 1500,
+        "height": 740
+      },
+      {
+        "url": "http://127.0.0.1:55814/assets/projects/crab-field-transit-hub/detail-column.webp",
+        "width": 1200,
+        "height": 829
+      },
+      {
+        "url": "http://127.0.0.1:55814/assets/projects/crab-field-transit-hub/detail-front.webp",
+        "width": 1200,
+        "height": 827
+      },
+      {
+        "url": "http://127.0.0.1:55814/assets/projects/crab-field-transit-hub/ground-floor.webp",
+        "width": 2400,
+        "height": 3239
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "sizes": [
+      {
+        "file": "vehicle-routes.webp",
+        "width": 343.796875,
+        "center": 198.9921875,
+        "bodyCenter": 198.9921875,
+        "bodyWidth": 343.796875,
+        "ratio": 1.1940630596407447,
+        "nativeRatio": 1.1940298507462686
+      },
+      {
+        "file": "transfer-routes.webp",
+        "width": 343.796875,
+        "center": 198.9921875,
+        "bodyCenter": 198.9921875,
+        "bodyWidth": 343.796875,
+        "ratio": 1.1813691275167786,
+        "nativeRatio": 1.1813349084465445
+      },
+      {
+        "file": "pedestrian-routes.webp",
+        "width": 343.796875,
+        "center": 198.9921875,
+        "bodyCenter": 198.9921875,
+        "bodyWidth": 343.796875,
+        "ratio": 1.1898015465311198,
+        "nativeRatio": 1.189767995240928
+      },
+      {
+        "file": "ground-floor.webp",
+        "width": 343.796875,
+        "center": 198.9921875,
+        "bodyCenter": 198.9921875,
+        "bodyWidth": 343.796875,
+        "ratio": 0.7409914460833839,
+        "nativeRatio": 0.7409694350108058
+      }
+    ],
+    "hero": "../assets/projects/crab-field-transit-hub/hero.webp",
+    "bad": [],
+    "sources": [
+      {
+        "url": "http://127.0.0.1:55814/assets/projects/crab-field-transit-hub/hero.webp",
+        "width": 1549,
+        "height": 352
+      },
+      {
+        "url": "http://127.0.0.1:55814/assets/projects/crab-field-transit-hub/site-model.webp",
+        "width": 1800,
+        "height": 848
+      },
+      {
+        "url": "http://127.0.0.1:55814/assets/projects/crab-field-transit-hub/site-strategy-1.webp",
+        "width": 1500,
+        "height": 924
+      },
+      {
+        "url": "http://127.0.0.1:55814/assets/projects/crab-field-transit-hub/site-strategy-2.webp",
+        "width": 1500,
+        "height": 939
+      },
+      {
+        "url": "http://127.0.0.1:55814/assets/projects/crab-field-transit-hub/market-plan-detail.webp",
+        "width": 2000,
+        "height": 1100
+      },
+      {
+        "url": "http://127.0.0.1:55814/assets/projects/crab-field-transit-hub/vehicle-routes.webp",
+        "width": 2000,
+        "height": 1675
+      },
+      {
+        "url": "http://127.0.0.1:55814/assets/projects/crab-field-transit-hub/transfer-routes.webp",
+        "width": 2000,
+        "height": 1693
+      },
+      {
+        "url": "http://127.0.0.1:55814/assets/projects/crab-field-transit-hub/pedestrian-routes.webp",
+        "width": 2000,
+        "height": 1681
+      },
+      {
+        "url": "http://127.0.0.1:55814/assets/projects/crab-field-transit-hub/structure-model.webp",
+        "width": 1800,
+        "height": 955
+      },
+      {
+        "url": "http://127.0.0.1:55814/assets/projects/crab-field-transit-hub/market-space-1.webp",
+        "width": 1500,
+        "height": 718
+      },
+      {
+        "url": "http://127.0.0.1:55814/assets/projects/crab-field-transit-hub/market-space-2.webp",
+        "width": 1500,
+        "height": 740
+      },
+      {
+        "url": "http://127.0.0.1:55814/assets/projects/crab-field-transit-hub/detail-column.webp",
+        "width": 1200,
+        "height": 829
+      },
+      {
+        "url": "http://127.0.0.1:55814/assets/projects/crab-field-transit-hub/detail-front.webp",
+        "width": 1200,
+        "height": 827
+      },
+      {
+        "url": "http://127.0.0.1:55814/assets/projects/crab-field-transit-hub/ground-floor.webp",
+        "width": 2400,
+        "height": 3239
+      }
+    ]
+  }
+]
