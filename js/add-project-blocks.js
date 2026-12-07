@@ -2,7 +2,7 @@
 
 function projectElement(project) {
   const isBuddHomeCard = project.id === 'budd' && document.querySelector('#home-project-categories');
-  const hasLinkedHomeCard = ['budd', 'residential', 'station-market', 'luantai-xizhao'].includes(project.id) && project.mainLink && document.querySelector('#home-project-categories');
+  const hasLinkedHomeCard = ['budd', 'residential', 'station-market', 'luantai-xizhao', '30daymapchallenge', 'song-architecture'].includes(project.id) && project.mainLink && document.querySelector('#home-project-categories');
   const article = document.createElement('article');
   article.className = 'project-block';
   article.dataset.project = project.id;
@@ -18,6 +18,10 @@ function projectElement(project) {
     const cover = document.createElement('div');
     cover.className = 'project-thumbnail project-cover-placeholder';
     cover.setAttribute('aria-hidden', 'true'); article.append(cover);
+  }
+  if (project.coverNote) {
+    const note = document.createElement('p'); note.className = 'small-text';
+    note.textContent = project.coverNote; article.append(note);
   }
   const title = document.createElement('h3');
   title.className = 'project-title'; title.textContent = project.name; article.append(title);

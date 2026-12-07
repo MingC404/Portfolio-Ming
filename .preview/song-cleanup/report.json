@@ -1,0 +1,54 @@
+{
+  "directory": "assets/projects/song",
+  "before_count": 47,
+  "before_bytes": 158136089,
+  "after_count": 37,
+  "after_bytes": 154031684,
+  "removed_directory_files": [
+    {
+      "path": "assets/projects/song/explode-model-picture.webp",
+      "bytes": 333484
+    },
+    {
+      "path": "assets/projects/song/explode-model.webp",
+      "bytes": 569260
+    },
+    {
+      "path": "assets/projects/song/hero-focused.webp",
+      "bytes": 855586
+    },
+    {
+      "path": "assets/projects/song/model-picture.webp",
+      "bytes": 437758
+    },
+    {
+      "path": "assets/projects/song/poem-1.webp",
+      "bytes": 315020
+    },
+    {
+      "path": "assets/projects/song/poem-2.webp",
+      "bytes": 295790
+    },
+    {
+      "path": "assets/projects/song/poem-3.webp",
+      "bytes": 271716
+    },
+    {
+      "path": "assets/projects/song/poem-4.webp",
+      "bytes": 310858
+    },
+    {
+      "path": "assets/projects/song/poem-5.webp",
+      "bytes": 336952
+    },
+    {
+      "path": "assets/projects/song/poem-6.webp",
+      "bytes": 378554
+    }
+  ],
+  "outside_directory_removed": "assets/thumbnails/song-section.webp (120386 bytes)",
+  "active_web_file_count": 21,
+  "active_web_bytes": 12451322,
+  "source_hashes_verified": 17,
+  "directory_bytes_saved": 4104405
+}

@@ -1,0 +1,336 @@
+[
+  {
+    "source": "assets/projects/song/section-facade.png",
+    "file": "assets/projects/song/section-facade.webp",
+    "original_bytes": 59169407,
+    "original_size": [
+      11060,
+      7050
+    ],
+    "size": [
+      3000,
+      1912
+    ],
+    "bytes": 1803940,
+    "photo": false,
+    "source_alpha": [
+      0,
+      255
+    ],
+    "encoding": "lossless WebP"
+  },
+  {
+    "source": "assets/projects/song/title-img.jpg",
+    "file": "assets/projects/song/title-img.webp",
+    "original_bytes": 17979472,
+    "original_size": [
+      19844,
+      4369
+    ],
+    "size": [
+      4800,
+      1057
+    ],
+    "bytes": 1057328,
+    "photo": false,
+    "source_alpha": null,
+    "encoding": "lossless WebP"
+  },
+  {
+    "source": "assets/projects/song/model-picture.png",
+    "file": "assets/projects/song/model-picture.webp",
+    "original_bytes": 14458485,
+    "original_size": [
+      4505,
+      5184
+    ],
+    "size": [
+      1500,
+      1726
+    ],
+    "bytes": 437758,
+    "photo": true,
+    "source_alpha": [
+      0,
+      255
+    ],
+    "encoding": "WebP photo 90"
+  },
+  {
+    "source": "assets/thumbnails/song.png",
+    "file": "assets/thumbnails/song.webp",
+    "original_bytes": 11340874,
+    "original_size": [
+      5497,
+      3518
+    ],
+    "size": [
+      800,
+      512
+    ],
+    "bytes": 64920,
+    "photo": true,
+    "source_alpha": null,
+    "encoding": "WebP photo 88"
+  },
+  {
+    "source": "assets/projects/song/poems.png",
+    "file": "assets/projects/song/poems.webp",
+    "original_bytes": 9773356,
+    "original_size": [
+      4684,
+      2409
+    ],
+    "size": [
+      3600,
+      1851
+    ],
+    "bytes": 3118546,
+    "photo": false,
+    "source_alpha": [
+      255,
+      255
+    ],
+    "encoding": "lossless WebP"
+  },
+  {
+    "source": "assets/projects/song/explode-model-picture.png",
+    "file": "assets/projects/song/explode-model-picture.webp",
+    "original_bytes": 8338285,
+    "original_size": [
+      3071,
+      3269
+    ],
+    "size": [
+      1800,
+      1916
+    ],
+    "bytes": 333484,
+    "photo": true,
+    "source_alpha": [
+      0,
+      255
+    ],
+    "encoding": "WebP photo 91"
+  },
+  {
+    "source": "assets/projects/song/explode-model.png",
+    "file": "assets/projects/song/explode-model.webp",
+    "original_bytes": 7374122,
+    "original_size": [
+      8834,
+      5185
+    ],
+    "size": [
+      2400,
+      1409
+    ],
+    "bytes": 574114,
+    "photo": false,
+    "source_alpha": [
+      153,
+      255
+    ],
+    "encoding": "lossless WebP"
+  },
+  {
+    "source": "assets/projects/song/case-model-project.png",
+    "file": "assets/projects/song/case-model-project.webp",
+    "original_bytes": 5381039,
+    "original_size": [
+      1561,
+      2430
+    ],
+    "size": [
+      1300,
+      2024
+    ],
+    "bytes": 544384,
+    "photo": true,
+    "source_alpha": [
+      255,
+      255
+    ],
+    "encoding": "WebP photo 90"
+  },
+  {
+    "source": "assets/projects/song/site-picture.png",
+    "file": "assets/projects/song/site-picture.webp",
+    "original_bytes": 4225297,
+    "original_size": [
+      1497,
+      1691
+    ],
+    "size": [
+      1300,
+      1468
+    ],
+    "bytes": 508936,
+    "photo": true,
+    "source_alpha": [
+      255,
+      255
+    ],
+    "encoding": "WebP photo 89"
+  },
+  {
+    "source": "assets/projects/song/site-plan.png",
+    "file": "assets/projects/song/site-plan.webp",
+    "original_bytes": 3141304,
+    "original_size": [
+      2236,
+      4193
+    ],
+    "size": [
+      2000,
+      3750
+    ],
+    "bytes": 1155120,
+    "photo": false,
+    "source_alpha": [
+      255,
+      255
+    ],
+    "encoding": "lossless WebP"
+  },
+  {
+    "source": "assets/projects/song/drawing-analysis2.png",
+    "file": "assets/projects/song/drawing-analysis2.webp",
+    "original_bytes": 2729497,
+    "original_size": [
+      2320,
+      1116
+    ],
+    "size": [
+      2320,
+      1116
+    ],
+    "bytes": 1025840,
+    "photo": false,
+    "source_alpha": [
+      255,
+      255
+    ],
+    "encoding": "lossless WebP"
+  },
+  {
+    "source": "assets/projects/song/2nd-floor-plan.png",
+    "file": "assets/projects/song/2nd-floor-plan.webp",
+    "original_bytes": 2420230,
+    "original_size": [
+      6734,
+      4942
+    ],
+    "size": [
+      2400,
+      1761
+    ],
+    "bytes": 624184,
+    "photo": false,
+    "source_alpha": [
+      0,
+      255
+    ],
+    "encoding": "lossless WebP"
+  },
+  {
+    "source": "assets/projects/song/master-plan.png",
+    "file": "assets/projects/song/master-plan.webp",
+    "original_bytes": 1928379,
+    "original_size": [
+      3584,
+      1633
+    ],
+    "size": [
+      2200,
+      1002
+    ],
+    "bytes": 359004,
+    "photo": false,
+    "source_alpha": [
+      255,
+      255
+    ],
+    "encoding": "lossless WebP"
+  },
+  {
+    "source": "assets/projects/song/drawing-analysis.png",
+    "file": "assets/projects/song/drawing-analysis.webp",
+    "original_bytes": 1921585,
+    "original_size": [
+      2298,
+      1134
+    ],
+    "size": [
+      2298,
+      1134
+    ],
+    "bytes": 808796,
+    "photo": false,
+    "source_alpha": [
+      255,
+      255
+    ],
+    "encoding": "lossless WebP"
+  },
+  {
+    "source": "assets/projects/song/3rd-floor-plan.png",
+    "file": "assets/projects/song/3rd-floor-plan.webp",
+    "original_bytes": 1540538,
+    "original_size": [
+      3871,
+      4658
+    ],
+    "size": [
+      2000,
+      2407
+    ],
+    "bytes": 667612,
+    "photo": false,
+    "source_alpha": [
+      0,
+      255
+    ],
+    "encoding": "lossless WebP"
+  },
+  {
+    "source": "assets/projects/song/1st-floor-plan.png",
+    "file": "assets/projects/song/1st-floor-plan.webp",
+    "original_bytes": 1108100,
+    "original_size": [
+      4946,
+      4658
+    ],
+    "size": [
+      2000,
+      1884
+    ],
+    "bytes": 410486,
+    "photo": false,
+    "source_alpha": [
+      0,
+      255
+    ],
+    "encoding": "lossless WebP"
+  },
+  {
+    "source": "assets/projects/song/site-strategy.png",
+    "file": "assets/projects/song/site-strategy.webp",
+    "original_bytes": 148555,
+    "original_size": [
+      1263,
+      1811
+    ],
+    "size": [
+      1263,
+      1811
+    ],
+    "bytes": 63918,
+    "photo": false,
+    "source_alpha": [
+      0,
+      255
+    ],
+    "encoding": "lossless WebP"
+  }
+]

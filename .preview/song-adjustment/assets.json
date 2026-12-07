@@ -1,0 +1,47 @@
+[
+  {
+    "file": "hero-focused.webp",
+    "source": "title-img.jpg",
+    "size": [
+      3600,
+      983
+    ],
+    "bytes": 855586
+  },
+  {
+    "file": "model-picture-restored.webp",
+    "source": "model-picture.png",
+    "size": [
+      2232,
+      2564
+    ],
+    "bytes": 3084110
+  },
+  {
+    "file": "assembly-transparent.webp",
+    "source": "explode-model-picture.png",
+    "size": [
+      1800,
+      1916
+    ],
+    "bytes": 362922
+  },
+  {
+    "file": "frame-transparent.webp",
+    "source": "explode-model.webp",
+    "size": [
+      1900,
+      1409
+    ],
+    "bytes": 567054
+  },
+  {
+    "file": "section-cover.webp",
+    "source": "section-facade.png",
+    "size": [
+      900,
+      600
+    ],
+    "bytes": 120386
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "width": 1536,
+    "rows": [
+      {
+        "gap": "12px",
+        "height": 128,
+        "imageWidth": 224,
+        "title": "block"
+      },
+      {
+        "gap": "12px",
+        "height": 128,
+        "imageWidth": 224,
+        "title": "block"
+      },
+      {
+        "gap": "12px",
+        "height": 138.40625,
+        "imageWidth": 224,
+        "title": "block"
+      },
+      {
+        "gap": "12px",
+        "height": 128,
+        "imageWidth": 224,
+        "title": "block"
+      }
+    ],
+    "rowGap": "8px",
+    "floors": [
+      {
+        "w": 640,
+        "h": 602.875,
+        "nw": 2000,
+        "nh": 1884,
+        "fit": "contain"
+      },
+      {
+        "w": 640,
+        "h": 469.59375,
+        "nw": 2400,
+        "nh": 1761,
+        "fit": "contain"
+      },
+      {
+        "w": 368,
+        "h": 442.875,
+        "nw": 2000,
+        "nh": 2407,
+        "fit": "contain"
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "rows": [
+      {
+        "gap": "12px",
+        "height": 112,
+        "imageWidth": 112,
+        "title": "block"
+      },
+      {
+        "gap": "12px",
+        "height": 112,
+        "imageWidth": 112,
+        "title": "block"
+      },
+      {
+        "gap": "12px",
+        "height": 112,
+        "imageWidth": 112,
+        "title": "block"
+      },
+      {
+        "gap": "12px",
+        "height": 112,
+        "imageWidth": 112,
+        "title": "block"
+      }
+    ],
+    "rowGap": "8px",
+    "floors": [
+      {
+        "w": 343.796875,
+        "h": 323.84375,
+        "nw": 2000,
+        "nh": 1884,
+        "fit": "contain"
+      },
+      {
+        "w": 343.796875,
+        "h": 252.25,
+        "nw": 2400,
+        "nh": 1761,
+        "fit": "contain"
+      },
+      {
+        "w": 197.671875,
+        "h": 237.890625,
+        "nw": 2000,
+        "nh": 2407,
+        "fit": "contain"
+      }
+    ],
+    "overflow": false
+  }
+]

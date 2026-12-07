@@ -1,0 +1,32 @@
+{
+  "source_size": [
+    4505,
+    5184
+  ],
+  "resized_size": [
+    2200,
+    2532
+  ],
+  "padding": 16,
+  "probe": [
+    1854,
+    575
+  ],
+  "note": "Source alpha retained without white-thresholding; new export uses lossless encoding.",
+  "source_beam_probe": [
+    3764,
+    1145
+  ],
+  "probe_rgba": [
+    255,
+    253,
+    249,
+    255
+  ],
+  "source_beam_bbox": [
+    3000,
+    850,
+    3772,
+    1600
+  ]
+}

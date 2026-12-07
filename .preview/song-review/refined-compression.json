@@ -1,0 +1,32 @@
+[
+  {
+    "file": "assets/projects/song/title-img.webp",
+    "source": "assets/projects/song/title-img.jpg",
+    "size": [
+      4000,
+      881
+    ],
+    "bytes": 756354,
+    "encoding": "lossless WebP"
+  },
+  {
+    "file": "assets/projects/song/site-picture.webp",
+    "source": "assets/projects/song/site-picture.png",
+    "size": [
+      1100,
+      1243
+    ],
+    "bytes": 343556,
+    "encoding": "photo WebP 87"
+  },
+  {
+    "file": "assets/projects/song/case-model-project.webp",
+    "source": "assets/projects/song/case-model-project.png",
+    "size": [
+      1300,
+      2024
+    ],
+    "bytes": 482996,
+    "encoding": "photo WebP 88"
+  }
+]

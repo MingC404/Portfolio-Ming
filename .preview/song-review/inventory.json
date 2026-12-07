@@ -1,0 +1,172 @@
+[
+  {
+    "path": "assets/thumbnails/song.png",
+    "size": [
+      5497,
+      3518
+    ],
+    "mode": "RGB",
+    "bytes": 11340874,
+    "sha256": "b2bad68cdd011d365af01d980ab90db94d9058f965e2ed2313f024a4f86ae651"
+  },
+  {
+    "path": "assets/projects/song/1st-floor-plan.png",
+    "size": [
+      4946,
+      4658
+    ],
+    "mode": "RGBA",
+    "bytes": 1108100,
+    "sha256": "897dcb64603b7f75b01042e185ffe6caf967c4cbf1fc69d9158d31aa70958b52"
+  },
+  {
+    "path": "assets/projects/song/2nd-floor-plan.png",
+    "size": [
+      6734,
+      4942
+    ],
+    "mode": "RGBA",
+    "bytes": 2420230,
+    "sha256": "3ca11f11fea31ea9a7061bd6688727f44c3d6577db4be19cc8d1d53de518c49b"
+  },
+  {
+    "path": "assets/projects/song/3rd-floor-plan.png",
+    "size": [
+      3871,
+      4658
+    ],
+    "mode": "RGBA",
+    "bytes": 1540538,
+    "sha256": "e2a107a98a90eb7f9eb326fd981aaa81073ecc7510b5cb51c7f0a0c0f72bdb28"
+  },
+  {
+    "path": "assets/projects/song/case-model-project.png",
+    "size": [
+      1561,
+      2430
+    ],
+    "mode": "RGBA",
+    "bytes": 5381039,
+    "sha256": "3e3e0e6651a2f4ce561725e7dc007ce58d6f27cc41f8cd2a0061bb2ee339fbc9"
+  },
+  {
+    "path": "assets/projects/song/drawing-analysis.png",
+    "size": [
+      2298,
+      1134
+    ],
+    "mode": "RGBA",
+    "bytes": 1921585,
+    "sha256": "99d6cd38185ef7f4c067e51a3246300ba6a12e154f5cc88cfcc6340637be7dfe"
+  },
+  {
+    "path": "assets/projects/song/drawing-analysis2.png",
+    "size": [
+      2320,
+      1116
+    ],
+    "mode": "RGBA",
+    "bytes": 2729497,
+    "sha256": "d660de4e1bfcf71b997f052a547435d89e8d7739031c9569adc817ad481fe0be"
+  },
+  {
+    "path": "assets/projects/song/explode-model-picture.png",
+    "size": [
+      3071,
+      3269
+    ],
+    "mode": "RGBA",
+    "bytes": 8338285,
+    "sha256": "5c538fc1e8e2ca5c79333cdad2de5905ce00ec76f4c002c1b550d4d5ec2174cf"
+  },
+  {
+    "path": "assets/projects/song/explode-model.png",
+    "size": [
+      8834,
+      5185
+    ],
+    "mode": "RGBA",
+    "bytes": 7374122,
+    "sha256": "e332f65571cd0d03e333fc82cc32102a45cc8e19fb1362c299ccf9c5216e6711"
+  },
+  {
+    "path": "assets/projects/song/master-plan.png",
+    "size": [
+      3584,
+      1633
+    ],
+    "mode": "RGBA",
+    "bytes": 1928379,
+    "sha256": "db3193f7a714a92687aad9f5b4f706d5c45d03bfad7353bc1abb7910ad1110f8"
+  },
+  {
+    "path": "assets/projects/song/model-picture.png",
+    "size": [
+      4505,
+      5184
+    ],
+    "mode": "RGBA",
+    "bytes": 14458485,
+    "sha256": "bc5ac0761496b2c581fa39bf7650ac912478a0bafb22cc6d65068e78f28bff13"
+  },
+  {
+    "path": "assets/projects/song/poems.png",
+    "size": [
+      4684,
+      2409
+    ],
+    "mode": "RGBA",
+    "bytes": 9773356,
+    "sha256": "583a55d1025a8aaac367277d21df91459df7ec8edf78c86944ef648adee7d913"
+  },
+  {
+    "path": "assets/projects/song/section-facade.png",
+    "size": [
+      11060,
+      7050
+    ],
+    "mode": "RGBA",
+    "bytes": 59169407,
+    "sha256": "d446a281396cdcfe6ddcefb89b78c77779b456ac9ebe27dde40e6ee29a19fc22"
+  },
+  {
+    "path": "assets/projects/song/site-picture.png",
+    "size": [
+      1497,
+      1691
+    ],
+    "mode": "RGBA",
+    "bytes": 4225297,
+    "sha256": "5d1c05fd2d7e6a0cdde69b0cb1d5bdc8e0f06816cf159892bfc58022e5db1170"
+  },
+  {
+    "path": "assets/projects/song/site-plan.png",
+    "size": [
+      2236,
+      4193
+    ],
+    "mode": "RGBA",
+    "bytes": 3141304,
+    "sha256": "f8b5ee938f56739dd6c393db075d0a19aa07735fce31e56188be19cc58d96524"
+  },
+  {
+    "path": "assets/projects/song/site-strategy.png",
+    "size": [
+      1263,
+      1811
+    ],
+    "mode": "RGBA",
+    "bytes": 148555,
+    "sha256": "6f702d68a363e7a18145a80d68800aff239badf1f35f0662f11f80e6cd0489cf"
+  },
+  {
+    "path": "assets/projects/song/title-img.jpg",
+    "size": [
+      19844,
+      4369
+    ],
+    "mode": "RGB",
+    "bytes": 17979472,
+    "sha256": "dcb59927f320fe462c2d7eb7c30227c7af26f3b04c9d9b0ec795595e21454f0c"
+  }
+]

@@ -1,0 +1,328 @@
+[
+  {
+    "width": 1536,
+    "links": [
+      "http://127.0.0.1:62112/blog-posts/building-in-the-song-style.html",
+      "http://127.0.0.1:62112/blog-posts/building-in-the-song-style.html",
+      "http://127.0.0.1:62112/blog-posts/building-in-the-song-style.html"
+    ],
+    "hero": {
+      "width": 1156,
+      "height": 254.59375,
+      "fit": "contain",
+      "native": [
+        4000,
+        881
+      ]
+    },
+    "note": {
+      "x": 626,
+      "y": 847.90625,
+      "width": 696,
+      "height": 43.1875
+    },
+    "transparent": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "images": [
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/title-img.webp",
+        "width": 4000,
+        "height": 881
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/site-photo-1.webp",
+        "width": 1100,
+        "height": 314
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/site-photo-2.webp",
+        "width": 1100,
+        "height": 405
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/site-photo-3.webp",
+        "width": 1100,
+        "height": 391
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/site-reading-1.webp",
+        "width": 793,
+        "height": 350
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/site-reading-2.webp",
+        "width": 793,
+        "height": 350
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/site-reading-3.webp",
+        "width": 793,
+        "height": 490
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/site-reading-4.webp",
+        "width": 793,
+        "height": 391
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/site-plan.webp",
+        "width": 2236,
+        "height": 4193
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/poem-1.webp",
+        "width": 1400,
+        "height": 480
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/poem-2.webp",
+        "width": 1400,
+        "height": 480
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/poem-3.webp",
+        "width": 1400,
+        "height": 480
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/poem-4.webp",
+        "width": 1400,
+        "height": 480
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/poem-5.webp",
+        "width": 1400,
+        "height": 480
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/poem-6.webp",
+        "width": 1400,
+        "height": 480
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/drawing-analysis.webp",
+        "width": 2298,
+        "height": 1134
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/drawing-analysis2.webp",
+        "width": 2320,
+        "height": 1116
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/case-model-project.webp",
+        "width": 1300,
+        "height": 2024
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/explode-model.webp",
+        "width": 1900,
+        "height": 1409
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/explode-model-picture.webp",
+        "width": 1800,
+        "height": 1916
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/model-picture.webp",
+        "width": 1500,
+        "height": 1726
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/master-plan.webp",
+        "width": 3584,
+        "height": 1633
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/1st-floor-plan.webp",
+        "width": 2000,
+        "height": 1884
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/2nd-floor-plan.webp",
+        "width": 2400,
+        "height": 1761
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/3rd-floor-plan.webp",
+        "width": 2000,
+        "height": 2407
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/section-facade.webp",
+        "width": 3000,
+        "height": 1912
+      }
+    ],
+    "bad": [],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "links": [
+      "http://127.0.0.1:62112/blog-posts/building-in-the-song-style.html",
+      "http://127.0.0.1:62112/blog-posts/building-in-the-song-style.html",
+      "http://127.0.0.1:62112/blog-posts/building-in-the-song-style.html"
+    ],
+    "hero": {
+      "width": 390,
+      "height": 85.890625,
+      "fit": "contain",
+      "native": [
+        4000,
+        881
+      ]
+    },
+    "note": {
+      "x": 51.09375,
+      "y": 783.25,
+      "width": 319.796875,
+      "height": 107.96875
+    },
+    "transparent": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "images": [
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/title-img.webp",
+        "width": 4000,
+        "height": 881
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/site-photo-1.webp",
+        "width": 1100,
+        "height": 314
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/site-photo-2.webp",
+        "width": 1100,
+        "height": 405
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/site-photo-3.webp",
+        "width": 1100,
+        "height": 391
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/site-reading-1.webp",
+        "width": 793,
+        "height": 350
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/site-reading-2.webp",
+        "width": 793,
+        "height": 350
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/site-reading-3.webp",
+        "width": 793,
+        "height": 490
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/site-reading-4.webp",
+        "width": 793,
+        "height": 391
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/site-plan.webp",
+        "width": 2236,
+        "height": 4193
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/poem-1.webp",
+        "width": 1400,
+        "height": 480
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/poem-2.webp",
+        "width": 1400,
+        "height": 480
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/poem-3.webp",
+        "width": 1400,
+        "height": 480
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/poem-4.webp",
+        "width": 1400,
+        "height": 480
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/poem-5.webp",
+        "width": 1400,
+        "height": 480
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/poem-6.webp",
+        "width": 1400,
+        "height": 480
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/drawing-analysis.webp",
+        "width": 2298,
+        "height": 1134
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/drawing-analysis2.webp",
+        "width": 2320,
+        "height": 1116
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/case-model-project.webp",
+        "width": 1300,
+        "height": 2024
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/explode-model.webp",
+        "width": 1900,
+        "height": 1409
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/explode-model-picture.webp",
+        "width": 1800,
+        "height": 1916
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/model-picture.webp",
+        "width": 1500,
+        "height": 1726
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/master-plan.webp",
+        "width": 3584,
+        "height": 1633
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/1st-floor-plan.webp",
+        "width": 2000,
+        "height": 1884
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/2nd-floor-plan.webp",
+        "width": 2400,
+        "height": 1761
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/3rd-floor-plan.webp",
+        "width": 2000,
+        "height": 2407
+      },
+      {
+        "file": "http://127.0.0.1:62112/assets/projects/song/section-facade.webp",
+        "width": 3000,
+        "height": 1912
+      }
+    ],
+    "bad": [],
+    "errors": []
+  }
+]

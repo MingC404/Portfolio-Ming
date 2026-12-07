@@ -1,0 +1,354 @@
+[
+  {
+    "path": ".preview/song-review/hero-1536.png",
+    "bytes": 387249
+  },
+  {
+    "path": ".preview/song-review/hero-390.png",
+    "bytes": 198537
+  },
+  {
+    "path": ".preview/song-review/home-1536.png",
+    "bytes": 72090
+  },
+  {
+    "path": ".preview/song-review/home-390.png",
+    "bytes": 68262
+  },
+  {
+    "path": ".preview/song-review/model-1536.png",
+    "bytes": 294267
+  },
+  {
+    "path": ".preview/song-review/model-390.png",
+    "bytes": 141167
+  },
+  {
+    "path": ".preview/song-review/note-1536.png",
+    "bytes": 329559
+  },
+  {
+    "path": ".preview/song-review/note-390.png",
+    "bytes": 165869
+  },
+  {
+    "path": ".preview/song-review/painting-1536.png",
+    "bytes": 152689
+  },
+  {
+    "path": ".preview/song-review/painting-390.png",
+    "bytes": 40599
+  },
+  {
+    "path": ".preview/song-review/poem-labels.png",
+    "bytes": 268063
+  },
+  {
+    "path": ".preview/song-review/scene1-1536.png",
+    "bytes": 156570
+  },
+  {
+    "path": ".preview/song-review/scene1-390.png",
+    "bytes": 41406
+  },
+  {
+    "path": ".preview/song-review/scene6-1536.png",
+    "bytes": 180267
+  },
+  {
+    "path": ".preview/song-review/scene6-390.png",
+    "bytes": 46044
+  },
+  {
+    "path": ".preview/song-review/structure-1536.png",
+    "bytes": 227329
+  },
+  {
+    "path": ".preview/song-review/structure-390.png",
+    "bytes": 61068
+  },
+  {
+    "path": ".preview/song-review/technical-1536.png",
+    "bytes": 209049
+  },
+  {
+    "path": ".preview/song-review/technical-390.png",
+    "bytes": 53304
+  },
+  {
+    "path": ".preview/song-adjustment/assembly-1536.png",
+    "bytes": 457414
+  },
+  {
+    "path": ".preview/song-adjustment/assembly-390.png",
+    "bytes": 126106
+  },
+  {
+    "path": ".preview/song-adjustment/assembly-transparent-review.jpg",
+    "bytes": 339007
+  },
+  {
+    "path": ".preview/song-adjustment/assembly-transparent.webp",
+    "bytes": 362922
+  },
+  {
+    "path": ".preview/song-adjustment/beam-inspect.png",
+    "bytes": 503922
+  },
+  {
+    "path": ".preview/song-adjustment/frame-1536.png",
+    "bytes": 227325
+  },
+  {
+    "path": ".preview/song-adjustment/frame-390.png",
+    "bytes": 61048
+  },
+  {
+    "path": ".preview/song-adjustment/frame-transparent-review.jpg",
+    "bytes": 235418
+  },
+  {
+    "path": ".preview/song-adjustment/frame-transparent.webp",
+    "bytes": 567054
+  },
+  {
+    "path": ".preview/song-adjustment/hero-1536.png",
+    "bytes": 428324
+  },
+  {
+    "path": ".preview/song-adjustment/hero-390.png",
+    "bytes": 207442
+  },
+  {
+    "path": ".preview/song-adjustment/hero-focused.webp",
+    "bytes": 855586
+  },
+  {
+    "path": ".preview/song-adjustment/home-original-1536.png",
+    "bytes": 62201
+  },
+  {
+    "path": ".preview/song-adjustment/home-original-390.png",
+    "bytes": 59860
+  },
+  {
+    "path": ".preview/song-adjustment/home-section-1536.png",
+    "bytes": 62211
+  },
+  {
+    "path": ".preview/song-adjustment/home-section-390.png",
+    "bytes": 59886
+  },
+  {
+    "path": ".preview/song-adjustment/map-1536.png",
+    "bytes": 278288
+  },
+  {
+    "path": ".preview/song-adjustment/map-390.png",
+    "bytes": 166324
+  },
+  {
+    "path": ".preview/song-adjustment/model-1536.png",
+    "bytes": 275068
+  },
+  {
+    "path": ".preview/song-adjustment/model-390.png",
+    "bytes": 141775
+  },
+  {
+    "path": ".preview/song-adjustment/model-picture-restored-review.jpg",
+    "bytes": 380811
+  },
+  {
+    "path": ".preview/song-adjustment/model-picture-restored.webp",
+    "bytes": 3084110
+  },
+  {
+    "path": ".preview/song-adjustment/model-rgb.jpg",
+    "bytes": 690211
+  },
+  {
+    "path": ".preview/song-adjustment/section-1536.png",
+    "bytes": 340403
+  },
+  {
+    "path": ".preview/song-adjustment/section-390.png",
+    "bytes": 60293
+  },
+  {
+    "path": ".preview/song-adjustment/section-cover.webp",
+    "bytes": 120386
+  },
+  {
+    "path": ".preview/song-adjustment/site-1536.png",
+    "bytes": 421156
+  },
+  {
+    "path": ".preview/song-adjustment/site-390.png",
+    "bytes": 204632
+  },
+  {
+    "path": ".preview/song-adjustment/source-check.jpg",
+    "bytes": 384943
+  },
+  {
+    "path": ".preview/song-adjustment/strategies-1536.png",
+    "bytes": 48289
+  },
+  {
+    "path": ".preview/song-adjustment/strategies-390.png",
+    "bytes": 33093
+  },
+  {
+    "path": ".preview/song-cleanup/heritage-survey-1536.png",
+    "bytes": 62888
+  },
+  {
+    "path": ".preview/song-cleanup/heritage-survey-390.png",
+    "bytes": 58602
+  },
+  {
+    "path": ".preview/song-cleanup/hero-closed-1536.png",
+    "bytes": 435440
+  },
+  {
+    "path": ".preview/song-cleanup/hero-closed-390.png",
+    "bytes": 202753
+  },
+  {
+    "path": ".preview/song-cleanup/hero-closed-again-390.png",
+    "bytes": 202793
+  },
+  {
+    "path": ".preview/song-cleanup/hero-open-1536.png",
+    "bytes": 447758
+  },
+  {
+    "path": ".preview/song-cleanup/hero-open-390.png",
+    "bytes": 106930
+  },
+  {
+    "path": ".preview/song-cleanup/hero-reopened-1536.png",
+    "bytes": 447758
+  },
+  {
+    "path": ".preview/song-cleanup/song-architecture-1536.png",
+    "bytes": 72684
+  },
+  {
+    "path": ".preview/song-cleanup/song-architecture-390.png",
+    "bytes": 68846
+  },
+  {
+    "path": ".preview/song-final-tweaks/heritage-survey-1536.png",
+    "bytes": 67979
+  },
+  {
+    "path": ".preview/song-final-tweaks/heritage-survey-390.png",
+    "bytes": 63916
+  },
+  {
+    "path": ".preview/song-final-tweaks/hero-closed-1536.png",
+    "bytes": 528369
+  },
+  {
+    "path": ".preview/song-final-tweaks/hero-closed-390.png",
+    "bytes": 209563
+  },
+  {
+    "path": ".preview/song-final-tweaks/hero-closed-again-390.png",
+    "bytes": 209610
+  },
+  {
+    "path": ".preview/song-final-tweaks/hero-open-1536.png",
+    "bytes": 447758
+  },
+  {
+    "path": ".preview/song-final-tweaks/hero-open-390.png",
+    "bytes": 106930
+  },
+  {
+    "path": ".preview/song-final-tweaks/hero-reopened-1536.png",
+    "bytes": 447758
+  },
+  {
+    "path": ".preview/song-final-tweaks/song-architecture-1536.png",
+    "bytes": 72684
+  },
+  {
+    "path": ".preview/song-final-tweaks/song-architecture-390.png",
+    "bytes": 68846
+  },
+  {
+    "path": ".preview/song-final-tweaks/strategies-1536.png",
+    "bytes": 42127
+  },
+  {
+    "path": ".preview/song-final-tweaks/strategies-390.png",
+    "bytes": 30486
+  },
+  {
+    "path": ".preview/song-spacing/1st.jpg",
+    "bytes": 132525
+  },
+  {
+    "path": ".preview/song-spacing/2nd.jpg",
+    "bytes": 124318
+  },
+  {
+    "path": ".preview/song-spacing/3rd.jpg",
+    "bytes": 174505
+  },
+  {
+    "path": ".preview/song-spacing/floor-1-1536.png",
+    "bytes": 141898
+  },
+  {
+    "path": ".preview/song-spacing/floor-1-390.png",
+    "bytes": 61495
+  },
+  {
+    "path": ".preview/song-spacing/floor-2-1536.png",
+    "bytes": 161465
+  },
+  {
+    "path": ".preview/song-spacing/floor-2-390.png",
+    "bytes": 64844
+  },
+  {
+    "path": ".preview/song-spacing/floor-3-1536.png",
+    "bytes": 109932
+  },
+  {
+    "path": ".preview/song-spacing/floor-3-390.png",
+    "bytes": 42508
+  },
+  {
+    "path": ".preview/song-spacing/strategies-1536.png",
+    "bytes": 40839
+  },
+  {
+    "path": ".preview/song-spacing/strategies-390.png",
+    "bytes": 29879
+  },
+  {
+    "path": ".preview/song-adjustment/before.html",
+    "bytes": 24377
+  },
+  {
+    "path": ".preview/song-review/check.cjs",
+    "bytes": 6806
+  },
+  {
+    "path": ".preview/song-adjustment/check.cjs",
+    "bytes": 6389
+  },
+  {
+    "path": ".preview/song-cleanup/check.cjs",
+    "bytes": 4448
+  },
+  {
+    "path": ".preview/song-final-tweaks/check.cjs",
+    "bytes": 5303
+  }
+]

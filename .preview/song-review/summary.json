@@ -1,0 +1,209 @@
+{
+  "original_count": 17,
+  "original_bytes": 152978525,
+  "first_pass_bytes": 13558370,
+  "published_count": 27,
+  "published_bytes": 11686628,
+  "cleanup": [
+    {
+      "path": "assets/projects/song/poems.webp",
+      "bytes": 3118546,
+      "reason": "superseded whole-sheet or montage web export; split figures are referenced instead"
+    },
+    {
+      "path": "assets/projects/song/site-picture.webp",
+      "bytes": 343556,
+      "reason": "superseded whole-sheet or montage web export; split figures are referenced instead"
+    },
+    {
+      "path": "assets/projects/song/site-strategy.webp",
+      "bytes": 51424,
+      "reason": "superseded whole-sheet or montage web export; split figures are referenced instead"
+    },
+    {
+      "path": ".preview/song-review/00.jpg",
+      "bytes": 340528,
+      "reason": "temporary source enlargement or review rendering superseded by final browser screenshots"
+    },
+    {
+      "path": ".preview/song-review/01.jpg",
+      "bytes": 374154,
+      "reason": "temporary source enlargement or review rendering superseded by final browser screenshots"
+    },
+    {
+      "path": ".preview/song-review/02.jpg",
+      "bytes": 378388,
+      "reason": "temporary source enlargement or review rendering superseded by final browser screenshots"
+    },
+    {
+      "path": ".preview/song-review/03.jpg",
+      "bytes": 555632,
+      "reason": "temporary source enlargement or review rendering superseded by final browser screenshots"
+    },
+    {
+      "path": ".preview/song-review/04.jpg",
+      "bytes": 564204,
+      "reason": "temporary source enlargement or review rendering superseded by final browser screenshots"
+    },
+    {
+      "path": ".preview/song-review/05.jpg",
+      "bytes": 254974,
+      "reason": "temporary source enlargement or review rendering superseded by final browser screenshots"
+    },
+    {
+      "path": ".preview/song-review/06.jpg",
+      "bytes": 339023,
+      "reason": "temporary source enlargement or review rendering superseded by final browser screenshots"
+    },
+    {
+      "path": ".preview/song-review/07.jpg",
+      "bytes": 470291,
+      "reason": "temporary source enlargement or review rendering superseded by final browser screenshots"
+    },
+    {
+      "path": ".preview/song-review/08.jpg",
+      "bytes": 213150,
+      "reason": "temporary source enlargement or review rendering superseded by final browser screenshots"
+    },
+    {
+      "path": ".preview/song-review/09.jpg",
+      "bytes": 206834,
+      "reason": "temporary source enlargement or review rendering superseded by final browser screenshots"
+    },
+    {
+      "path": ".preview/song-review/10.jpg",
+      "bytes": 461882,
+      "reason": "temporary source enlargement or review rendering superseded by final browser screenshots"
+    },
+    {
+      "path": ".preview/song-review/11.jpg",
+      "bytes": 294391,
+      "reason": "temporary source enlargement or review rendering superseded by final browser screenshots"
+    },
+    {
+      "path": ".preview/song-review/12.jpg",
+      "bytes": 396577,
+      "reason": "temporary source enlargement or review rendering superseded by final browser screenshots"
+    },
+    {
+      "path": ".preview/song-review/13.jpg",
+      "bytes": 837555,
+      "reason": "temporary source enlargement or review rendering superseded by final browser screenshots"
+    },
+    {
+      "path": ".preview/song-review/14.jpg",
+      "bytes": 313899,
+      "reason": "temporary source enlargement or review rendering superseded by final browser screenshots"
+    },
+    {
+      "path": ".preview/song-review/15.jpg",
+      "bytes": 161890,
+      "reason": "temporary source enlargement or review rendering superseded by final browser screenshots"
+    },
+    {
+      "path": ".preview/song-review/16.jpg",
+      "bytes": 68892,
+      "reason": "temporary source enlargement or review rendering superseded by final browser screenshots"
+    },
+    {
+      "path": ".preview/song-review/candidate-master-plan.webp",
+      "bytes": 589734,
+      "reason": "temporary source enlargement or review rendering superseded by final browser screenshots"
+    },
+    {
+      "path": ".preview/song-review/candidate-site-plan.webp",
+      "bytes": 845764,
+      "reason": "temporary source enlargement or review rendering superseded by final browser screenshots"
+    },
+    {
+      "path": ".preview/song-review/drawing-analysis-localized.jpg",
+      "bytes": 196983,
+      "reason": "temporary source enlargement or review rendering superseded by final browser screenshots"
+    },
+    {
+      "path": ".preview/song-review/drawing-analysis2-localized.jpg",
+      "bytes": 255476,
+      "reason": "temporary source enlargement or review rendering superseded by final browser screenshots"
+    },
+    {
+      "path": ".preview/song-review/explode-model-labels0.png",
+      "bytes": 106020,
+      "reason": "temporary source enlargement or review rendering superseded by final browser screenshots"
+    },
+    {
+      "path": ".preview/song-review/explode-model-labels1.png",
+      "bytes": 36117,
+      "reason": "temporary source enlargement or review rendering superseded by final browser screenshots"
+    },
+    {
+      "path": ".preview/song-review/explode-model-localized.jpg",
+      "bytes": 253309,
+      "reason": "temporary source enlargement or review rendering superseded by final browser screenshots"
+    },
+    {
+      "path": ".preview/song-review/map-extra-labels.png",
+      "bytes": 155862,
+      "reason": "temporary source enlargement or review rendering superseded by final browser screenshots"
+    },
+    {
+      "path": ".preview/song-review/master-plan-labels0.png",
+      "bytes": 8889,
+      "reason": "temporary source enlargement or review rendering superseded by final browser screenshots"
+    },
+    {
+      "path": ".preview/song-review/master-plan-localized.jpg",
+      "bytes": 157834,
+      "reason": "temporary source enlargement or review rendering superseded by final browser screenshots"
+    },
+    {
+      "path": ".preview/song-review/poem-1-localized.jpg",
+      "bytes": 138744,
+      "reason": "temporary source enlargement or review rendering superseded by final browser screenshots"
+    },
+    {
+      "path": ".preview/song-review/poem-2-localized.jpg",
+      "bytes": 123982,
+      "reason": "temporary source enlargement or review rendering superseded by final browser screenshots"
+    },
+    {
+      "path": ".preview/song-review/poem-3-localized.jpg",
+      "bytes": 119918,
+      "reason": "temporary source enlargement or review rendering superseded by final browser screenshots"
+    },
+    {
+      "path": ".preview/song-review/poem-4-localized.jpg",
+      "bytes": 129803,
+      "reason": "temporary source enlargement or review rendering superseded by final browser screenshots"
+    },
+    {
+      "path": ".preview/song-review/poem-5-localized.jpg",
+      "bytes": 143052,
+      "reason": "temporary source enlargement or review rendering superseded by final browser screenshots"
+    },
+    {
+      "path": ".preview/song-review/poem-6-localized.jpg",
+      "bytes": 156015,
+      "reason": "temporary source enlargement or review rendering superseded by final browser screenshots"
+    },
+    {
+      "path": ".preview/song-review/site-plan-labels0.png",
+      "bytes": 463320,
+      "reason": "temporary source enlargement or review rendering superseded by final browser screenshots"
+    },
+    {
+      "path": ".preview/song-review/site-plan-labels1.png",
+      "bytes": 779129,
+      "reason": "temporary source enlargement or review rendering superseded by final browser screenshots"
+    },
+    {
+      "path": ".preview/song-review/site-plan-localized.jpg",
+      "bytes": 279353,
+      "reason": "temporary source enlargement or review rendering superseded by final browser screenshots"
+    },
+    {
+      "path": ".preview/song-review/site-strategy-localized.jpg",
+      "bytes": 111875,
+      "reason": "temporary source enlargement or review rendering superseded by final browser screenshots"
+    }
+  ]
+}

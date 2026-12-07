@@ -1,0 +1,134 @@
+[
+  {
+    "file": "assets/projects/song/poem-1.webp",
+    "source": "poems.png",
+    "size": [
+      1400,
+      480
+    ],
+    "bytes": 315020,
+    "encoding": "lossless WebP",
+    "localized": true
+  },
+  {
+    "file": "assets/projects/song/poem-2.webp",
+    "source": "poems.png",
+    "size": [
+      1400,
+      480
+    ],
+    "bytes": 295790,
+    "encoding": "lossless WebP",
+    "localized": true
+  },
+  {
+    "file": "assets/projects/song/poem-3.webp",
+    "source": "poems.png",
+    "size": [
+      1400,
+      480
+    ],
+    "bytes": 271716,
+    "encoding": "lossless WebP",
+    "localized": true
+  },
+  {
+    "file": "assets/projects/song/poem-4.webp",
+    "source": "poems.png",
+    "size": [
+      1400,
+      480
+    ],
+    "bytes": 310858,
+    "encoding": "lossless WebP",
+    "localized": true
+  },
+  {
+    "file": "assets/projects/song/poem-5.webp",
+    "source": "poems.png",
+    "size": [
+      1400,
+      480
+    ],
+    "bytes": 336952,
+    "encoding": "lossless WebP",
+    "localized": true
+  },
+  {
+    "file": "assets/projects/song/poem-6.webp",
+    "source": "poems.png",
+    "size": [
+      1400,
+      480
+    ],
+    "bytes": 378554,
+    "encoding": "lossless WebP",
+    "localized": true
+  },
+  {
+    "file": "assets/projects/song/drawing-analysis.webp",
+    "source": "drawing-analysis.png",
+    "size": [
+      2298,
+      1134
+    ],
+    "bytes": 800804,
+    "encoding": "lossless WebP",
+    "localized": true
+  },
+  {
+    "file": "assets/projects/song/drawing-analysis2.webp",
+    "source": "drawing-analysis2.png",
+    "size": [
+      2320,
+      1116
+    ],
+    "bytes": 1019708,
+    "encoding": "lossless WebP",
+    "localized": true
+  },
+  {
+    "file": "assets/projects/song/site-strategy.webp",
+    "source": "site-strategy.png",
+    "size": [
+      1263,
+      1811
+    ],
+    "bytes": 51424,
+    "encoding": "lossless WebP",
+    "localized": true
+  },
+  {
+    "file": "assets/projects/song/site-plan.webp",
+    "source": "site-plan.png",
+    "size": [
+      2236,
+      4193
+    ],
+    "bytes": 845764,
+    "encoding": "lossless WebP",
+    "localized": true
+  },
+  {
+    "file": "assets/projects/song/master-plan.webp",
+    "source": "master-plan.png",
+    "size": [
+      3584,
+      1633
+    ],
+    "bytes": 589734,
+    "encoding": "lossless WebP",
+    "localized": true
+  },
+  {
+    "file": "assets/projects/song/explode-model.webp",
+    "source": "explode-model.png",
+    "size": [
+      1900,
+      1409
+    ],
+    "bytes": 565092,
+    "encoding": "lossless WebP",
+    "localized": true
+  }
+]

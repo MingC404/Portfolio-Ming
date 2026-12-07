@@ -1,0 +1,76 @@
+[
+  {
+    "width": 1536,
+    "states": [
+      {
+        "open": true,
+        "src": "http://127.0.0.1:59284/assets/projects/song/title-img.webp",
+        "nw": 4000,
+        "nh": 881,
+        "w": 1156,
+        "h": 348.3125,
+        "fit": "cover",
+        "position": "0% 50%"
+      },
+      {
+        "open": false,
+        "src": "http://127.0.0.1:59284/assets/projects/song/title-img.webp",
+        "nw": 4000,
+        "nh": 881,
+        "w": 1536,
+        "h": 338.296875,
+        "fit": "cover",
+        "position": "0% 50%"
+      },
+      {
+        "open": true,
+        "src": "http://127.0.0.1:59284/assets/projects/song/title-img.webp",
+        "nw": 4000,
+        "nh": 881,
+        "w": 1156,
+        "h": 348.3125,
+        "fit": "cover",
+        "position": "0% 50%"
+      }
+    ],
+    "bad": [],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "states": [
+      {
+        "open": false,
+        "src": "http://127.0.0.1:59284/assets/projects/song/title-img.webp",
+        "nw": 4000,
+        "nh": 881,
+        "w": 390,
+        "h": 85.890625,
+        "fit": "cover",
+        "position": "0% 50%"
+      },
+      {
+        "open": true,
+        "src": "http://127.0.0.1:59284/assets/projects/song/title-img.webp",
+        "nw": 4000,
+        "nh": 881,
+        "w": 390,
+        "h": 117.5,
+        "fit": "cover",
+        "position": "0% 50%"
+      },
+      {
+        "open": false,
+        "src": "http://127.0.0.1:59284/assets/projects/song/title-img.webp",
+        "nw": 4000,
+        "nh": 881,
+        "w": 390,
+        "h": 85.890625,
+        "fit": "cover",
+        "position": "0% 50%"
+      }
+    ],
+    "bad": [],
+    "errors": []
+  }
+]

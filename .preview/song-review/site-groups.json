@@ -1,0 +1,107 @@
+[
+  {
+    "file": "assets/projects/song/site-photo-1.webp",
+    "source": "site-picture.png",
+    "crop": [
+      10,
+      8,
+      1488,
+      430
+    ],
+    "size": [
+      1100,
+      314
+    ],
+    "bytes": 117202
+  },
+  {
+    "file": "assets/projects/song/site-photo-2.webp",
+    "source": "site-picture.png",
+    "crop": [
+      10,
+      584,
+      1488,
+      1128
+    ],
+    "size": [
+      1100,
+      405
+    ],
+    "bytes": 109618
+  },
+  {
+    "file": "assets/projects/song/site-photo-3.webp",
+    "source": "site-picture.png",
+    "crop": [
+      10,
+      1154,
+      1488,
+      1680
+    ],
+    "size": [
+      1100,
+      391
+    ],
+    "bytes": 129084
+  },
+  {
+    "file": "assets/projects/song/site-reading-1.webp",
+    "source": "site-strategy.png",
+    "crop": [
+      470,
+      0,
+      1263,
+      350
+    ],
+    "size": [
+      793,
+      350
+    ],
+    "bytes": 8148
+  },
+  {
+    "file": "assets/projects/song/site-reading-2.webp",
+    "source": "site-strategy.png",
+    "crop": [
+      470,
+      500,
+      1263,
+      850
+    ],
+    "size": [
+      793,
+      350
+    ],
+    "bytes": 8556
+  },
+  {
+    "file": "assets/projects/song/site-reading-3.webp",
+    "source": "site-strategy.png",
+    "crop": [
+      470,
+      890,
+      1263,
+      1380
+    ],
+    "size": [
+      793,
+      490
+    ],
+    "bytes": 5736
+  },
+  {
+    "file": "assets/projects/song/site-reading-4.webp",
+    "source": "site-strategy.png",
+    "crop": [
+      470,
+      1420,
+      1263,
+      1811
+    ],
+    "size": [
+      793,
+      391
+    ],
+    "bytes": 10606
+  }
+]

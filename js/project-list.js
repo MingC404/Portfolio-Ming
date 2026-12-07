@@ -44,8 +44,15 @@ export const projects = [
   { id: 'baochuanchang', category: categories[3].id, name: 'Baochuanchang Reconstruction Study', description: 'A reconstruction study of Baochuanchang.', originalTitle: '宝船厂复原研究', format: 'Master’s thesis', selectedOrder: 3, needs: ['Confirm formal English thesis title'] },
   { id: 'bhaktapur', category: categories[3].id, name: 'Bhaktapur', format: 'Undergraduate thesis', description: 'An undergraduate architecture thesis focusing on religious space and everyday life.', needs: ['Confirm formal English thesis title'] },
   { id: 'nanjing-walls', category: categories[3].id, name: '南京城墙外郭保护规划', description: '南京城墙外郭的保护规划。', needs: ['Formal English title'] },
-  { id: 'song-architecture', category: categories[3].id, name: '宋式营造', description: '关于宋式营造的研究。', needs: ['Formal English title'] },
-  { id: 'heritage-survey', category: categories[3].id, name: '古建筑测绘', description: '古建筑测量与图纸记录。', needs: ['Formal English title'] },
+  {
+    id: 'song-architecture', category: categories[3].id, name: 'From Song Paintings to Timber Frames', originalTitle: '宋式营造',
+    format: 'Architectural History & Design',
+    description: 'A hilltop pavilion and garden design that draws on Song landscape paintings and traditional timber construction.',
+    mainLink: new URL('../blog-posts/building-in-the-song-style.html', import.meta.url).href,
+    titleImageLink: new URL('../assets/thumbnails/song.webp', import.meta.url).href,
+    status: 'published',
+  },
+  { id: 'heritage-survey', category: categories[3].id, name: '古建筑测绘', description: '古建筑测量与图纸记录。', titleImageLink: new URL('../assets/projects/song/section-facade.webp', import.meta.url).href, coverNote: 'Temporary cover from From Song Paintings to Timber Frames.', needs: ['Formal English title'] },
   {
     id: 'luantai-xizhao', category: categories[3].id, name: 'Phoenix Stage at Dusk', originalTitle: '鸾台夕照',
     format: 'Heritage Conservation & Adaptive Reuse',

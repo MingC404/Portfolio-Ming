@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>From Song Paintings to Timber Frames | Ming Cao</title>
+ <meta name="description" content="A hilltop pavilion and garden design that draws on Song landscape paintings and traditional timber construction.">
+ <meta name="theme-color" content="#A54836">
+ <link rel="icon" href="../assets/m.svg" type="image/svg+xml">
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;600;700&amp;display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="../css/styles.css">
+ <link rel="stylesheet" href="../css/blog-post.css">
+ <link rel="stylesheet" href="../css/sidebar.css">
+ <style>
+ .song-page .title-img-container { position: relative; height: auto; aspect-ratio: 14500 / 4369; }
+ .song-page .title-img-container > a { display: block; width: 100%; height: 100%; }
+ .song-page .title-img { display: block; object-fit: cover; object-position: left center; }
+ .song-page .main-blog { position: relative; top: auto; padding-bottom: 3rem; }
+ .song-page .blog-title { text-align: center; overflow-wrap: anywhere; font-weight: 400; }
+ .song-page .blog-subtitle { margin: 0 0 .5rem; color: var(--text-gray); font-size: 1.15rem; font-weight: 400; text-align: center; }
+ .song-page .info { max-width: 100%; margin: .5rem 0 1.25rem; }
+ .song-page .info-item { flex-wrap: wrap; text-align: center; }
+ .song-page .info-item dt { font-weight: 600; font-style: italic; }
+ .song-page .info-item dd { margin: 0; max-width: 100%; overflow-wrap: anywhere; }
+ .song-content { line-height: 1.8; text-align: left; }
+ .song-content p { margin: .75rem 0; }
+ .song-content h2 { color: var(--hero-reg); font-weight: 400; text-align: center; font-size: 1.35rem; margin: 1.75rem 0 .75rem; }
+ .song-content figure { margin: 1.5rem auto; width: 100%; min-width: 0; }
+ .song-content figure img { display: block; width: 100%; height: auto; margin: 0 auto; }
+ .song-content figcaption { color: var(--text-gray); font-size: .75rem; line-height: 1.7; margin-top: .65rem; }
+ .song-content .image-group { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; margin: 1.5rem 0; align-items: start; }
+ .song-content .image-group figure { margin: 0; }
+ .song-content .site-photos .site-photo-wide { grid-column: 1 / -1; }
+ .song-content .site-plan { width: min(32rem, 100%); }
+ .song-content .precedent-figure { width: min(28rem, 100%); }
+ .song-content .model-figure { width: min(32rem, 100%); }
+ .song-content .site-key { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .4rem 1.5rem; margin: .5rem 0 1.5rem; font-size: .75rem; }
+ .song-content .site-key div { display: flex; gap: .5rem; }
+ .song-content .site-key dt { color: var(--hero-reg); min-width: 1.5rem; font-weight: 600; }
+ .song-content .site-key dd { margin: 0; }
+ .song-content .poem-scenes { list-style: none; margin: 0; padding: 0; }
+ .song-content .design-note { display: block; margin-top: .35rem; }
+ .song-content .drawing-link { display: block; }
+ .song-content .drawing-link:focus-visible { outline: 2px solid var(--hero-reg); outline-offset: .3rem; }
+ .song-content sup { font-size: .7em; line-height: 0; margin-left: .15rem; }
+ .song-content .project-notes { font-size: .75rem; }
+ .song-content .project-notes ol { padding-left: 1.5rem; }
+ @media(max-width: 530px) {
+  .song-page .blog-title { font-size: 1.65rem; }
+  .song-content .image-group { grid-template-columns: 1fr; }
+  .song-content .site-key { grid-template-columns: 1fr; }
+ }
+ 
+ .song-content .site-photos > figure:not(.site-photo-wide) img { aspect-ratio: 3 / 1; object-fit: cover; object-position: center; }
+ .song-content .site-reading-rows { display: flex; flex-direction: column; gap: .5rem; margin: 1.5rem 0; }
+ .song-content .site-reading-row { display: grid; grid-template-columns: minmax(0, 24rem) 14rem; justify-content: center; gap: .75rem; align-items: center; min-height: 8rem; margin: 0; }
+ .song-content .site-reading-row .drawing-link { grid-column: 2; grid-row: 1; }
+ .song-content .site-reading-row figcaption strong { display: block; }
+ .song-content .site-reading-row figcaption { grid-column: 1; grid-row: 1; margin: 0; }
+ .song-content .site-plan-layout { display: grid; grid-template-columns: minmax(0, 1fr) 14.5rem; gap: 1.5rem; align-items: center; margin: 1.5rem 0; }
+ .song-content .site-plan-layout .site-plan { width: 100%; margin: 0; }
+ .song-content .site-plan-layout .site-key { display: flex; flex-direction: column; gap: .65rem; margin: 0; font-size: .75rem; }
+ .song-content .floor-plan { width: min(40rem, 100%); }
+ .song-content .floor-plan-third { width: min(23rem, 57.5%); }
+ @media (min-width: 1300px) {
+  .song-content .section-elevation { --drawing-width: min(56rem, calc(100vw - var(--sidebar-width) - 6rem)); width: var(--drawing-width); margin-left: calc((100% - var(--drawing-width)) / 2); margin-right: 0; }
+ }
+ @media (max-width: 700px) {
+  .song-content .site-plan-layout { grid-template-columns: 1fr; }
+  .song-content .site-plan-layout .site-plan { width: min(32rem, 100%); margin: 0 auto; }
+ }
+ @media (max-width: 530px) {
+  .song-content .site-photos > figure:not(.site-photo-wide) img { aspect-ratio: auto; object-fit: contain; }
+  .song-content .site-reading-row { grid-template-columns: minmax(0, 1fr) 7rem; gap: .75rem; min-height: 7rem; }
+ }
+
+ </style>
+</head>
+<body class="song-page">
+ <main class="main" id="main" title="From Song Paintings to Timber Frames">
+  <section class="title-img-container" aria-label="Landscape handscroll">
+   <a class="drawing-link" href="../assets/projects/song/title-img.webp" target="_blank" rel="noopener" aria-label="Open the complete Landscape as a Handscroll at full resolution">
+    <img class="title-img" src="../assets/projects/song/title-img.webp" alt="Complete landscape handscroll of the pavilion, garden buildings, causeway, hills and water; the display focuses on the main pavilion in either sidebar state." fetchpriority="high" decoding="async" width="4000" height="881">
+   </a>
+  </section>
+  <section class="gallery main-blog">
+   <header class="title-block">
+    <h1 class="blog-title">From Song Paintings to Timber Frames</h1>
+    <dl class="info">
+     <div class="info-item"><dt>year</dt><dd>2019</dd></div>
+     <div class="info-item"><dt>type</dt><dd>Architectural History &amp; Design</dd></div>
+     <div class="info-item"><dt>by</dt><dd>Ming Cao, Ziyu Liu, Yanru Gao</dd></div>
+     <div class="info-item"><dt>role</dt><dd>Collaborative Design</dd></div>
+    </dl>
+   </header>
+   <md-block class="song-content" aria-label="Project narrative">
+<section aria-labelledby="landscape-handscroll">
+ <h2 id="landscape-handscroll">Landscape as a Handscroll</h2>
+ <p>How can a building change the way we read a landscape? This project draws on landscape paintings from the Song dynasty (960–1279) to design a garden and a hilltop pavilion. We studied how buildings sit against mountains and along water in the paintings, then explored how those relationships could guide the garden layout and the views along its paths.</p>
+ <h3>Reading the Site</h3>
+ <div class="image-group site-photos">
+ <figure class="">
+ <a class="drawing-link" href="../assets/projects/song/site-photo-1.webp" target="_blank" rel="noopener" aria-label="Open Site photograph showing the exposed hill and its surrounding vegetation. at full resolution">
+  <img src="../assets/projects/song/site-photo-1.webp" alt="Site photograph showing the exposed hill and its surrounding vegetation." loading="lazy" decoding="async" width="1100" height="314">
+ </a>
+ <figcaption>The hill and its existing vegetation.</figcaption>
+</figure>
+ <figure class="">
+ <a class="drawing-link" href="../assets/projects/song/site-photo-2.webp" target="_blank" rel="noopener" aria-label="Open View across the water with the original brown line marking the landscape profile. at full resolution">
+  <img src="../assets/projects/song/site-photo-2.webp" alt="View across the water with the original brown line marking the landscape profile." loading="lazy" decoding="async" width="1100" height="405">
+ </a>
+ <figcaption>The landscape profile seen from the causeway.</figcaption>
+</figure>
+ <figure class="site-photo-wide">
+ <a class="drawing-link" href="../assets/projects/song/site-photo-3.webp" target="_blank" rel="noopener" aria-label="Open Site photograph with shaded hill masses showing the landscape profile. at full resolution">
+  <img src="../assets/projects/song/site-photo-3.webp" alt="Site photograph with shaded hill masses showing the landscape profile." loading="lazy" decoding="async" width="1100" height="391">
+ </a>
+ <figcaption>Reading the hill as a sequence of overlapping masses.</figcaption>
+</figure>
+ </div>
+ <h3>Shaping Hills and Water</h3>
+ <div class="site-reading-rows">
+ <figure class="site-reading-row">
+ <a class="drawing-link" href="../assets/projects/song/site-reading-1.webp" target="_blank" rel="noopener" aria-label="Open Layered-hill diagram retaining the original profiles and dashed viewing arrows. at full resolution">
+  <img src="../assets/projects/song/site-reading-1.webp" alt="Layered-hill diagram retaining the original profiles and dashed viewing arrows." loading="lazy" decoding="async" width="793" height="350">
+ </a>
+ <figcaption><strong>Layered hills.</strong> Break the hill into layers to create depth.</figcaption>
+</figure>
+ <figure class="site-reading-row">
+ <a class="drawing-link" href="../assets/projects/song/site-reading-2.webp" target="_blank" rel="noopener" aria-label="Open Diagram of horizontal distance with buildings on separate hill shoulders and directional arrows. at full resolution">
+  <img src="../assets/projects/song/site-reading-2.webp" alt="Diagram of horizontal distance with buildings on separate hill shoulders and directional arrows." loading="lazy" decoding="async" width="793" height="350">
+ </a>
+ <figcaption><strong>Horizontal distance.</strong> Outline the hill through its horizontal profile.</figcaption>
+</figure>
+ <figure class="site-reading-row">
+ <a class="drawing-link" href="../assets/projects/song/site-reading-3.webp" target="_blank" rel="noopener" aria-label="Open Diagram of vertical distance retaining the original tower silhouette and vertical arrows. at full resolution">
+  <img src="../assets/projects/song/site-reading-3.webp" alt="Diagram of vertical distance retaining the original tower silhouette and vertical arrows." loading="lazy" decoding="async" width="793" height="490">
+ </a>
+ <figcaption><strong>Vertical distance.</strong> Emphasize the vertical height of the hill.</figcaption>
+</figure>
+ <figure class="site-reading-row">
+ <a class="drawing-link" href="../assets/projects/song/site-reading-4.webp" target="_blank" rel="noopener" aria-label="Open Diagram of a route encircling the main view, retaining the original route and directional arrow. at full resolution">
+  <img src="../assets/projects/song/site-reading-4.webp" alt="Diagram of a route encircling the main view, retaining the original route and directional arrow." loading="lazy" decoding="async" width="793" height="391">
+ </a>
+ <figcaption><strong>Sequence.</strong> Circle the main view: conceal, then reveal.</figcaption>
+</figure>
+ </div>
+ <div class="site-plan-layout"><figure class="site-plan">
+ <a class="drawing-link" href="../assets/projects/song/site-plan.webp" target="_blank" rel="noopener" aria-label="Open Site plan with contour lines, paths, water, north arrow and numbered building keys. at full resolution">
+  <img src="../assets/projects/song/site-plan.webp" alt="Site plan with contour lines, paths, water, north arrow and numbered building keys." loading="lazy" decoding="async" width="2236" height="4193">
+ </a>
+ <figcaption>The garden route links buildings, slopes and water. Numbers correspond to the named stops in the key; a/b distinguish paired buildings.</figcaption>
+</figure>
+ <dl class="site-key"><div><dt>1</dt><dd>Open Plain Hall</dd></div><div><dt>2</dt><dd>Quiet Sitting Pavilion</dd></div><div><dt>3</dt><dd>Hillside Hall</dd></div><div><dt>4a</dt><dd>Sunset Tower</dd></div><div><dt>4b</dt><dd>Wild Goose Hall</dd></div><div><dt>5a</dt><dd>Laughter Pavilion</dd></div><div><dt>5b</dt><dd>White Cloud Studio</dd></div><div><dt>G</dt><dd>Ceremonial Gate</dd></div><div><dt>A</dt><dd>Flying Step Pavilion</dd></div><div><dt>B</dt><dd>Gentle Breeze Studio</dd></div><div><dt>C</dt><dd>Fragrant Mist Pavilion</dd></div></dl></div>
+</section>
+
+<section aria-labelledby="precedent-studies"><h2 id="precedent-studies">Precedent Studies</h2>
+ <section aria-labelledby="painting-studies"><h3 id="painting-studies">Pavilions in Landscape Paintings</h3>
+ <figure class="">
+ <a class="drawing-link" href="../assets/projects/song/drawing-analysis.webp" target="_blank" rel="noopener" aria-label="Open Song landscape painting studies pairing building and water diagrams with their original paintings. at full resolution">
+  <img src="../assets/projects/song/drawing-analysis.webp" alt="Song landscape painting studies pairing building and water diagrams with their original paintings." loading="lazy" decoding="async" width="2298" height="1134">
+ </a>
+ <figcaption><strong>Buildings and Water.</strong> The studies compare how buildings face the water, how main and secondary buildings sit along the shore, and where covered walks connect them.</figcaption>
+</figure>
+ <figure class="">
+ <a class="drawing-link" href="../assets/projects/song/drawing-analysis2.webp" target="_blank" rel="noopener" aria-label="Open Song landscape painting studies comparing building orientation, contours, slope and courtyard groupings. at full resolution">
+  <img src="../assets/projects/song/drawing-analysis2.webp" alt="Song landscape painting studies comparing building orientation, contours, slope and courtyard groupings." loading="lazy" decoding="async" width="2320" height="1116">
+ </a>
+ <figcaption><strong>Buildings and Terrain.</strong> The studies compare how buildings follow or cross contour lines, step up a slope, and cluster around courtyards.</figcaption>
+</figure>
+ </section><section aria-labelledby="feiyun-tower"><h3 id="feiyun-tower">Precedent Study: Feiyun Tower</h3>
+ <p>We studied the timber frame of Feiyun Tower (Tower of Soaring Clouds), a Ming dynasty (1368–1644) precedent, and used the <em>Yingzao Fashi</em><sup><a id="ref-yingzao" href="#note-yingzao" role="doc-noteref" aria-label="Note 1">1</a></sup> to size the timber members. We then built a 1:50 model with scaled joinery wherever possible. The model let us test which pieces had to go in first and how they supported the pieces that followed.</p>
+</section></section>
+<section aria-labelledby="pavilion-design">
+ <h2 id="pavilion-design">Designing the Pavilion</h2>
+ <h3>Sizing Timber Members</h3>
+ <figure class="">
+ <a class="drawing-link" href="../assets/projects/song/frame-transparent.webp" target="_blank" rel="noopener" aria-label="Open Exploded pavilion timber-frame drawing with English labels for roof posts, cai grades, projecting bays, galleries and the level-one veranda. at full resolution">
+  <img src="../assets/projects/song/frame-transparent.webp" alt="Exploded pavilion timber-frame drawing with English labels for roof posts, cai grades, projecting bays, galleries and the level-one veranda." loading="lazy" decoding="async" width="1900" height="1409">
+ </a>
+ <figcaption><strong>Overall Timber Frame.</strong> Roof and continuous posts use cai grade 5; verandas, galleries and projecting bays use cai grade 6. Original structural leaders are retained.</figcaption>
+</figure>
+ <h3>Timber Frame Assembly</h3>
+ <figure class="">
+ <a class="drawing-link" href="../assets/projects/song/assembly-transparent.webp" target="_blank" rel="noopener" aria-label="Open Six model photographs showing the roof frame, bracket sets, structural bays and timber connections. at full resolution">
+  <img src="../assets/projects/song/assembly-transparent.webp" alt="Six model photographs showing the roof frame, bracket sets, structural bays and timber connections." loading="lazy" decoding="async" width="1800" height="1916">
+ </a>
+ <figcaption>Timber Frame Assembly: scaled components, connections and the relationship between successive frame members.</figcaption>
+</figure>
+ <h3>Building the 1:50 Model</h3>
+ <figure class="model-figure">
+ <a class="drawing-link" href="../assets/projects/song/model-picture-restored.webp" target="_blank" rel="noopener" aria-label="Open Complete 1:50 timber model with its base, projecting galleries, bracket sets and roof-frame members. at full resolution">
+  <img src="../assets/projects/song/model-picture-restored.webp" alt="Complete 1:50 timber model with its base, projecting galleries, bracket sets and roof-frame members." loading="lazy" decoding="async" width="2232" height="2564">
+ </a>
+ <figcaption>The 1:50 physical model is approximately 1.24 m tall and is archived in the department library.</figcaption>
+</figure>
+</section>
+<section aria-labelledby="building-layout">
+ <h2 id="building-layout">Building Layout</h2>
+ <figure class="">
+ <a class="drawing-link" href="../assets/projects/song/master-plan.webp" target="_blank" rel="noopener" aria-label="Open Roof and building layout with paths, surrounding contours, planting and water. at full resolution">
+  <img src="../assets/projects/song/master-plan.webp" alt="Roof and building layout with paths, surrounding contours, planting and water." loading="lazy" decoding="async" width="3584" height="1633">
+ </a>
+ <figcaption>Building Layout: the pavilion and adjoining buildings respond to the hill and water.</figcaption>
+</figure>
+ <figure class="floor-plan">
+ <a class="drawing-link" href="../assets/projects/song/1st-floor-plan.webp" target="_blank" rel="noopener" aria-label="Open First-floor drawing combining the pavilion layout and timber framing. at full resolution">
+  <img src="../assets/projects/song/1st-floor-plan.webp" alt="First-floor drawing combining the pavilion layout and timber framing." loading="lazy" decoding="async" width="2000" height="1884">
+ </a>
+ <figcaption>First-floor plan and timber framing.</figcaption>
+</figure>
+ <figure class="floor-plan">
+ <a class="drawing-link" href="../assets/projects/song/2nd-floor-plan.webp" target="_blank" rel="noopener" aria-label="Open Second-floor drawing showing the connecting gallery and timber framing. at full resolution">
+  <img src="../assets/projects/song/2nd-floor-plan.webp" alt="Second-floor drawing showing the connecting gallery and timber framing." loading="lazy" decoding="async" width="2400" height="1761">
+ </a>
+ <figcaption>Second-floor plan, connecting gallery and timber framing.</figcaption>
+</figure>
+ <figure class="floor-plan floor-plan-third">
+ <a class="drawing-link" href="../assets/projects/song/3rd-floor-plan.webp" target="_blank" rel="noopener" aria-label="Open Third-floor drawing pairing the roof geometry with its timber frame. at full resolution">
+  <img src="../assets/projects/song/3rd-floor-plan.webp" alt="Third-floor drawing pairing the roof geometry with its timber frame." loading="lazy" decoding="async" width="2000" height="2407">
+ </a>
+ <figcaption>Third-floor plan and roof framing.</figcaption>
+</figure>
+ <figure class="section-elevation">
+ <a class="drawing-link" href="../assets/projects/song/section-facade.webp" target="_blank" rel="noopener" aria-label="Open Complete section and elevation through the pavilion, galleries and adjoining hill landscape. at full resolution">
+  <img src="../assets/projects/song/section-facade.webp" alt="Complete section and elevation through the pavilion, galleries and adjoining hill landscape." loading="lazy" decoding="async" width="3000" height="1912">
+ </a>
+ <figcaption>Section and elevation: the pavilion’s internal levels, projecting galleries and relationship to the terrain.</figcaption>
+</figure>
+</section>
+<aside class="project-notes" aria-labelledby="project-notes" role="doc-endnotes">
+ <h2 id="project-notes">Note</h2>
+ <ol><li id="note-yingzao" role="doc-endnote"><em>Yingzao Fashi</em> (Building Standards) is a Northern Song building manual compiled by Li Jie and published in 1103. It sets out standards for construction methods and materials. <a href="#ref-yingzao" aria-label="Return to note reference">↩</a></li></ol>
+</aside>
+<p><a href="../index.html#heritage-research-conservation">← Back to Projects</a></p></md-block>
+  </section>
+ </main>
+ <nav class="sidebar" id="sidebar" aria-label="Main navigation">
+  <button class="sidebar-toggle" id="sidebar-toggle" type="button" aria-label="Collapse sidebar" aria-expanded="true" aria-controls="sidebar-main"><span aria-hidden="true">&#9776;</span></button>
+ </nav>
+ <script type="module" src="../js/sidebar.js"></script>
+</body>
+</html>
