@@ -52,7 +52,7 @@ export const projects = [
     titleImageLink: new URL('../assets/thumbnails/song.webp', import.meta.url).href,
     status: 'published',
   },
-  { id: 'heritage-survey', category: categories[3].id, name: '古建筑测绘', description: '古建筑测量与图纸记录。', titleImageLink: new URL('../assets/projects/song/section-facade.webp', import.meta.url).href, coverNote: 'Temporary cover from From Song Paintings to Timber Frames.', needs: ['Formal English title'] },
+  { id: 'heritage-survey', category: categories[3].id, name: 'Historic Building Survey', description: 'A measured survey of Wanghe Lou (Crane-Watching Tower), a historic courtyard residence near the Qinhuai River (Nanjing’s historic city waterway). The survey documents its courtyard layout and timber construction.', titleImageLink: new URL('../assets/thumbnails/historic-building-survey.webp', import.meta.url).href },
   {
     id: 'luantai-xizhao', category: categories[3].id, name: 'Phoenix Stage at Dusk', originalTitle: '鸾台夕照',
     format: 'Heritage Conservation & Adaptive Reuse',
@@ -63,7 +63,7 @@ export const projects = [
   },
   { id: 'subaru-wrx', category: categories[4].id, name: 'Subaru WRX Repair Data Analysis', description: 'An analysis of Subaru WRX repair data.' },
   { id: 'jellynerds', category: categories[4].id, name: 'Jellynerds', description: 'A Chinese-language art history podcast and related creative work.' },
-  { id: 'biennale-yuan', category: categories[4].id, name: '双年展「院儿」', description: 'Thematic drawing and video production.', needs: ['Formal English title'] },
+  { id: 'biennale-yuan', category: categories[4].id, name: 'Yuan’er (Courtyard Life)', description: 'Drawings for the China Pavilion at the 2021 Venice Architecture Biennale, exploring Yuan’er (Courtyard Life) through a historic space in the Forbidden City.', mainLink: new URL('../blog-posts/yuaner-courtyard-life.html', import.meta.url).href, titleImageLink: new URL('../assets/thumbnails/yuaner.webp', import.meta.url).href, format: 'Exhibition Collaboration', status: 'published' },
 ].map(project => ({ status: 'pending', mainLink: '', titleImageLink: '', needs: [], ...project }));
 export const visibleProjects = projects.filter(project => project.status !== 'deferred');
 export const publishedProjects = projects.filter(project => project.status === 'published' && project.mainLink);

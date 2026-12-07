@@ -1,0 +1,35 @@
+[
+  {
+    "source": "assets/projects/yuan'er/1.png",
+    "source_bytes": 3175242,
+    "sha256": "34908d74de02a104b4ecd93a6f5fa8de5eabb16764ad13f234744d3153d06ae1",
+    "web": "assets/projects/yuan'er/courtyard-overview.webp",
+    "size": [
+      1600,
+      2335
+    ],
+    "bytes": 3813192
+  },
+  {
+    "source": "assets/projects/yuan'er/3.jpg",
+    "source_bytes": 1044573,
+    "sha256": "b1842221f17fc1e22faa0d7cf583e3934687cb33b5b21c326998a8c600e9631d",
+    "web": "assets/projects/yuan'er/courtyard-relationship.webp",
+    "size": [
+      1600,
+      2521
+    ],
+    "bytes": 3451454
+  },
+  {
+    "source": "assets/projects/yuan'er/2.jpg",
+    "source_bytes": 2341260,
+    "sha256": "471b480192780d3a978c04f4e5bbc6e00e8afe3039962c1e422d49db93d1cc4c",
+    "web": "assets/projects/yuan'er/courtyard-detail.webp",
+    "size": [
+      1396,
+      2119
+    ],
+    "bytes": 3339946
+  }
+]
