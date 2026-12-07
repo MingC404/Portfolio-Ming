@@ -1,0 +1,852 @@
+[
+  {
+    "slug": "courtyard-housing",
+    "width": 1536,
+    "data": [
+      {
+        "file": "title-img.webp",
+        "native": [
+          2800,
+          1449
+        ],
+        "display": [
+          1156,
+          444.609375
+        ],
+        "objectFit": "cover",
+        "objectPosition": "50% 60%"
+      },
+      {
+        "file": "site-analysis-roads.webp",
+        "native": [
+          958,
+          736
+        ],
+        "display": [
+          272,
+          208
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "site-analysis-context.webp",
+        "native": [
+          888,
+          730
+        ],
+        "display": [
+          272,
+          208
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "site-strategy.webp",
+        "native": [
+          2216,
+          1151
+        ],
+        "display": [
+          544,
+          282.546875
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "design-strategy.webp",
+        "native": [
+          1029,
+          2166
+        ],
+        "display": [
+          320,
+          673.578125
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "households-a.webp",
+        "native": [
+          634,
+          198
+        ],
+        "display": [
+          180.734375,
+          56.4375
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "households-b.webp",
+        "native": [
+          635,
+          196
+        ],
+        "display": [
+          181.015625,
+          55.859375
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "households-c.webp",
+        "native": [
+          558,
+          449
+        ],
+        "display": [
+          159.0625,
+          127.984375
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "ventilation-strategy.webp",
+        "native": [
+          1914,
+          365
+        ],
+        "display": [
+          512,
+          97.625
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "unit-types-a.webp",
+        "native": [
+          2160,
+          2320
+        ],
+        "display": [
+          720,
+          773.328125
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "unit-types-b.webp",
+        "native": [
+          2160,
+          2390
+        ],
+        "display": [
+          720,
+          796.65625
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "unit-types-c1.webp",
+        "native": [
+          2160,
+          2304
+        ],
+        "display": [
+          720,
+          768
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "unit-types-c2.webp",
+        "native": [
+          2160,
+          2273
+        ],
+        "display": [
+          720,
+          757.65625
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "cluster-a.webp",
+        "native": [
+          1947,
+          2223
+        ],
+        "display": [
+          540.609375,
+          617.234375
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "cluster-b.webp",
+        "native": [
+          2286,
+          1832
+        ],
+        "display": [
+          634.75,
+          508.6875
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "cluster-c.webp",
+        "native": [
+          2593,
+          2164
+        ],
+        "display": [
+          720,
+          600.875
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "courtyard-view.webp",
+        "native": [
+          1600,
+          1078
+        ],
+        "display": [
+          720,
+          485.09375
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      }
+    ],
+    "alpha": {
+      "transparent": 1893434,
+      "total": 4909680
+    },
+    "bad": []
+  },
+  {
+    "slug": "courtyard-housing",
+    "width": 390,
+    "data": [
+      {
+        "file": "title-img.webp",
+        "native": [
+          2800,
+          1449
+        ],
+        "display": [
+          390,
+          195
+        ],
+        "objectFit": "cover",
+        "objectPosition": "50% 60%"
+      },
+      {
+        "file": "site-analysis-roads.webp",
+        "native": [
+          958,
+          736
+        ],
+        "display": [
+          272,
+          208
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "site-analysis-context.webp",
+        "native": [
+          888,
+          730
+        ],
+        "display": [
+          272,
+          208
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "site-strategy.webp",
+        "native": [
+          2216,
+          1151
+        ],
+        "display": [
+          343.796875,
+          178.5625
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "design-strategy.webp",
+        "native": [
+          1029,
+          2166
+        ],
+        "display": [
+          302.53125,
+          636.8125
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "households-a.webp",
+        "native": [
+          634,
+          198
+        ],
+        "display": [
+          180.734375,
+          56.4375
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "households-b.webp",
+        "native": [
+          635,
+          196
+        ],
+        "display": [
+          181.015625,
+          55.859375
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "households-c.webp",
+        "native": [
+          558,
+          449
+        ],
+        "display": [
+          159.0625,
+          127.984375
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "ventilation-strategy.webp",
+        "native": [
+          1914,
+          365
+        ],
+        "display": [
+          343.796875,
+          65.546875
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "unit-types-a.webp",
+        "native": [
+          2160,
+          2320
+        ],
+        "display": [
+          343.796875,
+          369.25
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "unit-types-b.webp",
+        "native": [
+          2160,
+          2390
+        ],
+        "display": [
+          343.796875,
+          380.390625
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "unit-types-c1.webp",
+        "native": [
+          2160,
+          2304
+        ],
+        "display": [
+          343.796875,
+          366.703125
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "unit-types-c2.webp",
+        "native": [
+          2160,
+          2273
+        ],
+        "display": [
+          343.796875,
+          361.78125
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "cluster-a.webp",
+        "native": [
+          1947,
+          2223
+        ],
+        "display": [
+          258.140625,
+          294.71875
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "cluster-b.webp",
+        "native": [
+          2286,
+          1832
+        ],
+        "display": [
+          303.078125,
+          242.875
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "cluster-c.webp",
+        "native": [
+          2593,
+          2164
+        ],
+        "display": [
+          343.796875,
+          286.90625
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "courtyard-view.webp",
+        "native": [
+          1600,
+          1078
+        ],
+        "display": [
+          343.796875,
+          231.625
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      }
+    ],
+    "alpha": {
+      "transparent": 1893434,
+      "total": 4909680
+    },
+    "bad": []
+  },
+  {
+    "slug": "crab-field-transit-hub",
+    "width": 1536,
+    "data": [
+      {
+        "file": "hero.webp",
+        "native": [
+          1549,
+          352
+        ],
+        "display": [
+          1156,
+          262.6875
+        ],
+        "objectFit": "cover",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "site-model.webp",
+        "native": [
+          1600,
+          754
+        ],
+        "display": [
+          720,
+          339.296875
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "site-strategy-1.webp",
+        "native": [
+          1500,
+          924
+        ],
+        "display": [
+          348,
+          214.359375
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "site-strategy-2.webp",
+        "native": [
+          1500,
+          939
+        ],
+        "display": [
+          348,
+          217.84375
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "market-plan-detail.webp",
+        "native": [
+          2000,
+          1100
+        ],
+        "display": [
+          720,
+          396
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "vehicle-routes.webp",
+        "native": [
+          2000,
+          1675
+        ],
+        "display": [
+          576,
+          482.390625
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "transfer-routes.webp",
+        "native": [
+          2000,
+          1693
+        ],
+        "display": [
+          576,
+          487.578125
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "pedestrian-routes.webp",
+        "native": [
+          2000,
+          1681
+        ],
+        "display": [
+          576,
+          484.125
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "structure-model.webp",
+        "native": [
+          1600,
+          849
+        ],
+        "display": [
+          720,
+          382.046875
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "market-space-1.webp",
+        "native": [
+          1000,
+          479
+        ],
+        "display": [
+          348,
+          166.6875
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "market-space-2.webp",
+        "native": [
+          1000,
+          493
+        ],
+        "display": [
+          348,
+          171.5625
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "detail-column.webp",
+        "native": [
+          1000,
+          691
+        ],
+        "display": [
+          348,
+          240.453125
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "detail-front.webp",
+        "native": [
+          1000,
+          689
+        ],
+        "display": [
+          348,
+          239.765625
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "ground-floor.webp",
+        "native": [
+          2400,
+          3239
+        ],
+        "display": [
+          640,
+          863.71875
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      }
+    ],
+    "alpha": {
+      "transparent": 2649013,
+      "total": 3350000
+    },
+    "bad": []
+  },
+  {
+    "slug": "crab-field-transit-hub",
+    "width": 390,
+    "data": [
+      {
+        "file": "hero.webp",
+        "native": [
+          1549,
+          352
+        ],
+        "display": [
+          390,
+          88.609375
+        ],
+        "objectFit": "cover",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "site-model.webp",
+        "native": [
+          1600,
+          754
+        ],
+        "display": [
+          343.796875,
+          162
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "site-strategy-1.webp",
+        "native": [
+          1500,
+          924
+        ],
+        "display": [
+          343.796875,
+          211.765625
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "site-strategy-2.webp",
+        "native": [
+          1500,
+          939
+        ],
+        "display": [
+          343.796875,
+          215.203125
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "market-plan-detail.webp",
+        "native": [
+          2000,
+          1100
+        ],
+        "display": [
+          343.796875,
+          189.078125
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "vehicle-routes.webp",
+        "native": [
+          2000,
+          1675
+        ],
+        "display": [
+          343.796875,
+          287.921875
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "transfer-routes.webp",
+        "native": [
+          2000,
+          1693
+        ],
+        "display": [
+          343.796875,
+          291.015625
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "pedestrian-routes.webp",
+        "native": [
+          2000,
+          1681
+        ],
+        "display": [
+          343.796875,
+          288.953125
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "structure-model.webp",
+        "native": [
+          1600,
+          849
+        ],
+        "display": [
+          343.796875,
+          182.421875
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "market-space-1.webp",
+        "native": [
+          1000,
+          479
+        ],
+        "display": [
+          343.796875,
+          164.671875
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "market-space-2.webp",
+        "native": [
+          1000,
+          493
+        ],
+        "display": [
+          343.796875,
+          169.484375
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "detail-column.webp",
+        "native": [
+          1000,
+          691
+        ],
+        "display": [
+          343.796875,
+          237.5625
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "detail-front.webp",
+        "native": [
+          1000,
+          689
+        ],
+        "display": [
+          343.796875,
+          236.875
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      {
+        "file": "ground-floor.webp",
+        "native": [
+          2400,
+          3239
+        ],
+        "display": [
+          343.796875,
+          463.96875
+        ],
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      }
+    ],
+    "alpha": {
+      "transparent": 2649013,
+      "total": 3350000
+    },
+    "bad": []
+  }
+]

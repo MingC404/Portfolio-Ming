@@ -1,0 +1,872 @@
+{
+  "courtyard-housing": {
+    "before": [
+      {
+        "path": "assets/projects/courtyard-housing/cluster-a.webp",
+        "bytes": 480126,
+        "size": [
+          1947,
+          2223
+        ],
+        "mode": "RGBA",
+        "alpha": true,
+        "sha256": "c4c578fda00610444e83b67f09cbdac286950d2059c458bb90bdfebae3d90e4d"
+      },
+      {
+        "path": "assets/projects/courtyard-housing/cluster-b.webp",
+        "bytes": 724584,
+        "size": [
+          2286,
+          1832
+        ],
+        "mode": "RGBA",
+        "alpha": true,
+        "sha256": "493e8d160de1da114d46e0120e2b6529563fb9a589097debbbacc8d8b522369d"
+      },
+      {
+        "path": "assets/projects/courtyard-housing/cluster-c.webp",
+        "bytes": 833880,
+        "size": [
+          2593,
+          2164
+        ],
+        "mode": "RGBA",
+        "alpha": true,
+        "sha256": "78752485da7404c1a0d1feee2ef5d0c4dfc6f7b1ec3c373fa9090ef3fbfee443"
+      },
+      {
+        "path": "assets/projects/courtyard-housing/courtyard-view.webp",
+        "bytes": 702192,
+        "size": [
+          1800,
+          1213
+        ],
+        "mode": "RGB",
+        "alpha": false,
+        "sha256": "7f5acbd23d82edf736b9b0be5a0a854ff7a366dc76e828f0b00422a73758b12c"
+      },
+      {
+        "path": "assets/projects/courtyard-housing/design-strategy.webp",
+        "bytes": 673004,
+        "size": [
+          1029,
+          2166
+        ],
+        "mode": "RGBA",
+        "alpha": true,
+        "sha256": "5966a87a57b901bcc94fe1436f40a6aa1ed1099ed3b9598d6fced143cf06b4a6"
+      },
+      {
+        "path": "assets/projects/courtyard-housing/households-a.webp",
+        "bytes": 18094,
+        "size": [
+          634,
+          198
+        ],
+        "mode": "RGBA",
+        "alpha": true,
+        "sha256": "3441a50052bb0622264c0d6d0033fd545844bec765209764f2bebf85d79e4f14"
+      },
+      {
+        "path": "assets/projects/courtyard-housing/households-b.webp",
+        "bytes": 17036,
+        "size": [
+          635,
+          196
+        ],
+        "mode": "RGBA",
+        "alpha": true,
+        "sha256": "d8e7f600090d32c990b8ee84905392c8de65152a937c8fc8c3ae3de69381cb2e"
+      },
+      {
+        "path": "assets/projects/courtyard-housing/households-c.webp",
+        "bytes": 34256,
+        "size": [
+          558,
+          449
+        ],
+        "mode": "RGBA",
+        "alpha": true,
+        "sha256": "13fd7f20e8633ab5b5f15d236af2031eb40b097b80e44c40149ff9d30bb50bba"
+      },
+      {
+        "path": "assets/projects/courtyard-housing/site-analysis-context.webp",
+        "bytes": 166690,
+        "size": [
+          888,
+          730
+        ],
+        "mode": "RGBA",
+        "alpha": true,
+        "sha256": "e167c7a42bc28b1895dc76b776a589fdd11845cada65781ef268e9c009e74ce1"
+      },
+      {
+        "path": "assets/projects/courtyard-housing/site-analysis-roads.webp",
+        "bytes": 212194,
+        "size": [
+          958,
+          736
+        ],
+        "mode": "RGBA",
+        "alpha": true,
+        "sha256": "57dcf3c9b46fb051817bb6123515c434eb4678024925b1d5fd66919b1aef9d6a"
+      },
+      {
+        "path": "assets/projects/courtyard-housing/site-strategy.webp",
+        "bytes": 108168,
+        "size": [
+          2216,
+          1151
+        ],
+        "mode": "RGBA",
+        "alpha": true,
+        "sha256": "05291746320fdfbd0f8ec0ffd3a83dadb6d64951e347b61a1df3acda7efa8fbb"
+      },
+      {
+        "path": "assets/projects/courtyard-housing/title-img.webp",
+        "bytes": 793418,
+        "size": [
+          2800,
+          1449
+        ],
+        "mode": "RGB",
+        "alpha": false,
+        "sha256": "2ddfb83281768ab659e104625bfdc219f201d045e7eb58699f0a2d7919e5d444"
+      },
+      {
+        "path": "assets/projects/courtyard-housing/unit-types-a.webp",
+        "bytes": 1989658,
+        "size": [
+          2160,
+          2320
+        ],
+        "mode": "RGBA",
+        "alpha": true,
+        "sha256": "ea95321f2b14df0c256d554ccd7c2628313a7201a583cfe72a427a8dddfd3d65"
+      },
+      {
+        "path": "assets/projects/courtyard-housing/unit-types-b.webp",
+        "bytes": 2699692,
+        "size": [
+          2160,
+          2390
+        ],
+        "mode": "RGBA",
+        "alpha": true,
+        "sha256": "72ad85399b6fa27dfa56de19422f69e90176d30b71ad88a6368224ca9a3e3d4a"
+      },
+      {
+        "path": "assets/projects/courtyard-housing/unit-types-c1.webp",
+        "bytes": 2041466,
+        "size": [
+          2160,
+          2304
+        ],
+        "mode": "RGBA",
+        "alpha": true,
+        "sha256": "724b449cc709b89a5f4f913efe885abe15797d0ef1863c09113097f837f3b29e"
+      },
+      {
+        "path": "assets/projects/courtyard-housing/unit-types-c2.webp",
+        "bytes": 1716458,
+        "size": [
+          2160,
+          2273
+        ],
+        "mode": "RGBA",
+        "alpha": true,
+        "sha256": "3476634d2ea4f48d72c2808470ab9b15dc9648ebb9bdbf6009d67fdbfe747af6"
+      },
+      {
+        "path": "assets/projects/courtyard-housing/ventilation-strategy.webp",
+        "bytes": 37508,
+        "size": [
+          1914,
+          365
+        ],
+        "mode": "RGBA",
+        "alpha": true,
+        "sha256": "2e2bc0d4562d008192b8037cd56bd61a71f351eaabcfbd1c8e7a9ec2529ab4ff"
+      },
+      {
+        "path": "assets/thumbnails/courtyard-housing.png",
+        "bytes": 231562,
+        "size": [
+          802,
+          514
+        ],
+        "mode": "RGB",
+        "alpha": false,
+        "sha256": "3ef05c9c8413bff055076479d283aa719c22e528bf5a3b1ec6f5f5bb3771dd10"
+      }
+    ],
+    "originals": [
+      {
+        "path": "assets/projects/courtyard-housing/courtyard-clusters.png",
+        "bytes": 19486537,
+        "sha256": "13dc89615b44404ee5bbeac2ea68f1b95fff787b5126766335fa8af7a93d067c"
+      },
+      {
+        "path": "assets/projects/courtyard-housing/site-analysis.png",
+        "bytes": 1119747,
+        "sha256": "8d419d1f50331bac33ea61b4e281c7b7f00a71ee2fd95accf55316188a7fc56d"
+      },
+      {
+        "path": "assets/projects/courtyard-housing/site-analysis1.png",
+        "bytes": 27125819,
+        "sha256": "ae4e1dd5929a702553a20da4923773041e40164e3058fee18f2a8aab1e1554dc"
+      },
+      {
+        "path": "assets/projects/courtyard-housing/site-plan1.png.pdf",
+        "bytes": 13812255,
+        "sha256": "cd540df8beca72f0304714b6c6959fce623e36bb16e4dbab2607e912327aa1e9"
+      },
+      {
+        "path": "assets/projects/courtyard-housing/title-img.png.pdf",
+        "bytes": 2181777,
+        "sha256": "b9393cc77f90edfb56ac7aef897f8cae6176d2981ea937dbf0a1da25404cea85"
+      },
+      {
+        "path": "assets/projects/courtyard-housing/unit-types-AB.pdf",
+        "bytes": 1656476,
+        "sha256": "23fd3767cb56d5d99a83ed8d4bb371b0251d05991e8699ed9686eeb2bb34ec91"
+      },
+      {
+        "path": "assets/projects/courtyard-housing/unit-types-AB.png",
+        "bytes": 16409191,
+        "sha256": "55ab10ae1e88fe03d1f62b1ded77b8c7f2ed817f9c2e8d27858fef8fad34876f"
+      },
+      {
+        "path": "assets/projects/courtyard-housing/unit-types-C.png",
+        "bytes": 13766591,
+        "sha256": "70f0b0bd7e4c0af4aa76bf2da70e437b0f4e7ddef171705d66b6a5afbaf5faa3"
+      }
+    ],
+    "page_before": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <title>Courtyard Housing | Ming Cao</title>\n    <meta name=\"description\" content=\"A courtyard housing plan for an island in the Yangtze River in Nanjing, drawing on traditional homes of the lower Yangtze and informed by thermal performance, daylight, and ventilation studies.\">\n    <meta name=\"author\" content=\"Ming Cao\">\n    <meta name=\"theme-color\" content=\"#A54836\">\n    <link rel=\"icon\" href=\"../assets/m.svg\" type=\"image/svg+xml\">\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n    <link href=\"https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;600;700&amp;display=swap\" rel=\"stylesheet\">\n    <link rel=\"stylesheet\" href=\"../css/styles.css\">\n    <link rel=\"stylesheet\" href=\"../css/blog-post.css\">\n    <link rel=\"stylesheet\" href=\"../css/sidebar.css\">\n    <style>\n      .courtyard-page { --courtyard-banner-height: clamp(12rem, calc((100vw - var(--sidebar-width)) / 2.6), 42rem); }\n      .courtyard-page .title-img-container { height: var(--courtyard-banner-height); }\n      .courtyard-page .main-blog { top: var(--courtyard-banner-height); }\n      .courtyard-page .title-img { object-fit: cover; object-position: 50% 60%; }\n      .courtyard-page .main-blog { padding-bottom: 3rem; }\n      .courtyard-page .blog-title { text-align: center; overflow-wrap: anywhere; font-weight: 400; }\n      .courtyard-page .info { max-width: 100%; margin: .5rem 0 1.25rem; }\n      .courtyard-page .info-item { flex-wrap: wrap; text-align: center; }\n      .courtyard-page .info-item dt { font-weight: 600; font-style: italic; }\n      .courtyard-page .info-item dd { margin: 0; max-width: 100%; overflow-wrap: anywhere; }\n      .courtyard-content { line-height: 1.8; text-align: left; }\n      .courtyard-content p { margin: .75rem 0; }\n      .courtyard-content h2 { color: var(--hero-reg); font-weight: 400; text-align: center; font-size: 1.35rem; margin: 1.75rem 0 .75rem; }\n      .courtyard-content figure { margin: 1.5rem auto; width: 100%; min-width: 0; }\n      .courtyard-content figure img { display: block; width: 100%; height: auto; margin: 0 auto; }\n      .courtyard-content figcaption { color: var(--text-gray); font-size: .75rem; line-height: 1.7; margin-top: .65rem; }\n      .courtyard-content .household-diagram { width: min(17rem, 100%); }\n      .courtyard-content .household-diagram figcaption { font-size: .85rem; }\n      .courtyard-content .site-metrics { width: fit-content; max-width: 100%; margin: .75rem auto; padding-left: 1.4rem; list-style: disc outside; text-align: left; }\n      .courtyard-content .site-metrics li { margin: .25rem 0; }\n      .courtyard-content .site-metrics strong { color: var(--hero-reg); font-weight: 600; }\n      .courtyard-content .site-analysis-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 1.5rem; width: min(36rem, 100%); margin: 1.5rem auto; align-items: start; }\n      .courtyard-content .site-analysis-grid figure { width: 100%; max-width: 17rem; margin: 0 auto; }\n      .courtyard-content .site-analysis-grid img { height: 13rem; max-height: 13rem; object-fit: contain; }\n      .courtyard-content .design-overview { width: min(20rem, 88%); }\n      .courtyard-content #site-strategy-figure { width: min(34rem, 100%); }\n      .courtyard-content .household-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: 1.25rem; width: min(42rem, 100%); margin: 1.5rem auto; align-items: start; }\n      .courtyard-content .household-grid .household-diagram { width: 100%; max-width: 14rem; margin: 0 auto; }\n      .courtyard-content .household-grid img { height: 8rem; object-fit: contain; }\n      .courtyard-content .ventilation-figure { width: min(32rem, 100%); }\n      .courtyard-content .household-drawing { height: 8rem; display: flex; align-items: center; justify-content: center; }\n      .courtyard-content .household-grid .household-drawing img { width: var(--household-display-width); max-width: 100%; height: auto; object-fit: contain; }\n      .courtyard-content .household-type-label { display: flex; justify-content: center; align-items: baseline; gap: .35rem; height: 3rem; margin: .35rem 0 .65rem; }\n      .courtyard-content .household-type-label span { font-size: 1.25rem; color: #9C938A; }\n      .courtyard-content .household-type-label strong { font-size: 2.25rem; line-height: 1.2; font-weight: 400; color: #29231F; }\n      .courtyard-content .cluster-scale { width: var(--cluster-display-width); }\n      @media (max-width: 530px) {\n        .courtyard-page { --courtyard-banner-height: clamp(11rem, 50vw, 17rem); }\n        .courtyard-page .blog-title { font-size: 1.65rem; }\n      }\n    </style>\n  </head>\n  <body class=\"courtyard-page\">\n    <main class=\"main\" id=\"main\" title=\"Courtyard Housing\">\n      <section class=\"title-img-container\" aria-label=\"Project head image\">\n        <img class=\"title-img\" src=\"../assets/projects/courtyard-housing/title-img.webp\" alt=\"Physical site model showing taller buildings to the north and lower courtyard housing around shared open spaces.\" fetchpriority=\"high\" decoding=\"async\" width=\"2800\" height=\"1449\">\n      </section>\n      <section class=\"gallery main-blog\">\n        <header class=\"title-block\">\n          <h1 class=\"blog-title\">Courtyard Housing</h1>\n          <dl class=\"info\">\n            <div class=\"info-item\"><dt>year</dt><dd>2018</dd></div>\n            <div class=\"info-item\"><dt>type</dt><dd>Sustainable Housing Planning and Design</dd></div>\n            <div class=\"info-item\"><dt>by</dt><dd>Ming Cao, Yanru Gao</dd></div>\n            <div class=\"info-item\"><dt>role</dt><dd>Building Design, Technical Drawings, and Physical Model Making</dd></div>\n          </dl>\n        </header>\n        <md-block class=\"courtyard-content\" aria-label=\"Project narrative\">\n          <section aria-labelledby=\"site-planning\">\n            <h2 id=\"site-planning\">Site Analysis</h2>\n            <p>I designed this housing neighborhood on an island in the Yangtze River in Nanjing.</p>\n            <div class=\"site-analysis-grid\" id=\"site-analysis-grid\">\n            <figure>\n              <img src=\"../assets/projects/courtyard-housing/site-analysis-roads.webp\" alt=\"First diagram in the original Site Analysis pair: road hierarchy, green connections and the site outline, with its original legend.\" loading=\"lazy\" decoding=\"async\" width=\"958\" height=\"736\">\n              <figcaption>Site Analysis: road hierarchy and green connections.</figcaption>\n            </figure>\n<figure>\n              <img src=\"../assets/projects/courtyard-housing/site-analysis-context.webp\" alt=\"Second diagram in the original Site Analysis pair: wetland park, site boundary and the main river view.\" loading=\"lazy\" decoding=\"async\" width=\"888\" height=\"730\">\n              <figcaption>Site Analysis: wetland park and river views.</figcaption>\n            </figure>\n            </div>\n          </section>\n          <section aria-labelledby=\"design-strategy\">\n            <h2 id=\"design-strategy\">Design Strategy</h2>\n            <p>Shaded arcades and the staggered courtyard layout of a Qing-era residence informed the site plan. I used daylight and ventilation studies to refine the layout, placing taller buildings to the north to shelter the neighborhood from winter winds and stepping down toward the south.</p>\n            <figure id=\"site-strategy-figure\">\n              <img src=\"../assets/projects/courtyard-housing/site-strategy.webp\" alt=\"Site planning diagrams connect shaded arcades and staggered courtyard layouts to building massing, and garden pools and water streets to the water network.\" loading=\"lazy\" decoding=\"async\" width=\"2216\" height=\"1151\">\n              <figcaption>Design strategy: shaded arcades, staggered courtyard layouts and a connected water network.</figcaption>\n            </figure>\n<figure class=\"design-overview\" id=\"design-strategy-figure\">\n              <img src=\"../assets/projects/courtyard-housing/design-strategy.webp\" alt=\"Exploded design strategy showing water and landscape, green space, road connections and the distribution of housing Areas A, B and C.\" loading=\"lazy\" decoding=\"async\" width=\"1029\" height=\"2166\">\n              <figcaption>Design strategy: water and landscape, green space, circulation and housing type distribution. Areas A, B and C retain their original relationships.</figcaption>\n            </figure>\n            <div class=\"household-grid\" aria-label=\"Households served by housing types A, B and C\">\n            <figure class=\"household-diagram\" id=\"households-a\">\n              <div class=\"household-drawing\" style=\"--household-display-width: 11.2962138085rem;\"><img src=\"../assets/projects/courtyard-housing/households-a.webp\" alt=\"Section concept for housing type A.\" loading=\"lazy\" decoding=\"async\" width=\"634\" height=\"198\"></div>\n              <div class=\"household-type-label\" aria-label=\"Area A\"><span>Area</span><strong>A</strong></div>\n              <figcaption>Three generations living together (grandparents, parents, and children), and older residents living independently.</figcaption>\n            </figure>\n<figure class=\"household-diagram\" id=\"households-b\">\n              <div class=\"household-drawing\" style=\"--household-display-width: 11.3140311804rem;\"><img src=\"../assets/projects/courtyard-housing/households-b.webp\" alt=\"Section concept for housing type B.\" loading=\"lazy\" decoding=\"async\" width=\"635\" height=\"196\"></div>\n              <div class=\"household-type-label\" aria-label=\"Area B\"><span>Area</span><strong>B</strong></div>\n              <figcaption>Three generations living together (grandparents, parents, and children), and two generations living together (parents and children).</figcaption>\n            </figure>\n<figure class=\"household-diagram\" id=\"households-c\">\n              <div class=\"household-drawing\" style=\"--household-display-width: 9.9420935412rem;\"><img src=\"../assets/projects/courtyard-housing/households-c.webp\" alt=\"Section concept for housing type C.\" loading=\"lazy\" decoding=\"async\" width=\"558\" height=\"449\"></div>\n              <div class=\"household-type-label\" aria-label=\"Area C\"><span>Area</span><strong>C</strong></div>\n              <figcaption>Three generations living together (grandparents, parents, and children).</figcaption>\n            </figure>\n            </div>\n            <figure class=\"ventilation-figure\">\n              <img src=\"../assets/projects/courtyard-housing/ventilation-strategy.webp\" alt=\"Section diagram showing air entering a shaded courtyard and rising through a sun-warmed opening.\" loading=\"lazy\" decoding=\"async\" width=\"1914\" height=\"365\">\n              <figcaption>Courtyard ventilation strategy, informed by traditional homes south of the lower Yangtze.</figcaption>\n            </figure>\n<section aria-labelledby=\"site-metrics\">\n              <h3 id=\"site-metrics\">Site &amp; Development Metrics</h3>\n              <ul class=\"site-metrics\">\n                <li>Total Floor Area: <strong>47,225 m\u00b2</strong></li>\n                <li>Residential Floor Area: <strong>45,785 m\u00b2</strong></li>\n                <li>Public-facility Floor Area: <strong>1,440 m\u00b2</strong></li>\n                <li>Average Residential Storeys: <strong>5 storeys</strong></li>\n                <li>Floor Area Ratio (FAR): <strong>1.18</strong></li>\n                <li>Building Coverage Ratio: <strong>0.24</strong></li>\n                <li>Green Space Ratio: <strong>0.31</strong></li>\n                <li>Households: <strong>224 households</strong></li>\n                <li>Residential Population: <strong>1,008 people</strong></li>\n                <li>Parking Ratio: <strong>1.87</strong></li>\n                <li>Surface Parking Spaces: <strong>13</strong></li>\n              </ul>\n            </section>\n          </section>\n          <section aria-labelledby=\"unit-types\">\n            <h2 id=\"unit-types\">Unit Design</h2>\n            <p>Three housing clusters accommodate different household needs, from older residents living independently to multigenerational families.</p>\n            <h3 id=\"unit-a\">A</h3>\n            <figure>\n              <img src=\"../assets/projects/courtyard-housing/unit-types-a.webp\" alt=\"Type A housing models, floor plans and interior perspectives for multigenerational families and older residents living independently.\" loading=\"lazy\" decoding=\"async\" width=\"2160\" height=\"2320\">\n              <figcaption>Type A: homes for multigenerational families and older residents living independently.</figcaption>\n            </figure>\n            <h3 id=\"unit-b\">B</h3>\n            <figure>\n              <img src=\"../assets/projects/courtyard-housing/unit-types-b.webp\" alt=\"Type B housing models, floor plans and interior perspectives with different household arrangements.\" loading=\"lazy\" decoding=\"async\" width=\"2160\" height=\"2390\">\n              <figcaption>Type B: alternative household arrangements and interior spaces.</figcaption>\n            </figure>\n            <h3 id=\"unit-c\">C</h3>\n            <figure>\n              <img src=\"../assets/projects/courtyard-housing/unit-types-c1.webp\" alt=\"Type C courtyard unit model, floor plans and interior perspectives for a multigenerational household.\" loading=\"lazy\" decoding=\"async\" width=\"2160\" height=\"2304\">\n              <figcaption>Type C: larger courtyard homes for multigenerational households.</figcaption>\n            </figure>\n<figure>\n              <img src=\"../assets/projects/courtyard-housing/unit-types-c2.webp\" alt=\"An alternative Type C courtyard unit model with floor plans and interior perspectives.\" loading=\"lazy\" decoding=\"async\" width=\"2160\" height=\"2273\">\n              <figcaption>An alternative Type C arrangement around a private courtyard.</figcaption>\n            </figure>\n          </section>\n          <section aria-labelledby=\"housing-clusters\">\n            <h2 id=\"housing-clusters\">Housing Clusters</h2>\n            <p>The main entrance frames a view toward the nearby wetlands. Within the neighborhood, a central pool and narrower waterways draw on local garden traditions and Nanjing\u2019s historic riverfront.</p>\n            <h3 id=\"cluster-a\">A</h3>\n            <figure class=\"cluster-scale cluster-scale-a\" data-original-scale=\"1:300\" style=\"--cluster-display-width: 75.08677208%;\">\n              <img src=\"../assets/projects/courtyard-housing/cluster-a.webp\" alt=\"Cluster A floor plans, elevations and section showing buildings arranged around a courtyard.\" loading=\"lazy\" decoding=\"async\" width=\"1947\" height=\"2223\">\n              <figcaption>Cluster A: courtyard organization, floor plans, elevations and section. Scale labels are retained from the original drawing.</figcaption>\n            </figure>\n            <h3 id=\"cluster-b\">B</h3>\n            <figure class=\"cluster-scale cluster-scale-b\" data-original-scale=\"1:300\" style=\"--cluster-display-width: 88.16043193%;\">\n              <img src=\"../assets/projects/courtyard-housing/cluster-b.webp\" alt=\"Cluster B floor plans, elevations and section around a shared pedestrian courtyard.\" loading=\"lazy\" decoding=\"async\" width=\"2286\" height=\"1832\">\n              <figcaption>Cluster B: housing organized around a shared courtyard and pedestrian space.</figcaption>\n            </figure>\n            <h3 id=\"cluster-c\">C</h3>\n            <figure class=\"cluster-scale cluster-scale-c\" data-original-scale=\"1:300\" style=\"--cluster-display-width: 100.00000000%;\">\n              <img src=\"../assets/projects/courtyard-housing/cluster-c.webp\" alt=\"Cluster C staggered courtyard floor plans with elevations and sections.\" loading=\"lazy\" decoding=\"async\" width=\"2593\" height=\"2164\">\n              <figcaption>Cluster C: staggered courtyard buildings for multigenerational households.</figcaption>\n            </figure>\n<figure>\n              <img src=\"../assets/projects/courtyard-housing/courtyard-view.webp\" alt=\"Courtyard perspective with low-rise buildings, trees, a planted edge and a shared pedestrian space.\" loading=\"lazy\" decoding=\"async\" width=\"1800\" height=\"1213\">\n              <figcaption>A shared courtyard framed by housing and planting.</figcaption>\n            </figure>\n          </section>\n          <p><a href=\"../index.html#architecture-urban-design\">\u2190 Back to Projects</a></p>\n        </md-block>\n      </section>\n    </main>\n    <nav class=\"sidebar\" id=\"sidebar\" aria-label=\"Main navigation\">\n      <button class=\"sidebar-toggle\" id=\"sidebar-toggle\" type=\"button\" aria-label=\"Collapse sidebar\" aria-expanded=\"true\" aria-controls=\"sidebar-main\"><span aria-hidden=\"true\">&#9776;</span></button>\n    </nav>\n    <script type=\"module\" src=\"../js/sidebar.js\"></script>\n  </body>\n</html>\n",
+    "before_bytes": 13479986,
+    "original_bytes": 95558393,
+    "after": [
+      {
+        "path": "assets/projects/courtyard-housing/cluster-a.webp",
+        "bytes": 480126,
+        "size": [
+          1947,
+          2223
+        ]
+      },
+      {
+        "path": "assets/projects/courtyard-housing/cluster-b.webp",
+        "bytes": 724584,
+        "size": [
+          2286,
+          1832
+        ]
+      },
+      {
+        "path": "assets/projects/courtyard-housing/cluster-c.webp",
+        "bytes": 833880,
+        "size": [
+          2593,
+          2164
+        ]
+      },
+      {
+        "path": "assets/projects/courtyard-housing/courtyard-view.webp",
+        "bytes": 465954,
+        "size": [
+          1600,
+          1078
+        ]
+      },
+      {
+        "path": "assets/projects/courtyard-housing/design-strategy.webp",
+        "bytes": 673004,
+        "size": [
+          1029,
+          2166
+        ]
+      },
+      {
+        "path": "assets/projects/courtyard-housing/households-a.webp",
+        "bytes": 18094,
+        "size": [
+          634,
+          198
+        ]
+      },
+      {
+        "path": "assets/projects/courtyard-housing/households-b.webp",
+        "bytes": 17036,
+        "size": [
+          635,
+          196
+        ]
+      },
+      {
+        "path": "assets/projects/courtyard-housing/households-c.webp",
+        "bytes": 34256,
+        "size": [
+          558,
+          449
+        ]
+      },
+      {
+        "path": "assets/projects/courtyard-housing/site-analysis-context.webp",
+        "bytes": 166690,
+        "size": [
+          888,
+          730
+        ]
+      },
+      {
+        "path": "assets/projects/courtyard-housing/site-analysis-roads.webp",
+        "bytes": 212194,
+        "size": [
+          958,
+          736
+        ]
+      },
+      {
+        "path": "assets/projects/courtyard-housing/site-strategy.webp",
+        "bytes": 108168,
+        "size": [
+          2216,
+          1151
+        ]
+      },
+      {
+        "path": "assets/projects/courtyard-housing/title-img.webp",
+        "bytes": 643746,
+        "size": [
+          2800,
+          1449
+        ]
+      },
+      {
+        "path": "assets/projects/courtyard-housing/unit-types-a.webp",
+        "bytes": 787348,
+        "size": [
+          2160,
+          2320
+        ]
+      },
+      {
+        "path": "assets/projects/courtyard-housing/unit-types-b.webp",
+        "bytes": 1086324,
+        "size": [
+          2160,
+          2390
+        ]
+      },
+      {
+        "path": "assets/projects/courtyard-housing/unit-types-c1.webp",
+        "bytes": 857992,
+        "size": [
+          2160,
+          2304
+        ]
+      },
+      {
+        "path": "assets/projects/courtyard-housing/unit-types-c2.webp",
+        "bytes": 695242,
+        "size": [
+          2160,
+          2273
+        ]
+      },
+      {
+        "path": "assets/projects/courtyard-housing/ventilation-strategy.webp",
+        "bytes": 37508,
+        "size": [
+          1914,
+          365
+        ]
+      },
+      {
+        "path": "assets/thumbnails/courtyard-housing.webp",
+        "bytes": 47626,
+        "size": [
+          800,
+          513
+        ]
+      }
+    ],
+    "after_bytes": 7889772,
+    "preserved_originals": [
+      {
+        "path": "assets/projects/courtyard-housing/courtyard-clusters.png",
+        "bytes": 19486537,
+        "sha256": "13dc89615b44404ee5bbeac2ea68f1b95fff787b5126766335fa8af7a93d067c"
+      },
+      {
+        "path": "assets/projects/courtyard-housing/site-analysis.png",
+        "bytes": 1119747,
+        "sha256": "8d419d1f50331bac33ea61b4e281c7b7f00a71ee2fd95accf55316188a7fc56d"
+      },
+      {
+        "path": "assets/projects/courtyard-housing/site-analysis1.png",
+        "bytes": 27125819,
+        "sha256": "ae4e1dd5929a702553a20da4923773041e40164e3058fee18f2a8aab1e1554dc"
+      },
+      {
+        "path": "assets/projects/courtyard-housing/site-plan1.png.pdf",
+        "bytes": 13812255,
+        "sha256": "cd540df8beca72f0304714b6c6959fce623e36bb16e4dbab2607e912327aa1e9"
+      },
+      {
+        "path": "assets/projects/courtyard-housing/title-img.png.pdf",
+        "bytes": 2181777,
+        "sha256": "b9393cc77f90edfb56ac7aef897f8cae6176d2981ea937dbf0a1da25404cea85"
+      },
+      {
+        "path": "assets/projects/courtyard-housing/unit-types-AB.pdf",
+        "bytes": 1656476,
+        "sha256": "23fd3767cb56d5d99a83ed8d4bb371b0251d05991e8699ed9686eeb2bb34ec91"
+      },
+      {
+        "path": "assets/projects/courtyard-housing/unit-types-AB.png",
+        "bytes": 16409191,
+        "sha256": "55ab10ae1e88fe03d1f62b1ded77b8c7f2ed817f9c2e8d27858fef8fad34876f"
+      },
+      {
+        "path": "assets/projects/courtyard-housing/unit-types-C.png",
+        "bytes": 13766591,
+        "sha256": "70f0b0bd7e4c0af4aa76bf2da70e437b0f4e7ddef171705d66b6a5afbaf5faa3"
+      },
+      {
+        "path": "assets/thumbnails/courtyard-housing.png",
+        "bytes": 231562,
+        "sha256": "3ef05c9c8413bff055076479d283aa719c22e528bf5a3b1ec6f5f5bb3771dd10"
+      }
+    ],
+    "backup_bytes": 95789955,
+    "largest": [
+      {
+        "path": "assets/projects/courtyard-housing/unit-types-b.webp",
+        "bytes": 1086324,
+        "size": [
+          2160,
+          2390
+        ]
+      },
+      {
+        "path": "assets/projects/courtyard-housing/unit-types-c1.webp",
+        "bytes": 857992,
+        "size": [
+          2160,
+          2304
+        ]
+      }
+    ],
+    "saved_bytes": 5590214
+  },
+  "crab-field-transit-hub": {
+    "before": [
+      {
+        "path": "assets/projects/crab-field-transit-hub/detail-column.webp",
+        "bytes": 69406,
+        "size": [
+          1200,
+          829
+        ],
+        "mode": "RGB",
+        "alpha": false,
+        "sha256": "d783ab8b6d13216828c78ba0629d053a5a0c6a701f6c815a56b14ec67f6c6fab"
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/detail-front.webp",
+        "bytes": 81348,
+        "size": [
+          1200,
+          827
+        ],
+        "mode": "RGB",
+        "alpha": false,
+        "sha256": "452d1c0a226414e7073f6efbca99fc8d8a8a99ceb212ffe7d29b5d716b6a22f6"
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/ground-floor.webp",
+        "bytes": 2144142,
+        "size": [
+          2400,
+          3239
+        ],
+        "mode": "RGBA",
+        "alpha": true,
+        "sha256": "2326b0ac9666c6c242c3b50c0adb806882294bed55c43cea6f8652d8944796d8"
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/hero.webp",
+        "bytes": 77730,
+        "size": [
+          1549,
+          352
+        ],
+        "mode": "RGB",
+        "alpha": false,
+        "sha256": "afdeafc999c3ba936f5272790946acea8db1b2587bdea47c1c1348101b42e986"
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/market-plan-detail.webp",
+        "bytes": 114936,
+        "size": [
+          2000,
+          1100
+        ],
+        "mode": "RGBA",
+        "alpha": true,
+        "sha256": "17f4b11b4bf43bd63ab39233285c10e871e1ebb9a98b39a58a063b36777dcdd7"
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/market-space-1.webp",
+        "bytes": 80112,
+        "size": [
+          1500,
+          718
+        ],
+        "mode": "RGB",
+        "alpha": false,
+        "sha256": "93429bf561bb6cf8f056fd4404a20a466c338d0df380b90ef7a89afc3bc41105"
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/market-space-2.webp",
+        "bytes": 86614,
+        "size": [
+          1500,
+          740
+        ],
+        "mode": "RGB",
+        "alpha": false,
+        "sha256": "8ceeccdd649bbdb6b76c42a621283ad8e55933c0832d5ca484a2ecfc84ba23ee"
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/pedestrian-routes.webp",
+        "bytes": 1324308,
+        "size": [
+          2000,
+          1681
+        ],
+        "mode": "RGBA",
+        "alpha": true,
+        "sha256": "6ed01bdd1fd7db92a8cc361511f0337c5f96c9ad9437e4a63dd7b219db4b486b"
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/site-model.webp",
+        "bytes": 174908,
+        "size": [
+          1800,
+          848
+        ],
+        "mode": "RGB",
+        "alpha": false,
+        "sha256": "e0b91271792faa200525659ccdc22773a779cc19d330764f4f24decd81703078"
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/site-strategy-1.webp",
+        "bytes": 260978,
+        "size": [
+          1500,
+          924
+        ],
+        "mode": "RGBA",
+        "alpha": true,
+        "sha256": "3a992bd7881f67b55bf0378a7989f9669ff71cdf1a781bdd2eea711c8147e337"
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/site-strategy-2.webp",
+        "bytes": 271998,
+        "size": [
+          1500,
+          939
+        ],
+        "mode": "RGBA",
+        "alpha": true,
+        "sha256": "591d1be0c245df089f2aef15972b34b5cd3836ec5aafdc4ab1e79c6f27db84f5"
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/structure-model.webp",
+        "bytes": 130860,
+        "size": [
+          1800,
+          955
+        ],
+        "mode": "RGB",
+        "alpha": false,
+        "sha256": "5ea9094e023e1079da946da6759a46b8e835e49c19e3409a23f38b982bebadd9"
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/transfer-routes.webp",
+        "bytes": 1319796,
+        "size": [
+          2000,
+          1693
+        ],
+        "mode": "RGBA",
+        "alpha": true,
+        "sha256": "38ebb0caf95ba274bf5907336f15f70b667836802ed7ebfc8235d3cbf573c4c9"
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/vehicle-routes.webp",
+        "bytes": 1504562,
+        "size": [
+          2000,
+          1675
+        ],
+        "mode": "RGBA",
+        "alpha": true,
+        "sha256": "c065680125785d082ec8bfefe76a419bd11a01006915a0ff7d54ad34b3c6ff3e"
+      },
+      {
+        "path": "assets/thumbnails/crab-field-transit-hub.webp",
+        "bytes": 59044,
+        "size": [
+          1100,
+          584
+        ],
+        "mode": "RGB",
+        "alpha": false,
+        "sha256": "809a76dcc4df4cc3ca8d7c822ee5242a9216dbaa96a20618c79a5075d3ed9f47"
+      }
+    ],
+    "originals": [
+      {
+        "path": "assets/projects/crab-field-transit-hub/circulation-analysis.png",
+        "bytes": 7581350,
+        "sha256": "038f4654518d8b27c45fbf269c3d2bb6a7595443aeb9c2f8447b5a437a79f0bc"
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/design-strategy.png",
+        "bytes": 3527364,
+        "sha256": "2a879be8c825d441f9e6f32991190de228a7adb1e2343629c2c44aa1bff73a10"
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/detail-model.png",
+        "bytes": 4141078,
+        "sha256": "6ac6e21e5e99cbf41e5784c381c19024dd1555f05fe88b51cb5c63f2bcbd27ae"
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/plan.png",
+        "bytes": 13103876,
+        "sha256": "fd942de50614d2ebf16442c71df92516f0b52bf1fccff8d6bbdd7febff9ba996"
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/site-plan.png",
+        "bytes": 4065561,
+        "sha256": "3a79b0260a7889ca33e009f8d6d2570375242282621538d87fd8783de3039390"
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/structure-model.png",
+        "bytes": 14501197,
+        "sha256": "e5e8dfe161a0dfc9bbc3c01c7bbdecfebbed0fd875bf62d74ab06a8eee4049ab"
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/title-img1.png",
+        "bytes": 330735,
+        "sha256": "7a37b5bab841eec2846792edf3546cd2e6311bf734ccfe0bb87e3587d353d9ad"
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/title-img2.png",
+        "bytes": 2392181,
+        "sha256": "11e70102db75c6f72767f5147d3b2b259ef31be7d85310734bc3bbb48a2fc82d"
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/title-img3.png",
+        "bytes": 2684985,
+        "sha256": "c6ecd3ee5706ad938de1280a3fe0a1d264c88c1994ed44f4b3ca731326e6438e"
+      }
+    ],
+    "page_before": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <title>Crab Field Transit Hub | Ming Cao</title>\n    <meta name=\"description\" content=\"A multimodal transit hub with a market where passengers can discover local crab and farm products while waiting or changing modes.\">\n    <meta name=\"author\" content=\"Ming Cao\">\n    <meta name=\"theme-color\" content=\"#A54836\">\n    <link rel=\"icon\" href=\"../assets/m.svg\" type=\"image/svg+xml\">\n    <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n    <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n    <link href=\"https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;600;700&amp;display=swap\" rel=\"stylesheet\">\n    <link rel=\"stylesheet\" href=\"../css/styles.css\">\n    <link rel=\"stylesheet\" href=\"../css/blog-post.css\">\n    <link rel=\"stylesheet\" href=\"../css/sidebar.css\">\n    <style>\n      /* Reuse the housing page's header and narrow narrative; the panorama keeps its full scene. */\n      .transit-page .title-img-container { position: relative; height: auto; aspect-ratio: 1549 / 352; }\n      .transit-page .title-img { display: block; object-fit: cover; object-position: center; }\n      .transit-page .main-blog { position: relative; top: auto; padding-bottom: 3rem; }\n      .transit-page .blog-title { text-align: center; overflow-wrap: anywhere; font-weight: 400; }\n      .transit-page .info { max-width: 100%; margin: .5rem 0 1.25rem; }\n      .transit-page .info-item { flex-wrap: wrap; text-align: center; }\n      .transit-page .info-item dt { font-weight: 600; font-style: italic; }\n      .transit-page .info-item dd { margin: 0; max-width: 100%; overflow-wrap: anywhere; }\n      .transit-content { line-height: 1.8; text-align: left; }\n      .transit-content p { margin: .75rem 0; }\n      .transit-content h2 { color: var(--hero-reg); font-weight: 400; text-align: center; font-size: 1.35rem; margin: 1.75rem 0 .75rem; }\n      .transit-content figure { margin: 1.5rem auto; width: 100%; min-width: 0; }\n      .transit-content figure img { display: block; width: 100%; height: auto; margin: 0 auto; }\n      .transit-content figcaption { color: var(--text-gray); font-size: .75rem; line-height: 1.7; margin-top: .65rem; }\n      .transit-content .image-group { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; margin: 1.5rem 0; align-items: start; }\n      .transit-content .image-group figure { margin: 0; }\n      .transit-content .plan-figure { width: min(40rem, 100%); }\n      .transit-content .circulation-figure { width: min(36rem, 100%); }\n      .transit-content .drawing-link { display: block; }\n      .transit-content .drawing-link:focus-visible { outline: 2px solid var(--hero-reg); outline-offset: .3rem; }\n      @media (max-width: 530px) {\n        .transit-page .blog-title { font-size: 1.65rem; }\n        .transit-content .image-group { grid-template-columns: 1fr; }\n      }\n    </style>\n  </head>\n  <body class=\"transit-page\">\n    <main class=\"main\" id=\"main\" title=\"Crab Field Transit Hub\">\n      <section class=\"title-img-container\" aria-label=\"Project head image\">\n        <img class=\"title-img\" src=\"../assets/projects/crab-field-transit-hub/hero.webp\" alt=\"Panoramic site-model photograph showing the long station building, central vaulted hall and open market spaces together.\" fetchpriority=\"high\" decoding=\"async\" width=\"1549\" height=\"352\">\n      </section>\n      <section class=\"gallery main-blog\">\n        <header class=\"title-block\">\n          <h1 class=\"blog-title\">Crab Field Transit Hub</h1>\n          <dl class=\"info\">\n            <div class=\"info-item\"><dt>year</dt><dd>2018</dd></div>\n            <div class=\"info-item\"><dt>type</dt><dd>Multimodal Transit Hub and Market Design</dd></div>\n            <div class=\"info-item\"><dt>by</dt><dd>Ming Cao, Shaotsu Tu</dd></div>\n            <div class=\"info-item\"><dt>role</dt><dd>Individual work shown here</dd></div>\n          </dl>\n        </header>\n        <md-block class=\"transit-content\" aria-label=\"Project narrative\">\n          <section aria-labelledby=\"site-market\">\n            <h2 id=\"site-market\">Site &amp; Station Market</h2>\n            <p>The crab farms surrounding the site gave the project its name and inspired the market at the heart of the transit hub. I integrated the market into the station so passengers could browse local specialties while waiting or transferring. The hub\u2019s transport connections also offered a way to bring fresh crab and other farm products to market.</p>\n            <figure>\n              <img src=\"../assets/projects/crab-field-transit-hub/site-model.webp\" alt=\"Overall physical site model with the station, central market, curved public spaces, roads and surrounding buildings.\" loading=\"lazy\" decoding=\"async\" width=\"1800\" height=\"848\">\n              <figcaption>The station and market share one site, with public space connecting the transport buildings.</figcaption>\n            </figure>\n            <div class=\"image-group\" aria-label=\"Site organization diagrams\">\n              <figure>\n                <img src=\"../assets/projects/crab-field-transit-hub/site-strategy-1.webp\" alt=\"Axonometric site diagram connecting rail, bus, car, market and landscaped spaces with directional arrows.\" loading=\"lazy\" decoding=\"async\" width=\"1500\" height=\"924\">\n                <figcaption>Transport connections organized around the central public space.</figcaption>\n              </figure>\n              <figure>\n                <img src=\"../assets/projects/crab-field-transit-hub/site-strategy-2.webp\" alt=\"Axonometric diagram placing market and dining uses along routes between the station and surrounding streets.\" loading=\"lazy\" decoding=\"async\" width=\"1500\" height=\"939\">\n                <figcaption>The market links passenger routes with local products and everyday uses.</figcaption>\n              </figure>\n            </div>\n            <figure>\n              <a class=\"drawing-link\" href=\"../assets/projects/crab-field-transit-hub/market-plan-detail.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Open the market plan detail at full resolution\">\n                <img src=\"../assets/projects/crab-field-transit-hub/market-plan-detail.webp\" alt=\"Enlarged market plan with English labels for fruit, vegetables, prepared food, snacks, seating and supporting rooms, alongside coach drop-off.\" loading=\"lazy\" decoding=\"async\" width=\"2000\" height=\"1100\">\n              </a>\n              <figcaption>Market detail: stalls, seating and support rooms beside the coach drop-off route.</figcaption>\n            </figure>\n          </section>\n          <section aria-labelledby=\"site-circulation\">\n            <h2 id=\"site-circulation\">Transfers &amp; Site Circulation</h2>\n            <p>I planned pedestrian, cycling, rail, and vehicle routes across the site, coordinating where they connect and where they need to stay separate. The market sits along passenger routes so that travelers can stop and browse while others continue directly to their connections.</p>\n            <figure class=\"circulation-figure\">\n              <a class=\"drawing-link\" href=\"../assets/projects/crab-field-transit-hub/vehicle-routes.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Open the vehicle circulation diagram at full resolution\">\n                <img src=\"../assets/projects/crab-field-transit-hub/vehicle-routes.webp\" alt=\"Exploded axonometric diagram with original warm-colored routes for light rail, coach departures and drop-off, car pick-up and parking, buses, maintenance and market deliveries.\" loading=\"lazy\" decoding=\"async\" width=\"2000\" height=\"1675\">\n              </a>\n              <figcaption>Vehicle routes: light rail, coaches, cars and buses, with separate access for maintenance and market deliveries.</figcaption>\n            </figure>\n            <figure class=\"circulation-figure\">\n              <a class=\"drawing-link\" href=\"../assets/projects/crab-field-transit-hub/transfer-routes.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Open the passenger transfer diagram at full resolution\">\n                <img src=\"../assets/projects/crab-field-transit-hub/transfer-routes.webp\" alt=\"Blue transfer routes connect the rail platform and concourse to coach ticketing and waiting, city buses, car pick-up and the cycleway.\" loading=\"lazy\" decoding=\"async\" width=\"2000\" height=\"1693\">\n              </a>\n              <figcaption>Passenger transfers: the rail platform and concourse connect to coach services, city buses, car pick-up and the cycleway.</figcaption>\n            </figure>\n            <figure class=\"circulation-figure\">\n              <a class=\"drawing-link\" href=\"../assets/projects/crab-field-transit-hub/pedestrian-routes.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Open the pedestrian and market diagram at full resolution\">\n                <img src=\"../assets/projects/crab-field-transit-hub/pedestrian-routes.webp\" alt=\"Light-blue pedestrian routes connect dining, crab specialties, the market, Crab Field Park, a landscape walk and the riverside walk.\" loading=\"lazy\" decoding=\"async\" width=\"2000\" height=\"1681\">\n              </a>\n              <figcaption>Walking and browsing: dining, crab specialties and the market connect to park and riverside routes.</figcaption>\n            </figure>\n          </section>\n          <section aria-labelledby=\"structure-space\">\n            <h2 id=\"structure-space\">Structure &amp; Space</h2>\n            <figure>\n              <img src=\"../assets/projects/crab-field-transit-hub/structure-model.webp\" alt=\"Physical model close-up showing branching columns supporting a vaulted roof over the station\u2019s public space.\" loading=\"lazy\" decoding=\"async\" width=\"1800\" height=\"955\">\n              <figcaption>Branching columns and the roof frame a shared public interior.</figcaption>\n            </figure>\n            <div class=\"image-group\" aria-label=\"Market and public-space model views\">\n              <figure>\n                <img src=\"../assets/projects/crab-field-transit-hub/market-space-1.webp\" alt=\"Overhead model view showing a curved market courtyard and the surrounding column grid.\" loading=\"lazy\" decoding=\"async\" width=\"1500\" height=\"718\">\n                <figcaption>The curved public space beside the market.</figcaption>\n              </figure>\n              <figure>\n                <img src=\"../assets/projects/crab-field-transit-hub/market-space-2.webp\" alt=\"Overhead model view showing the lattice wall, branching supports and the edge of the roof.\" loading=\"lazy\" decoding=\"async\" width=\"1500\" height=\"740\">\n                <figcaption>Roof, screens and columns define the edge of the public space.</figcaption>\n              </figure>\n            </div>\n            <div class=\"image-group\" aria-label=\"Structural model details\">\n              <figure>\n                <img src=\"../assets/projects/crab-field-transit-hub/detail-column.webp\" alt=\"Complete structural model and base showing branching columns, a raised roof, screened wall and activity below.\" loading=\"lazy\" decoding=\"async\" width=\"1200\" height=\"829\">\n                <figcaption>Branching supports leave room for public activity below the roof.</figcaption>\n              </figure>\n              <figure>\n                <img src=\"../assets/projects/crab-field-transit-hub/detail-front.webp\" alt=\"Front view of the complete structural model and base with a suspended screened volume and open ground level.\" loading=\"lazy\" decoding=\"async\" width=\"1200\" height=\"827\">\n                <figcaption>The screened upper volume and open ground level.</figcaption>\n              </figure>\n            </div>\n          </section>\n          <figure class=\"plan-figure\">\n            <a class=\"drawing-link\" href=\"../assets/projects/crab-field-transit-hub/ground-floor.webp\" target=\"_blank\" rel=\"noopener\" aria-label=\"Open the ground-floor plan at full resolution\">\n              <img src=\"../assets/projects/crab-field-transit-hub/ground-floor.webp\" alt=\"Ground-floor plan showing market stalls and support rooms between the coach, car, bus and rail connections; original direction arrows retained.\" loading=\"lazy\" decoding=\"async\" width=\"2400\" height=\"3239\">\n            </a>\n            <figcaption>Ground-floor plan: the market sits within the hub\u2019s circulation network. Select the drawing to inspect its fine detail.</figcaption>\n          </figure>\n          <p><a href=\"../index.html#architecture-urban-design\">\u2190 Back to Projects</a></p>\n        </md-block>\n      </section>\n    </main>\n    <nav class=\"sidebar\" id=\"sidebar\" aria-label=\"Main navigation\">\n      <button class=\"sidebar-toggle\" id=\"sidebar-toggle\" type=\"button\" aria-label=\"Collapse sidebar\" aria-expanded=\"true\" aria-controls=\"sidebar-main\"><span aria-hidden=\"true\">&#9776;</span></button>\n    </nav>\n    <script type=\"module\" src=\"../js/sidebar.js\"></script>\n  </body>\n</html>\n",
+    "before_bytes": 7700742,
+    "original_bytes": 52328327,
+    "after": [
+      {
+        "path": "assets/projects/crab-field-transit-hub/detail-column.webp",
+        "bytes": 37858,
+        "size": [
+          1000,
+          691
+        ]
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/detail-front.webp",
+        "bytes": 48546,
+        "size": [
+          1000,
+          689
+        ]
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/ground-floor.webp",
+        "bytes": 2144142,
+        "size": [
+          2400,
+          3239
+        ]
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/hero.webp",
+        "bytes": 65706,
+        "size": [
+          1549,
+          352
+        ]
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/market-plan-detail.webp",
+        "bytes": 114936,
+        "size": [
+          2000,
+          1100
+        ]
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/market-space-1.webp",
+        "bytes": 36406,
+        "size": [
+          1000,
+          479
+        ]
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/market-space-2.webp",
+        "bytes": 41014,
+        "size": [
+          1000,
+          493
+        ]
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/pedestrian-routes.webp",
+        "bytes": 1324308,
+        "size": [
+          2000,
+          1681
+        ]
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/site-model.webp",
+        "bytes": 111680,
+        "size": [
+          1600,
+          754
+        ]
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/site-strategy-1.webp",
+        "bytes": 260978,
+        "size": [
+          1500,
+          924
+        ]
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/site-strategy-2.webp",
+        "bytes": 271998,
+        "size": [
+          1500,
+          939
+        ]
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/structure-model.webp",
+        "bytes": 79244,
+        "size": [
+          1600,
+          849
+        ]
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/transfer-routes.webp",
+        "bytes": 1319796,
+        "size": [
+          2000,
+          1693
+        ]
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/vehicle-routes.webp",
+        "bytes": 1504562,
+        "size": [
+          2000,
+          1675
+        ]
+      },
+      {
+        "path": "assets/thumbnails/crab-field-transit-hub.webp",
+        "bytes": 31512,
+        "size": [
+          800,
+          425
+        ]
+      }
+    ],
+    "after_bytes": 7392686,
+    "preserved_originals": [
+      {
+        "path": "assets/projects/crab-field-transit-hub/circulation-analysis.png",
+        "bytes": 7581350,
+        "sha256": "038f4654518d8b27c45fbf269c3d2bb6a7595443aeb9c2f8447b5a437a79f0bc"
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/design-strategy.png",
+        "bytes": 3527364,
+        "sha256": "2a879be8c825d441f9e6f32991190de228a7adb1e2343629c2c44aa1bff73a10"
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/detail-model.png",
+        "bytes": 4141078,
+        "sha256": "6ac6e21e5e99cbf41e5784c381c19024dd1555f05fe88b51cb5c63f2bcbd27ae"
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/plan.png",
+        "bytes": 13103876,
+        "sha256": "fd942de50614d2ebf16442c71df92516f0b52bf1fccff8d6bbdd7febff9ba996"
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/site-plan.png",
+        "bytes": 4065561,
+        "sha256": "3a79b0260a7889ca33e009f8d6d2570375242282621538d87fd8783de3039390"
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/structure-model.png",
+        "bytes": 14501197,
+        "sha256": "e5e8dfe161a0dfc9bbc3c01c7bbdecfebbed0fd875bf62d74ab06a8eee4049ab"
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/title-img1.png",
+        "bytes": 330735,
+        "sha256": "7a37b5bab841eec2846792edf3546cd2e6311bf734ccfe0bb87e3587d353d9ad"
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/title-img2.png",
+        "bytes": 2392181,
+        "sha256": "11e70102db75c6f72767f5147d3b2b259ef31be7d85310734bc3bbb48a2fc82d"
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/title-img3.png",
+        "bytes": 2684985,
+        "sha256": "c6ecd3ee5706ad938de1280a3fe0a1d264c88c1994ed44f4b3ca731326e6438e"
+      }
+    ],
+    "backup_bytes": 52328327,
+    "largest": [
+      {
+        "path": "assets/projects/crab-field-transit-hub/ground-floor.webp",
+        "bytes": 2144142,
+        "size": [
+          2400,
+          3239
+        ]
+      },
+      {
+        "path": "assets/projects/crab-field-transit-hub/vehicle-routes.webp",
+        "bytes": 1504562,
+        "size": [
+          2000,
+          1675
+        ]
+      }
+    ],
+    "saved_bytes": 308056
+  }
+}

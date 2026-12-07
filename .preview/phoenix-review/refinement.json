@@ -1,0 +1,141 @@
+[
+  {
+    "file": "assets/projects/phoenix-stage-at-dusk/hero.webp",
+    "source": "assets/projects/phoenix-stage-at-dusk/title-img.png",
+    "source_mode": "RGB",
+    "original_size": [
+      16346,
+      7464
+    ],
+    "crop": [
+      0,
+      500,
+      16346,
+      7394
+    ],
+    "size": [
+      2400,
+      1012
+    ],
+    "bytes": 465936,
+    "before_bytes": 823502,
+    "quality": 88,
+    "candidate": ".preview/phoenix-review/candidates/hero.webp",
+    "replace": true
+  },
+  {
+    "file": "assets/thumbnails/phoenix-stage-at-dusk.webp",
+    "source": "assets/thumbnails/phoenix-stage-at-dusk.png",
+    "source_mode": "RGB",
+    "original_size": [
+      7394,
+      4450
+    ],
+    "crop": null,
+    "size": [
+      800,
+      481
+    ],
+    "bytes": 114382,
+    "before_bytes": 128228,
+    "quality": 86,
+    "candidate": ".preview/phoenix-review/candidates/phoenix-stage-at-dusk.webp",
+    "replace": true
+  },
+  {
+    "file": "assets/projects/phoenix-stage-at-dusk/brickwork-courtyard-strategy.webp",
+    "source": "assets/projects/phoenix-stage-at-dusk/brickwork-courtyard-strategy.png",
+    "source_mode": "RGBA",
+    "original_size": [
+      4896,
+      1747
+    ],
+    "crop": [
+      0,
+      8,
+      4896,
+      1727
+    ],
+    "size": [
+      2400,
+      843
+    ],
+    "bytes": 359378,
+    "before_bytes": 414658,
+    "quality": 92,
+    "candidate": ".preview/phoenix-review/candidates/brickwork-courtyard-strategy.webp",
+    "replace": true
+  },
+  {
+    "file": "assets/projects/phoenix-stage-at-dusk/brickwork-timber-strategy.webp",
+    "source": "assets/projects/phoenix-stage-at-dusk/brickwork-timber-strategy.png",
+    "source_mode": "RGBA",
+    "original_size": [
+      4896,
+      1763
+    ],
+    "crop": [
+      0,
+      8,
+      4896,
+      1755
+    ],
+    "size": [
+      2400,
+      856
+    ],
+    "bytes": 592200,
+    "before_bytes": 672338,
+    "quality": 92,
+    "candidate": ".preview/phoenix-review/candidates/brickwork-timber-strategy.webp",
+    "replace": true
+  },
+  {
+    "file": "assets/projects/phoenix-stage-at-dusk/brickwork-brick-strategy.webp",
+    "source": "assets/projects/phoenix-stage-at-dusk/brickwork-brick-strategy.png",
+    "source_mode": "RGBA",
+    "original_size": [
+      4896,
+      2065
+    ],
+    "crop": [
+      0,
+      8,
+      4896,
+      2057
+    ],
+    "size": [
+      2400,
+      1004
+    ],
+    "bytes": 533088,
+    "before_bytes": 599918,
+    "quality": 92,
+    "candidate": ".preview/phoenix-review/candidates/brickwork-brick-strategy.webp",
+    "replace": true
+  },
+  {
+    "file": "assets/projects/phoenix-stage-at-dusk/brickwork-stage-strategy.webp",
+    "source": "assets/projects/phoenix-stage-at-dusk/brickwork-stage-strategy.png",
+    "source_mode": "RGBA",
+    "original_size": [
+      4896,
+      1768
+    ],
+    "crop": [
+      0,
+      8,
+      4896,
+      1768
+    ],
+    "size": [
+      2400,
+      863
+    ],
+    "bytes": 378346,
+    "before_bytes": 434250,
+    "quality": 92,
+    "candidate": ".preview/phoenix-review/candidates/brickwork-stage-strategy.webp",
+    "replace": true
+  }
+]

@@ -1,0 +1,234 @@
+[
+  {
+    "path": "assets/projects/courtyard-housing/title-img.webp",
+    "before_bytes": 793418,
+    "after_bytes": 643746,
+    "size": [
+      2800,
+      1449
+    ],
+    "original_size": [
+      2800,
+      1449
+    ],
+    "quality": 87,
+    "alpha_preserved": true,
+    "use": true
+  },
+  {
+    "path": "assets/projects/courtyard-housing/courtyard-view.webp",
+    "before_bytes": 702192,
+    "after_bytes": 465954,
+    "size": [
+      1600,
+      1078
+    ],
+    "original_size": [
+      1800,
+      1213
+    ],
+    "quality": 87,
+    "alpha_preserved": true,
+    "use": true
+  },
+  {
+    "path": "assets/projects/courtyard-housing/unit-types-a.webp",
+    "before_bytes": 1989658,
+    "after_bytes": 787348,
+    "size": [
+      2160,
+      2320
+    ],
+    "original_size": [
+      2160,
+      2320
+    ],
+    "quality": 98,
+    "alpha_preserved": true,
+    "use": true
+  },
+  {
+    "path": "assets/projects/courtyard-housing/unit-types-b.webp",
+    "before_bytes": 2699692,
+    "after_bytes": 1086324,
+    "size": [
+      2160,
+      2390
+    ],
+    "original_size": [
+      2160,
+      2390
+    ],
+    "quality": 98,
+    "alpha_preserved": true,
+    "use": true
+  },
+  {
+    "path": "assets/projects/courtyard-housing/unit-types-c1.webp",
+    "before_bytes": 2041466,
+    "after_bytes": 857992,
+    "size": [
+      2160,
+      2304
+    ],
+    "original_size": [
+      2160,
+      2304
+    ],
+    "quality": 98,
+    "alpha_preserved": true,
+    "use": true
+  },
+  {
+    "path": "assets/projects/courtyard-housing/unit-types-c2.webp",
+    "before_bytes": 1716458,
+    "after_bytes": 695242,
+    "size": [
+      2160,
+      2273
+    ],
+    "original_size": [
+      2160,
+      2273
+    ],
+    "quality": 98,
+    "alpha_preserved": true,
+    "use": true
+  },
+  {
+    "path": "assets/projects/crab-field-transit-hub/hero.webp",
+    "before_bytes": 77730,
+    "after_bytes": 65706,
+    "size": [
+      1549,
+      352
+    ],
+    "original_size": [
+      1549,
+      352
+    ],
+    "quality": 88,
+    "alpha_preserved": true,
+    "use": true
+  },
+  {
+    "path": "assets/projects/crab-field-transit-hub/site-model.webp",
+    "before_bytes": 174908,
+    "after_bytes": 111680,
+    "size": [
+      1600,
+      754
+    ],
+    "original_size": [
+      1800,
+      848
+    ],
+    "quality": 88,
+    "alpha_preserved": true,
+    "use": true
+  },
+  {
+    "path": "assets/projects/crab-field-transit-hub/structure-model.webp",
+    "before_bytes": 130860,
+    "after_bytes": 79244,
+    "size": [
+      1600,
+      849
+    ],
+    "original_size": [
+      1800,
+      955
+    ],
+    "quality": 88,
+    "alpha_preserved": true,
+    "use": true
+  },
+  {
+    "path": "assets/projects/crab-field-transit-hub/market-space-1.webp",
+    "before_bytes": 80112,
+    "after_bytes": 36406,
+    "size": [
+      1000,
+      479
+    ],
+    "original_size": [
+      1500,
+      718
+    ],
+    "quality": 88,
+    "alpha_preserved": true,
+    "use": true
+  },
+  {
+    "path": "assets/projects/crab-field-transit-hub/market-space-2.webp",
+    "before_bytes": 86614,
+    "after_bytes": 41014,
+    "size": [
+      1000,
+      493
+    ],
+    "original_size": [
+      1500,
+      740
+    ],
+    "quality": 88,
+    "alpha_preserved": true,
+    "use": true
+  },
+  {
+    "path": "assets/projects/crab-field-transit-hub/detail-column.webp",
+    "before_bytes": 69406,
+    "after_bytes": 37858,
+    "size": [
+      1000,
+      691
+    ],
+    "original_size": [
+      1200,
+      829
+    ],
+    "quality": 88,
+    "alpha_preserved": true,
+    "use": true
+  },
+  {
+    "path": "assets/projects/crab-field-transit-hub/detail-front.webp",
+    "before_bytes": 81348,
+    "after_bytes": 48546,
+    "size": [
+      1000,
+      689
+    ],
+    "original_size": [
+      1200,
+      827
+    ],
+    "quality": 88,
+    "alpha_preserved": true,
+    "use": true
+  },
+  {
+    "path": "assets/thumbnails/courtyard-housing.png",
+    "new_path": "assets/thumbnails/courtyard-housing.webp",
+    "before_bytes": 231562,
+    "after_bytes": 47626,
+    "size": [
+      800,
+      513
+    ],
+    "use": true,
+    "thumbnail": true
+  },
+  {
+    "path": "assets/thumbnails/crab-field-transit-hub.webp",
+    "new_path": "assets/thumbnails/crab-field-transit-hub.webp",
+    "before_bytes": 59044,
+    "after_bytes": 31512,
+    "size": [
+      800,
+      425
+    ],
+    "use": true,
+    "thumbnail": true
+  }
+]

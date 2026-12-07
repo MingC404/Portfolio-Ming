@@ -2,7 +2,7 @@
 
 ## Current references
 
-The detail page uses exactly one canonical WebP per image below. The home card continues to use `assets/thumbnails/courtyard-housing.png` (the independent original thumbnail). The sidebar uses project data and the detail-page link; it does not load a separate project image.
+The detail page uses exactly one canonical WebP per image below. The home card uses `assets/thumbnails/courtyard-housing.webp`; its independent original PNG is retained as a source backup. The sidebar uses project data and the detail-page link; it does not load a separate project image.
 
 All filenames in this table are relative to `assets/projects/courtyard-housing/`.
 
@@ -45,7 +45,7 @@ C-2 was rebuilt from the uncut `unit-types-C.png`. The lower-left model projecti
 
 Cluster A changes only the enclosed white triangle in the large A to alpha transparency. Its dimensions and existing shared 1:300 display calibration remain unchanged: A 1947px at 75.08677208%, B 2286px at 88.16043193%, C 2593px at 100% of the narrative column. The crops came from one original raster sheet at equal source pixel density.
 
-## Web exports
+## Earlier web exports (history)
 
 Unit sheets are exported at 2160px width (three times the 720px desktop narrative column) and stored with lossless WebP encoding after resizing. Before/after comparisons rendered at 720px show mean channel differences below 0.3/255 for A, B and C-1, with fine linework checked in the actual page. C-2 is checked against its original model/header. The hero remains 2800px wide; the courtyard photograph is 1800px wide, both encoded from their PNG intermediates at photo quality 90.
 
@@ -122,3 +122,35 @@ Related temporary Courtyard Housing exports and old preview files are also remov
 ## Retained content notes
 
 Narrative order, narrow column, year 2018, authors, role, metrics, household labels and navigation are retained. The complete two-image Site Analysis group is used; environmental-calculation fragments are not mixed into it. Earlier unresolved source terminology (B-1-2 “提供两户对拼”) and the unspecified basis of Parking Ratio 1.87 are unchanged.
+
+## Current web-image budget
+
+Each actual file is counted once, including the home thumbnail, hero and body images. Original source backups are excluded from the web total.
+
+- Web images: 18 files / 13,479,986 bytes before; 18 files / 7,889,772 bytes after.
+- Preserved source backups: 9 files / 95,789,955 bytes. Source hashes verified unchanged.
+- Mixed model/render/drawing sheets retain their 2160px resolution and exact alpha mask, using quality-98 WebP color encoding. Pure diagrams and calibrated cluster drawings remain unchanged. Photos use quality 87; the separate 800px thumbnail uses quality 88. The original thumbnail PNG is retained as a backup, not loaded by the site.
+- Existing page styles and crop positions are unchanged. Heroes retain high fetch priority; body figures use native lazy loading. Superseded canonical web encodings were replaced after candidate preview, without keeping duplicate versions.
+
+| Current referenced file | Bytes | Dimensions |
+| --- | ---: | --- |
+| `assets/projects/courtyard-housing/cluster-a.webp` | 480,126 | 1947 x 2223 |
+| `assets/projects/courtyard-housing/cluster-b.webp` | 724,584 | 2286 x 1832 |
+| `assets/projects/courtyard-housing/cluster-c.webp` | 833,880 | 2593 x 2164 |
+| `assets/projects/courtyard-housing/courtyard-view.webp` | 465,954 | 1600 x 1078 |
+| `assets/projects/courtyard-housing/design-strategy.webp` | 673,004 | 1029 x 2166 |
+| `assets/projects/courtyard-housing/households-a.webp` | 18,094 | 634 x 198 |
+| `assets/projects/courtyard-housing/households-b.webp` | 17,036 | 635 x 196 |
+| `assets/projects/courtyard-housing/households-c.webp` | 34,256 | 558 x 449 |
+| `assets/projects/courtyard-housing/site-analysis-context.webp` | 166,690 | 888 x 730 |
+| `assets/projects/courtyard-housing/site-analysis-roads.webp` | 212,194 | 958 x 736 |
+| `assets/projects/courtyard-housing/site-strategy.webp` | 108,168 | 2216 x 1151 |
+| `assets/projects/courtyard-housing/title-img.webp` | 643,746 | 2800 x 1449 |
+| `assets/projects/courtyard-housing/unit-types-a.webp` | 787,348 | 2160 x 2320 |
+| `assets/projects/courtyard-housing/unit-types-b.webp` | 1,086,324 | 2160 x 2390 |
+| `assets/projects/courtyard-housing/unit-types-c1.webp` | 857,992 | 2160 x 2304 |
+| `assets/projects/courtyard-housing/unit-types-c2.webp` | 695,242 | 2160 x 2273 |
+| `assets/projects/courtyard-housing/ventilation-strategy.webp` | 37,508 | 1914 x 365 |
+| `assets/thumbnails/courtyard-housing.webp` | 47,626 | 800 x 513 |
+
+Verification and full inventories: `.preview/portfolio-image-review/`.

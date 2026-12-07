@@ -1,0 +1,18 @@
+{
+  "before_bytes": 3072894,
+  "after_bytes": 2443330,
+  "web_files": 6,
+  "replaced_web_exports": 6,
+  "preserved_originals": 6,
+  "hero_crop": [
+    0,
+    500,
+    16346,
+    7394
+  ],
+  "hero_size": [
+    2400,
+    1012
+  ],
+  "saved_bytes": 629564
+}

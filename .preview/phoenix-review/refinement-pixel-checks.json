@@ -1,0 +1,38 @@
+[
+  {
+    "file": "assets/projects/phoenix-stage-at-dusk/brickwork-courtyard-strategy.webp",
+    "alpha_unchanged": true,
+    "mean_channel_difference_at_2x_display": [
+      0.8576745718050066,
+      0.756997968818621,
+      0.8910573122529645
+    ]
+  },
+  {
+    "file": "assets/projects/phoenix-stage-at-dusk/brickwork-timber-strategy.webp",
+    "alpha_unchanged": true,
+    "mean_channel_difference_at_2x_display": [
+      0.9557163316039775,
+      0.8693579766536965,
+      1.0403669476869866
+    ]
+  },
+  {
+    "file": "assets/projects/phoenix-stage-at-dusk/brickwork-brick-strategy.webp",
+    "alpha_unchanged": true,
+    "mean_channel_difference_at_2x_display": [
+      0.817797157622739,
+      0.743985326688815,
+      0.9693717700258397
+    ]
+  },
+  {
+    "file": "assets/projects/phoenix-stage-at-dusk/brickwork-stage-strategy.webp",
+    "alpha_unchanged": true,
+    "mean_channel_difference_at_2x_display": [
+      0.7490682646932647,
+      0.6185985092235092,
+      0.7762146074646075
+    ]
+  }
+]

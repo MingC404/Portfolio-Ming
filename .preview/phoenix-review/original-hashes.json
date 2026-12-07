@@ -1,0 +1,32 @@
+[
+  {
+    "path": "assets/projects/phoenix-stage-at-dusk/brickwork-brick-strategy.png",
+    "bytes": 10651038,
+    "sha256": "ac692916ccf70640704ab5488945e63ad5a649ad56987851cf6e269e77588df1"
+  },
+  {
+    "path": "assets/projects/phoenix-stage-at-dusk/brickwork-courtyard-strategy.png",
+    "bytes": 8234846,
+    "sha256": "91250a4c7bae899718622fd5517e3e904e334c0b96cc6da77ffd62c2bf8c6c5f"
+  },
+  {
+    "path": "assets/projects/phoenix-stage-at-dusk/brickwork-stage-strategy.png",
+    "bytes": 7687896,
+    "sha256": "8d5377fd6d64a07f81a8ecf2440470235298d55e162d076b02024c6c79262b8f"
+  },
+  {
+    "path": "assets/projects/phoenix-stage-at-dusk/brickwork-timber-strategy.png",
+    "bytes": 9835058,
+    "sha256": "9be24dbfaa473f9327268b625b57453e5b0321b63a5b89172811e86a8df9dd2b"
+  },
+  {
+    "path": "assets/projects/phoenix-stage-at-dusk/title-img.png",
+    "bytes": 65903281,
+    "sha256": "94e5c744fe752ad5e745883eb37315c3003af8dc2ae4b2d084919507d0baaf5e"
+  },
+  {
+    "path": "assets/thumbnails/phoenix-stage-at-dusk.png",
+    "bytes": 27994772,
+    "sha256": "698e5f693382d4a038eca3e29eb60d1c6acbc6f7417e09cdf73823424aa05496"
+  }
+]

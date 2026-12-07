@@ -63,3 +63,32 @@ Paths in the table are relative to this directory; `../../thumbnails/` resolves 
 - Image inventory (project directory plus the separate home thumbnail): 24 files / 61671199 bytes before, 24 files / 60029069 bytes after. All are referenced web images or unique originals; no independent source was deleted.
 - Rejected compression trials, temporary comparison exports and superseded plan-only screenshots were removed. Current screenshots show the plan, its caption and the return link together.
 - Latest optimization inventory: `.preview/crab-final-review/optimization.json`.
+
+## Current web-image budget
+
+Each actual file is counted once, including the home thumbnail, hero and body images. Original source backups are excluded from the web total.
+
+- Web images: 15 files / 7,700,742 bytes before; 15 files / 7,392,686 bytes after.
+- Preserved source backups: 9 files / 52,328,327 bytes. Source hashes verified unchanged.
+- All plans, circulation diagrams and analysis images remain unchanged in resolution and encoding to protect small labels and fine lines. Model photographs use suitable 1000-1600px exports; the complete 1549px panorama is retained. The separate thumbnail is 800px wide.
+- Existing page styles and crop positions are unchanged. Heroes retain high fetch priority; body figures use native lazy loading. Superseded canonical web encodings were replaced after candidate preview, without keeping duplicate versions.
+
+| Current referenced file | Bytes | Dimensions |
+| --- | ---: | --- |
+| `assets/projects/crab-field-transit-hub/detail-column.webp` | 37,858 | 1000 x 691 |
+| `assets/projects/crab-field-transit-hub/detail-front.webp` | 48,546 | 1000 x 689 |
+| `assets/projects/crab-field-transit-hub/ground-floor.webp` | 2,144,142 | 2400 x 3239 |
+| `assets/projects/crab-field-transit-hub/hero.webp` | 65,706 | 1549 x 352 |
+| `assets/projects/crab-field-transit-hub/market-plan-detail.webp` | 114,936 | 2000 x 1100 |
+| `assets/projects/crab-field-transit-hub/market-space-1.webp` | 36,406 | 1000 x 479 |
+| `assets/projects/crab-field-transit-hub/market-space-2.webp` | 41,014 | 1000 x 493 |
+| `assets/projects/crab-field-transit-hub/pedestrian-routes.webp` | 1,324,308 | 2000 x 1681 |
+| `assets/projects/crab-field-transit-hub/site-model.webp` | 111,680 | 1600 x 754 |
+| `assets/projects/crab-field-transit-hub/site-strategy-1.webp` | 260,978 | 1500 x 924 |
+| `assets/projects/crab-field-transit-hub/site-strategy-2.webp` | 271,998 | 1500 x 939 |
+| `assets/projects/crab-field-transit-hub/structure-model.webp` | 79,244 | 1600 x 849 |
+| `assets/projects/crab-field-transit-hub/transfer-routes.webp` | 1,319,796 | 2000 x 1693 |
+| `assets/projects/crab-field-transit-hub/vehicle-routes.webp` | 1,504,562 | 2000 x 1675 |
+| `assets/thumbnails/crab-field-transit-hub.webp` | 31,512 | 800 x 425 |
+
+Verification and full inventories: `.preview/portfolio-image-review/`.

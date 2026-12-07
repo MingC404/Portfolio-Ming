@@ -1,0 +1,216 @@
+[
+  {
+    "width": 1536,
+    "links": [
+      "http://127.0.0.1:63056/blog-posts/phoenix-stage-at-dusk.html",
+      "http://127.0.0.1:63056/blog-posts/phoenix-stage-at-dusk.html",
+      "http://127.0.0.1:63056/blog-posts/phoenix-stage-at-dusk.html"
+    ],
+    "metrics": {
+      "hero": {
+        "width": 1156,
+        "height": 487.4375,
+        "center": 958
+      },
+      "title": {
+        "width": 403.203125,
+        "height": 43,
+        "center": 961.9921875
+      },
+      "type": {
+        "width": 358.734375,
+        "height": 18,
+        "center": 961.9921875
+      },
+      "info": [
+        {
+          "width": 358.734375,
+          "height": 18,
+          "center": 961.9921875
+        },
+        {
+          "width": 358.734375,
+          "height": 18,
+          "center": 961.9921875
+        },
+        {
+          "width": 358.734375,
+          "height": 18,
+          "center": 961.9921875
+        },
+        {
+          "width": 358.734375,
+          "height": 18,
+          "center": 961.9921875
+        }
+      ],
+      "content": {
+        "width": 720,
+        "height": 1890.625,
+        "center": 962
+      },
+      "overflow": false,
+      "images": [
+        {
+          "src": "http://127.0.0.1:63056/assets/projects/phoenix-stage-at-dusk/hero.webp",
+          "width": 2400,
+          "height": 1012,
+          "render": {
+            "width": 1156,
+            "height": 487.4375,
+            "center": 958
+          }
+        },
+        {
+          "src": "http://127.0.0.1:63056/assets/projects/phoenix-stage-at-dusk/brickwork-courtyard-strategy.webp",
+          "width": 2400,
+          "height": 843,
+          "render": {
+            "width": 720,
+            "height": 252.890625,
+            "center": 962
+          }
+        },
+        {
+          "src": "http://127.0.0.1:63056/assets/projects/phoenix-stage-at-dusk/brickwork-timber-strategy.webp",
+          "width": 2400,
+          "height": 856,
+          "render": {
+            "width": 720,
+            "height": 256.796875,
+            "center": 962
+          }
+        },
+        {
+          "src": "http://127.0.0.1:63056/assets/projects/phoenix-stage-at-dusk/brickwork-brick-strategy.webp",
+          "width": 2400,
+          "height": 1004,
+          "render": {
+            "width": 720,
+            "height": 301.1875,
+            "center": 962
+          }
+        },
+        {
+          "src": "http://127.0.0.1:63056/assets/projects/phoenix-stage-at-dusk/brickwork-stage-strategy.webp",
+          "width": 2400,
+          "height": 863,
+          "render": {
+            "width": 720,
+            "height": 258.890625,
+            "center": 962
+          }
+        }
+      ]
+    },
+    "bad": [],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "links": [
+      "http://127.0.0.1:63056/blog-posts/phoenix-stage-at-dusk.html",
+      "http://127.0.0.1:63056/blog-posts/phoenix-stage-at-dusk.html",
+      "http://127.0.0.1:63056/blog-posts/phoenix-stage-at-dusk.html"
+    ],
+    "metrics": {
+      "hero": {
+        "width": 375.390625,
+        "height": 158.28125,
+        "center": 202.2890625
+      },
+      "title": {
+        "width": 330.640625,
+        "height": 70,
+        "center": 206.2890625
+      },
+      "type": {
+        "width": 330.640625,
+        "height": 18,
+        "center": 206.2890625
+      },
+      "info": [
+        {
+          "width": 330.640625,
+          "height": 18,
+          "center": 206.2890625
+        },
+        {
+          "width": 330.640625,
+          "height": 52,
+          "center": 206.2890625
+        },
+        {
+          "width": 330.640625,
+          "height": 18,
+          "center": 206.2890625
+        },
+        {
+          "width": 330.640625,
+          "height": 18,
+          "center": 206.2890625
+        }
+      ],
+      "content": {
+        "width": 330.640625,
+        "height": 1732.15625,
+        "center": 206.2890625
+      },
+      "overflow": false,
+      "images": [
+        {
+          "src": "http://127.0.0.1:63056/assets/projects/phoenix-stage-at-dusk/hero.webp",
+          "width": 2400,
+          "height": 1012,
+          "render": {
+            "width": 375.390625,
+            "height": 158.28125,
+            "center": 202.2890625
+          }
+        },
+        {
+          "src": "http://127.0.0.1:63056/assets/projects/phoenix-stage-at-dusk/brickwork-courtyard-strategy.webp",
+          "width": 2400,
+          "height": 843,
+          "render": {
+            "width": 330.640625,
+            "height": 116.125,
+            "center": 206.2890625
+          }
+        },
+        {
+          "src": "http://127.0.0.1:63056/assets/projects/phoenix-stage-at-dusk/brickwork-timber-strategy.webp",
+          "width": 2400,
+          "height": 856,
+          "render": {
+            "width": 330.640625,
+            "height": 117.921875,
+            "center": 206.2890625
+          }
+        },
+        {
+          "src": "http://127.0.0.1:63056/assets/projects/phoenix-stage-at-dusk/brickwork-brick-strategy.webp",
+          "width": 2400,
+          "height": 1004,
+          "render": {
+            "width": 330.640625,
+            "height": 138.3125,
+            "center": 206.2890625
+          }
+        },
+        {
+          "src": "http://127.0.0.1:63056/assets/projects/phoenix-stage-at-dusk/brickwork-stage-strategy.webp",
+          "width": 2400,
+          "height": 863,
+          "render": {
+            "width": 330.640625,
+            "height": 118.890625,
+            "center": 206.2890625
+          }
+        }
+      ]
+    },
+    "bad": [],
+    "errors": []
+  }
+]

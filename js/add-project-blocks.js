@@ -2,7 +2,7 @@
 
 function projectElement(project) {
   const isBuddHomeCard = project.id === 'budd' && document.querySelector('#home-project-categories');
-  const hasLinkedHomeCard = ['budd', 'residential', 'station-market'].includes(project.id) && project.mainLink && document.querySelector('#home-project-categories');
+  const hasLinkedHomeCard = ['budd', 'residential', 'station-market', 'luantai-xizhao'].includes(project.id) && project.mainLink && document.querySelector('#home-project-categories');
   const article = document.createElement('article');
   article.className = 'project-block';
   article.dataset.project = project.id;
