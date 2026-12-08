@@ -16,6 +16,13 @@ export const projects = [
   { id: 'nj-trip-planner', category: categories[1].id, name: 'New Jersey Trip Planner', description: 'A trip planning project for New Jersey.' },
   { id: 'eurosat', category: categories[1].id, name: 'EuroSAT Land Cover Classification', status: 'deferred' },
   {
+    id: 'literature-museum', category: categories[2].id, name: 'Nanjing World Literature Salon',
+    description: 'A literary exhibition and gathering space set within a renovated courtyard in Nanjing.',
+    mainLink: new URL('../blog-posts/nanjing-world-literature-salon.html', import.meta.url).href,
+    titleImageLink: new URL('../assets/thumbnails/world-literature-salon-aerial-cover.webp', import.meta.url).href,
+    status: 'published',
+  },
+  {
     id: 'station-market', category: categories[2].id, name: 'Crab Field Transit Hub', originalTitle: '蟹田车站',
     description: 'A multimodal transit hub with a market where passengers can discover local crab and farm products while waiting or changing modes.',
     mainLink: new URL('../blog-posts/crab-field-transit-hub.html', import.meta.url).href,
@@ -40,7 +47,6 @@ export const projects = [
     titleImageLink: new URL('../assets/thumbnails/budd-works-adaptive-reuse-cover.webp', import.meta.url).href,
     status: 'published',
   },
-  { id: 'literature-museum', category: categories[2].id, name: '文学馆', description: '' },
   { id: 'baochuanchang', category: categories[3].id, name: 'Baochuanchang Reconstruction Study', description: 'A reconstruction study of Baochuanchang.', originalTitle: '宝船厂复原研究', format: 'Master’s thesis', selectedOrder: 3, needs: ['Confirm formal English thesis title'] },
   { id: 'bhaktapur', category: categories[3].id, name: 'Bhaktapur', format: 'Undergraduate thesis', description: 'An undergraduate architecture thesis focusing on religious space and everyday life.', needs: ['Confirm formal English thesis title'] },
   { id: 'nanjing-walls', category: categories[3].id, name: '南京城墙外郭保护规划', description: '南京城墙外郭的保护规划。', needs: ['Formal English title'] },
