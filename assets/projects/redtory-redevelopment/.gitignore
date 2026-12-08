@@ -1,0 +1,5 @@
+# Keep complete source documents locally in their original asset directory.
+# The portfolio publishes selected web images, not the complete source decks.
+*.pdf
+*.ppt
+*.pptx

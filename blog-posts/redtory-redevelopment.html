@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Redtory Redevelopment | Ming Cao</title>
+    <meta name="description" content="Feasibility and preliminary design studies for the redevelopment of Guangzhou’s former Redtory industrial site.">
+    <meta name="theme-color" content="#A54836">
+    <link rel="icon" href="../assets/m.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/blog-post.css">
+    <link rel="stylesheet" href="../css/sidebar.css">
+    <style>
+      .redtory-page .title-img-container { position: relative; height: auto; aspect-ratio: 2400 / 1091; }
+      .redtory-page .title-img { display: block; object-fit: contain; }
+      .redtory-page .hero-caption { margin: .65rem 1rem 0; color: var(--text-gray); font-size: .7rem; line-height: 1.7; text-align: center; }
+      .redtory-page .main-blog { position: relative; top: auto; padding-bottom: 3rem; }
+      .redtory-page .blog-title { text-align: center; overflow-wrap: anywhere; font-weight: 400; }
+      .redtory-page .info { max-width: 100%; margin: .5rem 0 1.25rem; }
+      .redtory-page .info-item { flex-wrap: wrap; text-align: center; }
+      .redtory-page .info-item dt { font-weight: 600; font-style: italic; }
+      .redtory-page .info-item dd { margin: 0; max-width: 100%; overflow-wrap: anywhere; }
+      .redtory-content { line-height: 1.8; text-align: left; }
+      .redtory-content p { margin: .75rem 0; }
+      .redtory-content h2 { color: var(--hero-reg); font-weight: 400; text-align: center; font-size: 1.35rem; margin: 1.75rem 0 .75rem; }
+      .redtory-content figure { margin: 1.5rem auto; width: 100%; min-width: 0; }
+      .redtory-content figure img { display: block; width: 100%; height: auto; margin: 0 auto; }
+      .redtory-content figcaption { color: var(--text-gray); font-size: .75rem; line-height: 1.7; margin-top: .65rem; text-align: center; }
+      .redtory-content .image-source { display: block; margin-top: .3rem; font-size: .7rem; }
+      .redtory-page .drawing-link { display: block; }
+      .redtory-page .drawing-link:focus-visible { outline: 2px solid var(--hero-reg); outline-offset: .3rem; }
+      .redtory-content .image-group { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; margin: 1.5rem 0; align-items: start; }
+      .redtory-content .image-group figure { margin: 0; }
+      .redtory-content .drawing-key { margin: .75rem 0 1.5rem; padding-left: 1.5rem; font-size: .78rem; color: var(--text-gray); }
+      .redtory-content .consultant-table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; font-size: .8rem; line-height: 1.7; table-layout: fixed; }
+      .redtory-content .consultant-table caption { color: var(--hero-reg); font-weight: 600; text-align: left; padding-bottom: .5rem; }
+      .redtory-content .consultant-table th, .redtory-content .consultant-table td { text-align: left; vertical-align: top; padding: .65rem .75rem; border-bottom: 1px solid var(--hero-faded); overflow-wrap: anywhere; }
+      .redtory-content .consultant-table th { color: var(--link-color); }
+      .redtory-content .consultant-table th:first-child { width: 38%; }
+      .redtory-content .coordination-flow { font-size: .8rem; color: var(--link-color); line-height: 1.9; }
+      .redtory-content .source-note { font-size: .7rem; color: var(--text-gray); line-height: 1.7; margin-top: 1.5rem; }
+      @media (max-width: 700px) { .redtory-content .image-group { grid-template-columns: 1fr; } }
+      @media (max-width: 530px) { .redtory-page .blog-title { font-size: 1.65rem; } }
+    </style>
+  </head>
+  <body class="redtory-page">
+    <main class="main" id="main" title="Redtory Redevelopment">
+      <section class="title-img-container" aria-label="Project head image">
+        <a class="drawing-link" href="../assets/projects/redtory-redevelopment/redtory-hero.webp" target="_blank" rel="noopener" aria-label="Open the existing-site aerial photograph">
+          <img class="title-img" src="../assets/projects/redtory-redevelopment/redtory-hero.webp" alt="Existing site: former factory buildings, mature trees and internal streets between surrounding urban neighborhoods and the riverfront." fetchpriority="high" decoding="async" width="2400" height="1091">
+        </a>
+      </section>
+      <p class="hero-caption">Existing site — the former factory compound within its urban surroundings.</p>
+      <section class="gallery main-blog">
+        <header class="title-block">
+          <h1 class="blog-title">Redtory Redevelopment</h1>
+          <dl class="info">
+            <div class="info-item"><dt>year</dt><dd>2023</dd></div>
+            <div class="info-item"><dt>type</dt><dd>Industrial Heritage Redevelopment</dd></div>
+            <div class="info-item"><dt>organization</dt><dd>Yuexiu Property</dd></div>
+            <div class="info-item"><dt>role</dt><dd>Urban Design Studies &amp; Consultant Coordination</dd></div>
+            <div class="info-item"><dt>status</dt><dd>Under construction</dd></div>
+          </dl>
+        </header>
+        <md-block class="redtory-content" aria-label="Project narrative">
+          <p>Redtory occupies a former cannery site in Guangzhou’s Tianhe district. At Yuexiu Property, I worked on the redevelopment project during feasibility and preliminary design. Our studies explored how existing factory buildings, industrial structures, and the site’s network of streets and alleys could inform the redevelopment.</p>
+          <section aria-labelledby="site-heritage">
+            <h2 id="site-heritage">Site &amp; Industrial Heritage</h2>
+            <figure>
+              <a class="drawing-link" href="../assets/projects/redtory-redevelopment/redtory-existing-chimney.webp" target="_blank" rel="noopener" aria-label="Open the wide existing-site chimney photograph">
+                <img src="../assets/projects/redtory-redevelopment/redtory-existing-chimney.webp" alt="Existing site: a brick chimney framed by the surrounding factory buildings, pitched roofs and exposed industrial pipework." loading="lazy" decoding="async" width="1800" height="1019">
+              </a>
+              <figcaption>The chimney and surrounding factory buildings at Redtory.<span class="image-source">Existing site. Supplied project photograph.</span></figcaption>
+            </figure>
+            <figure>
+              <a class="drawing-link" href="../assets/projects/redtory-redevelopment/redtory-site-context-en.webp" target="_blank" rel="noopener" aria-label="Open the site context drawing with English labels">
+                <img src="../assets/projects/redtory-redevelopment/redtory-site-context-en.webp" alt="Existing-site analysis showing the study boundary, adjacent blocks, internal site dimensions and the riverfront road." loading="lazy" decoding="async" width="2160" height="1167">
+              </a>
+              <figcaption>The study area in relation to neighboring blocks and the riverfront. Existing-site analysis.<span class="image-source">GCDI, Spatial Form Study, October 2022, p. 7.</span></figcaption>
+            </figure>
+            <figure>
+              <a class="drawing-link" href="../assets/projects/redtory-redevelopment/redtory-industrial-heritage.webp" target="_blank" rel="noopener" aria-label="Open the factory and surviving rail photographs">
+                <img src="../assets/projects/redtory-redevelopment/redtory-industrial-heritage.webp" alt="Existing site: a brick factory building and paved forecourt on the left; a surviving rail line beside a covered factory platform on the right." loading="lazy" decoding="async" width="1616" height="515">
+              </a>
+              <figcaption>Factory buildings and surviving rail infrastructure. Existing site.<span class="image-source">Left: supplied project photograph. Right: GCDI, Spatial Form Study, October 2022, p. 14.</span></figcaption>
+            </figure>
+          </section>
+          <section aria-labelledby="street-reuse">
+            <h2 id="street-reuse">Street Scale &amp; Reuse</h2>
+            <p>The spatial study compared the widths and enclosure of the site’s existing streets and alleys. It also tested ways to adapt industrial buildings, including new connections, rooftop additions, and infill. These studies helped translate the character of the former factory into options for the emerging site plan.</p>
+            <figure>
+              <a class="drawing-link" href="../assets/projects/redtory-redevelopment/redtory-street-scale-en.webp" target="_blank" rel="noopener" aria-label="Open the street scale drawing at full resolution">
+                <img src="../assets/projects/redtory-redevelopment/redtory-street-scale-en.webp" alt="Street-scale analysis preserving the source plan, width labels, English color key and photographs of main streets, lanes and alleys." loading="lazy" decoding="async" width="2055" height="1044">
+              </a>
+              <figcaption>Three circulation scales within the existing factory network. Design study.<span class="image-source">GCDI, Spatial Form Study, October 2022, p. 18.</span></figcaption>
+            </figure>
+            <ul class="drawing-key">
+              <li>Main streets: approximately 16–25 m wide.</li>
+              <li>Lanes: approximately 6–12 m wide.</li>
+              <li>Alleys: approximately 2–5 m wide.</li>
+            </ul>
+            <figure>
+              <a class="drawing-link" href="../assets/projects/redtory-redevelopment/redtory-site-plan-en.webp" target="_blank" rel="noopener" aria-label="Open the existing and proposed site plans">
+                <img src="../assets/projects/redtory-redevelopment/redtory-site-plan-en.webp" alt="Existing layout on the left and a preliminary redevelopment plan on the right, retaining original linework, orientation, dimensions and building-retention legend." loading="lazy" decoding="async" width="2376" height="1508">
+              </a>
+              <figcaption>Existing layout and a preliminary redevelopment option. Design study.<span class="image-source">GCDI, Spatial Form Study, October 2022, p. 39.</span></figcaption>
+            </figure>
+            <ul class="drawing-key">
+              <li>Left-plan key: magenta — historic buildings retained; cyan — buildings with traditional character retained.</li>
+              <li>Orange — other buildings retained; gray — other buildings identified for removal in the study.</li>
+            </ul>
+            <figure>
+              <a class="drawing-link" href="../assets/projects/redtory-redevelopment/redtory-aedas-overall.webp" target="_blank" rel="noopener" aria-label="Open the Aedas overall design study">
+                <img src="../assets/projects/redtory-redevelopment/redtory-aedas-overall.webp" alt="Aedas design study showing the proposed new complex beside the existing pitched-roof factories and chimney, linked by red elevated walkways." loading="lazy" decoding="async" width="2200" height="1263">
+              </a>
+              <figcaption>New development, factory buildings and connecting public routes.<span class="image-source">Design study by Aedas. 14 October 2022, slide 105.</span></figcaption>
+            </figure>
+            <figure>
+              <a class="drawing-link" href="../assets/projects/redtory-redevelopment/redtory-aedas-public-space.webp" target="_blank" rel="noopener" aria-label="Open the Aedas pedestrian-level design study">
+                <img src="../assets/projects/redtory-redevelopment/redtory-aedas-public-space.webp" alt="Aedas pedestrian-level design study of a landscaped public space, with people, trees, a red route and elevated building volumes." loading="lazy" decoding="async" width="2000" height="1296">
+              </a>
+              <figcaption>A pedestrian-level view of the proposed public space and new building volumes.<span class="image-source">Design study by Aedas. 14 October 2022, slide 104.</span></figcaption>
+            </figure>
+          </section>
+          <section aria-labelledby="consultant-coordination">
+            <h2 id="consultant-coordination">Consultant Coordination</h2>
+            <p>At Yuexiu Property, I contacted and collected fee proposals from a wider group of design firms and compared their relevant project experience, proposed fees, and design schedules. I also helped organize the design team presentations and compiled the materials for the review, so our team could compare approaches to the site’s redevelopment.</p>
+            <p>Firms that took part in the bid process included Benjamin Wood, SOM, Foster + Partners, OMA, and Aedas.</p>
+            <p class="coordination-flow">Firm outreach <span aria-hidden="true">&rarr;</span> Proposal and fee comparison <span aria-hidden="true">&rarr;</span> Design team presentations <span aria-hidden="true">&rarr;</span> Review materials</p>
+            <table class="consultant-table">
+              <caption>Consultant comparison framework</caption>
+              <thead><tr><th scope="col">Comparison dimension</th><th scope="col">Review focus</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Industrial reuse experience</th><td>Relevant factory-conversion and heritage projects.</td></tr>
+                <tr><th scope="row">Planning and architectural design capabilities</th><td>Ability to connect site-scale planning with building adaptation.</td></tr>
+                <tr><th scope="row">Fee proposals</th><td>Proposed service scope and fee basis.</td></tr>
+                <tr><th scope="row">Design schedules</th><td>Milestones and delivery periods.</td></tr>
+              </tbody>
+            </table>
+          </section>
+          <p class="source-note">Study drawings and proposed views: GCDI, Spatial Form Study (October 2022), and Aedas, technical proposal (14 October 2022). Existing-site cover, aerial and factory photographs were supplied with the project material; photographers are not identified in the supplied files.</p>
+          <p><a href="../index.html#architecture-urban-design">← Back to Projects</a></p>
+        </md-block>
+      </section>
+    </main>
+    <nav class="sidebar" id="sidebar" aria-label="Main navigation">
+      <button class="sidebar-toggle" id="sidebar-toggle" type="button" aria-label="Collapse sidebar" aria-expanded="true" aria-controls="sidebar-main"><span aria-hidden="true">&#9776;</span></button>
+    </nav>
+    <script type="module" src="../js/sidebar.js"></script>
+  </body>
+</html>

@@ -2,7 +2,7 @@
 
 function projectElement(project) {
   const isBuddHomeCard = project.id === 'budd' && document.querySelector('#home-project-categories');
-  const hasLinkedHomeCard = ['budd', 'residential', 'station-market', 'luantai-xizhao', '30daymapchallenge', 'song-architecture', 'biennale-yuan', 'literature-museum'].includes(project.id) && project.mainLink && document.querySelector('#home-project-categories');
+  const hasLinkedHomeCard = ['budd', 'residential', 'station-market', 'luantai-xizhao', '30daymapchallenge', 'song-architecture', 'biennale-yuan', 'literature-museum', 'redtory-redevelopment'].includes(project.id) && project.mainLink && document.querySelector('#home-project-categories');
   const article = document.createElement('article');
   article.className = 'project-block';
   article.dataset.project = project.id;
@@ -32,10 +32,9 @@ function projectElement(project) {
   const description = document.createElement('p');
   description.className = 'regular-text'; description.textContent = project.description;
   article.append(description);
-  if (project.tags?.length || project.role || project.format) {
+  if (!isBuddHomeCard && (project.tags?.length || project.role || project.format)) {
     const meta = document.createElement('p'); meta.className = 'small-text';
-    meta.textContent = (isBuddHomeCard ? project.tags : [...(project.tags || []), project.format, project.role]).filter(Boolean).join(' | ');
-    if (isBuddHomeCard) meta.style.whiteSpace = 'nowrap';
+    meta.textContent = [...(project.tags || []), project.format, project.role].filter(Boolean).join(' | ');
     article.append(meta);
   }
   if (project.mainLink) {
