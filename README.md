@@ -1,3 +1,3 @@
-# My Portfolio
+# Ming Cao | Portfolio
 
-This repository publishes my portfolio. [Visit the portfolio](http://jieliurban.com/).
+[Visit my portfolio](https://mingc404.github.io/Portfolio-Ming/).
