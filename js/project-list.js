@@ -14,7 +14,7 @@ export const projects = [
     id: 'historical-maps', category: categories[1].id, name: 'Historical Map Registration',
     description: 'Aligning nineteenth-century charts of New York Harbor with a modern basemap to compare historical and present-day shorelines.',
     mainLink: 'https://mingc404.github.io/historical-harbor-ai/',
-    titleImageLink: new URL('../assets/thumbnails/historical-map-registration.jpg', import.meta.url).href,
+    titleImageLink: new URL('../assets/thumbnails/historical-map-registration-cover.jpg', import.meta.url).href,
     selectedOrder: 2, status: 'published',
   },
   // Cover: 24 real tiles from the gallery visual index, in its grayscale treatment.
