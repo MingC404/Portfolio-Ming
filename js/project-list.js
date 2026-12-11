@@ -10,7 +10,13 @@ export const projects = [
   { id: 'nyc-ferry', category: categories[0].id, name: 'NYC Ferry Delay Prediction', description: 'A study of how delays carry over from one NYC Ferry trip to the next.', selectedOrder: 1 },
   { id: 'fire-alarms', category: categories[0].id, name: 'Philadelphia False Fire Alarm Prediction', description: 'A project on predicting false fire alarms in Philadelphia.' },
   { id: 'statistics-coursework', category: categories[0].id, name: 'Statistical & Data Mining Coursework', description: 'Coursework in statistical analysis and data mining.', needs: ['Choose specific assignments'] },
-  { id: 'historical-maps', category: categories[1].id, name: 'Historical Map Registration', description: 'A project comparing historical charts of New York Harbor with the modern shoreline.', selectedOrder: 2 },
+  {
+    id: 'historical-maps', category: categories[1].id, name: 'Historical Map Registration',
+    description: 'Aligning nineteenth-century charts of New York Harbor with a modern basemap to compare historical and present-day shorelines.',
+    mainLink: 'https://mingc404.github.io/historical-harbor-ai/',
+    titleImageLink: new URL('../assets/thumbnails/historical-map-registration.jpg', import.meta.url).href,
+    selectedOrder: 2, status: 'published',
+  },
   // Cover: 24 real tiles from the gallery visual index, in its grayscale treatment.
   { id: '30daymapchallenge', category: categories[1].id, name: '30DayMapChallenge', mainLink: 'https://mingc404.github.io/30DayMapChallenge/', titleImageLink: 'assets/thumbnails/30daymapchallenge-mosaic.jpg', description: 'A gallery of maps from the 30DayMapChallenge.', status: 'published' },
   { id: 'nj-trip-planner', category: categories[1].id, name: 'New Jersey Trip Planner', description: 'A trip planning project for New Jersey.' },

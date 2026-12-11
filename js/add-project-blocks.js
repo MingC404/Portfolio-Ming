@@ -2,23 +2,27 @@
 
 function projectElement(project) {
   const isBuddHomeCard = project.id === 'budd' && document.querySelector('#home-project-categories');
-  const hasLinkedHomeCard = ['budd', 'residential', 'station-market', 'luantai-xizhao', '30daymapchallenge', 'song-architecture', 'biennale-yuan', 'literature-museum', 'redtory-redevelopment', 'nanjing-walls'].includes(project.id) && project.mainLink && document.querySelector('#home-project-categories');
+  const hasLinkedHomeCard = ['budd', 'residential', 'station-market', 'luantai-xizhao', 'historical-maps', '30daymapchallenge', 'song-architecture', 'biennale-yuan', 'literature-museum', 'redtory-redevelopment', 'nanjing-walls'].includes(project.id) && project.mainLink && document.querySelector('#home-project-categories');
   const article = document.createElement('article');
   article.className = 'project-block';
   article.dataset.project = project.id;
+  let cover;
   if (project.titleImageLink) {
     const image = document.createElement('img');
     image.className = 'project-thumbnail'; image.src = project.titleImageLink;
     image.alt = project.name; image.loading = 'lazy';
-    if (hasLinkedHomeCard) {
-      const coverLink = document.createElement('a');
-      coverLink.href = project.mainLink; coverLink.append(image); article.append(coverLink);
-    } else article.append(image);
+    cover = image;
   } else {
-    const cover = document.createElement('div');
+    cover = document.createElement('div');
     cover.className = 'project-thumbnail project-cover-placeholder';
-    cover.setAttribute('aria-hidden', 'true'); article.append(cover);
+    cover.setAttribute('aria-hidden', 'true');
   }
+  if (hasLinkedHomeCard) {
+    const coverLink = document.createElement('a');
+    coverLink.href = project.mainLink;
+    if (!project.titleImageLink) coverLink.setAttribute('aria-label', project.name);
+    coverLink.append(cover); article.append(coverLink);
+  } else article.append(cover);
   if (project.coverNote) {
     const note = document.createElement('p'); note.className = 'small-text';
     note.textContent = project.coverNote; article.append(note);
