@@ -115,7 +115,73 @@ figcaption {
   }
 }
 
-.case-page .title-img.ferry-map {
-  aspect-ratio: 1040 / 800;
-  max-height: 62vh;
+.ferry-page .title-img-container > a {
+  padding: 0;
+  background: transparent;
+}
+
+.ferry-page .title-img.ferry-map {
+  width: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  aspect-ratio: 9 / 4;
+  object-fit: cover;
+}
+
+@media (max-width: 850px) {
+  .ferry-page .title-img.ferry-map { aspect-ratio: 5 / 4; }
+}
+
+.ferry-page .landing-key {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: .45rem 1.5rem;
+}
+
+.ferry-period { white-space: nowrap; }
+
+.landing-scale {
+  display: flex;
+  justify-content: space-between;
+  width: 13rem;
+  padding-top: .5rem;
+  font-size: .69rem;
+  background: linear-gradient(90deg, #315e7a, #66919f, #d2b086, #c46136, #8f2a19)
+    top center / 100% .4rem no-repeat;
+}
+
+/* Leave the link hit area larger than its visible outline. */
+.ferry-page .main-blog .project-buttons-group .button-link {
+  position: relative;
+  border: 0;
+  min-height: 2.5rem;
+  padding: .15rem .45rem;
+  gap: .2rem;
+  font-size: .67rem;
+}
+
+.ferry-page .main-blog .project-buttons-group .button-link::before {
+  content: "";
+  position: absolute;
+  inset: .5rem 0;
+  border: 1px solid var(--hero-faded);
+  border-radius: .2rem;
+}
+
+.ferry-page .main-blog .project-buttons-group .button-link:is(:hover,:focus-visible) {
+  background: transparent;
+  color: var(--hero-reg);
+}
+
+.ferry-page .main-blog .project-buttons-group .button-link:is(:hover,:focus-visible)::before {
+  border-color: currentColor;
+}
+
+.ferry-page .main-blog .project-buttons-group .material-symbols-outlined { font-size: .81rem; }
+
+@media (max-width: 530px) {
+  .ferry-page .main-blog .project-buttons-group .button-link { font-size: .625rem; }
 }

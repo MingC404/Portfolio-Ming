@@ -12,11 +12,14 @@
     <link rel="stylesheet" href="../css/sidebar.css">
     <link rel="stylesheet" href="../css/project-case.css">
   </head>
-  <body class="case-page">
+  <body class="case-page ferry-page">
     <main class="main" id="main">
       <figure class="title-img-container">
-        <a href="../assets/projects/ferry-landings.webp"><img class="title-img chart ferry-map" src="../assets/projects/ferry-landings.webp" alt="Late departure shares at 25 NYC Ferry landings, from 3.0% at St. George to 27.4% at East 34th Street" fetchpriority="high"></a>
-        <figcaption>East River landings stand out. At East 34th Street, 19,348 of 70,677 departures ran more than five minutes late.</figcaption>
+        <a href="../assets/projects/ferry-landings.webp"><img class="title-img ferry-map" src="../assets/projects/ferry-landings.webp" width="2700" height="1200" alt="East River and Upper New York Bay landings. Late departure shares range from 3.0% at St. George to 27.4% at East 34th Street." fetchpriority="high"></a>
+        <figcaption class="landing-key">
+          <span>Share of departures over five minutes late <span class="ferry-period">· Jan 2024 – Jun 2025</span></span>
+          <span class="landing-scale"><span>0%</span><span>10%</span><span>20%</span><span>30%</span></span>
+        </figcaption>
       </figure>
       <section class="gallery main-blog">
         <header class="title-block">
@@ -24,7 +27,7 @@
           <dl class="info">
             <div class="info-item"><dt>year</dt><dd>2026</dd></div>
             <div class="info-item"><dt>by</dt><dd>Ming Cao, Simon Sun, Sujan Kakumanu, Tyler Maynard</dd></div>
-            <div class="info-item"><dt>type</dt><dd>Exploratory data analysis</dd></div>
+            <div class="info-item"><dt>type</dt><dd>Transit Delay Prediction</dd></div>
             <div class="info-item"><dt>role</dt><dd>Project Manager (team practicum) · Individual Rebuild (shown here)</dd></div>
           </dl>
           <div class="project-buttons-group">
@@ -35,17 +38,31 @@
         </header>
         <md-block>
           <p>Where do NYC Ferry delays build, and how early can planners spot a trip at risk? I served as project manager for the original four-person practicum. The analysis presented here is my independent rebuild.</p>
-          <h2>Where departures ran late</h2>
-          <p>From January 2024 through June 2025, 111,953 of 600,924 observed departures before the terminal (18.6%) ran more than five minutes late. East 34th Street had the highest share at 27.4%. Across the East River, Hunters Point South was close behind at 26.6%. Farther south, North Williamsburg recorded 17.8%. Several routes share these piers, so a high rate alone cannot tell us where a delay began.</p>
-          <h2>Time lost and regained</h2>
-          <p>I paired consecutive departures on the same trip. The first departure tells us how late the boat already was. The change by the next departure measures time lost or regained across the crossing and the stop. Of 86,268 pairs that began more than five minutes late, 65,587 (76.0%) were still late at the next pier.</p>
+          <h2>Data &amp; Scale</h2>
+          <p>From January 2024 through June 2025, NYC Ferry’s trip and stop records covered <strong>140,418 trips and 753,489 stop visits</strong>. I reconstructed the order of stops on each trip and compared actual departures with the schedule. I excluded terminal departures because their timestamps often preceded arrival. Of 613,071 scheduled departures at origins and intermediate stops, 600,924 had usable times.</p>
+          <p>Each row in the departure analysis represents one boat leaving one landing. Longer trips contribute more rows. I also examined passenger activity, weather and harbor traffic. The raw archive included 124,515,608 AIS vessel reports (14.56 GB) and 43,580,051 Swiftly GPS observations (14.43 GB). I profiled those tracks for coverage and used existing hourly traffic summaries in the analysis.</p>
+          <p><a href="https://mingc404.github.io/nyc-ferry-delay/nyc-ferry.html#data-overview">Data coverage and preparation</a></p>
+
+          <h2>How Delays Build and Recover</h2>
+          <p>Departure delay is the actual departure time minus the scheduled time. Across the network, 111,953 of 600,924 departures (18.6%) ran more than five minutes late. East 34th Street had the highest share among 25 landings at 27.4% (19,348 of 70,677). Nearby North Williamsburg recorded 17.8%. Several routes share these piers, so I followed individual trips to see where they lost time.</p>
+          <p>For each pair of consecutive stops, I treated the first departure’s delay as the time the boat carried into the next leg. An increase at the next departure counts as time lost, while a decrease counts as time regained. This change covers both sailing and boarding. The timetable assigns the same minute to arrival and departure at intermediate stops, making it difficult to separate the two.</p>
+          <p>Of 86,268 pairs that began more than five minutes late, 65,587 (76.0%) stayed late at the next stop. To find new delays, I examined pairs that began within five minutes of schedule or early. The northbound East River leg from Wall Street to Dumbo had the most new delays, with 2,561 crossings of the threshold in 13,415 eligible pairs.</p>
+          <p>Southbound East River boats often lost time approaching East 34th Street and regained it near North Williamsburg. To see how those changes added up, I followed the same 15,840 complete trips from Hunters Point South through Dumbo. The dark line shows mean departure delay at each pier. It starts with the delay at the origin, adds the cumulative time lost (red) and subtracts the cumulative time regained (blue).</p>
           <figure>
             <a href="../assets/projects/ferry-eda-recovery.png"><img src="../assets/projects/ferry-eda-recovery.png" alt="Average departure delay rises through Greenpoint, then falls at both Williamsburg stops. Blue tracks cumulative recovery and red tracks added delay."></a>
-            <figcaption>Across 15,840 complete southbound East River trips, boats lost 2.60 minutes and regained 3.17 on average. Mean delay fell from 4.22 minutes at Hunters Point South to 3.65 at Dumbo.</figcaption>
+            <figcaption>By Dumbo, boats had lost 2.60 minutes and regained 3.17 on average, bringing mean delay down from 4.22 to 3.65 minutes.</figcaption>
           </figure>
-          <h2>What could planners see two days ahead?</h2>
-          <p>I tested whether schedule and calendar information could flag trips with at least one departure more than ten minutes late. In April–June 2025, 1,746 of 24,669 test trips met that threshold. At a cutoff chosen on winter data, a gradient boosting model flagged 6,932 trips and caught 1,059 of the severe delays. That covered 60.7% of severe trips, but only 15.3% of alerts were correct.</p>
-          <p>The archive only covered trips that ran and lacked schedule snapshots from 48 hours before departure. The test assumed the recorded schedule was already known and excluded incomplete trips. Planners could use the ranking to prioritize review, but the alert volume makes automatic intervention hard to justify.</p>
+          <p><a href="https://mingc404.github.io/nyc-ferry-delay/nyc-ferry.html#how-much-time-do-ferries-lose-and-regain">Delay decomposition by route</a></p>
+
+          <h2>Modeling &amp; Validation</h2>
+          <h3>Once a boat is underway</h3>
+          <p>On 83,338 adjacent stop pairs in April–June 2025, carrying the previous delay forward unchanged explained 79.4% of the variation in next-stop delay. A regression with the previous delay, fixed effects, schedule, passenger and environmental variables explained 82.7%. Yet it explained only 15.9% of the variation in minutes gained or lost on the latest leg. Much of what the model could explain was already visible at the previous pier.</p>
+          <h3>Two days before departure</h3>
+          <p>For advance planning, I scored each trip once. A severe trip had at least one departure more than ten minutes late before the terminal. At a 48-hour horizon, I used route, direction, stop count, scheduled origin hour, weekday and month. Actual delays, passenger counts, vessel assignments, observed weather and traffic were unavailable to the model.</p>
+          <p>I compared logistic regression and histogram gradient boosting against a constant score equal to the severe-trip rate in training. I trained on 90,061 trips from January 1 to December 29, 2024, then selected the model with the highest average precision (AP) on 19,722 trips from January 1 to March 28, 2025. Short gaps separated training, validation and testing.</p>
+          <p>The selected model allowed seven leaves per tree. In the April–June 2025 test, 1,746 of 24,669 trips were severe. The model reached <strong>ROC-AUC 0.749 and AP 0.156</strong>, compared with baseline AP of 0.071. At the 11% risk cutoff that maximized winter F1, it flagged 6,932 trips and caught 1,059 severe trips. That meant 60.7% recall and 15.3% precision.</p>
+          <p>The archive lacked snapshots of schedules as issued two days ahead. I assumed the recorded timetable was already known and evaluated only trips that ran with complete departure records. The ranking could help planners prioritize reviews, but most flagged trips never crossed the ten-minute threshold.</p>
+          <p><a href="https://mingc404.github.io/nyc-ferry-delay/nyc-ferry.html#what-could-a-planner-know-two-days-ahead">Model validation results</a></p>
         </md-block>
       </section>
     </main>
