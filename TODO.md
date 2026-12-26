@@ -1,8 +1,19 @@
-# Historic Preservation drafts
+# Deferred projects
 
-Both entries are in js/project-list.js. Neither has a dedicated page or cover yet.
+All four entries are in [js/project-list.js](js/project-list.js). Find each by its ID below. None currently has a dedicated page or cover configured.
 
-- Baochuanchang Reconstruction Study (baochuanchang) — confirm the English title of the master's thesis.
-- Bhaktapur (bhaktapur) — confirm the English title of the undergraduate thesis.
+## Historic Preservation
 
-For each entry, add mainLink and titleImageLink and change status from 'deferred' to 'published'. The homepage, project index and sidebar use the same list. To restore the previous placeholder only, remove the status property.
+- Baochuanchang Reconstruction Study (`baochuanchang`) — confirm the English title of the master's thesis.
+- Bhaktapur (`bhaktapur`) — confirm the English title of the undergraduate thesis.
+
+## Personal Projects
+
+- Subaru WRX Repair Data Analysis (`subaru-wrx`)
+- Jellynerds (`jellynerds`)
+
+## Restoration and cleanup
+
+Keep each entry in its current position. To restore the placeholder, remove its `status: 'deferred'` property. To publish the completed project, set `mainLink` and `titleImageLink` and change the status to `'published'`. Check the homepage, project index and sidebar, which all use `visibleProjects`.
+
+During cleanup, preserve every deferred project's configuration, templates, original materials and assets, even when no public page links to them. Check the full `projects` list before removing files.

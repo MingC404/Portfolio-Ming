@@ -150,8 +150,8 @@ export const projects = [
     titleImageLink: new URL('../assets/projects/atlas-desktop.png', import.meta.url).href,
     status: 'published',
   },
-  { id: 'subaru-wrx', category: categories[4].id, name: 'Subaru WRX Repair Data Analysis', description: 'An analysis of Subaru WRX repair data.' },
-  { id: 'jellynerds', category: categories[4].id, name: 'Jellynerds', description: 'A Chinese-language art history podcast and related creative work.' },
+  { id: 'subaru-wrx', status: 'deferred', category: categories[4].id, name: 'Subaru WRX Repair Data Analysis', description: 'An analysis of Subaru WRX repair data.' },
+  { id: 'jellynerds', status: 'deferred', category: categories[4].id, name: 'Jellynerds', description: 'A Chinese-language art history podcast and related creative work.' },
   { id: 'biennale-yuan', category: categories[4].id, name: 'Yuan’er (Courtyard Life)', description: 'Drawings for the China Pavilion at the 2021 Venice Architecture Biennale, exploring Yuan’er (Courtyard Life) through a historic space in the Forbidden City.', mainLink: new URL('../blog-posts/yuaner-courtyard-life.html', import.meta.url).href, titleImageLink: new URL('../assets/thumbnails/yuaner.webp', import.meta.url).href, format: 'Exhibition Collaboration', status: 'published' },
 ].map(project => ({ status: 'pending', mainLink: '', titleImageLink: '', needs: [], ...project }));
 export const visibleProjects = projects.filter(project => project.status !== 'deferred');
