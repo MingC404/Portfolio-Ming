@@ -154,7 +154,7 @@ figcaption {
 }
 
 /* Leave the link hit area larger than its visible outline. */
-.ferry-page .main-blog .project-buttons-group .button-link {
+:is(.ferry-page, .alarm-page) .main-blog .project-buttons-group .button-link {
   position: relative;
   border: 0;
   min-height: 2.5rem;
@@ -163,7 +163,7 @@ figcaption {
   font-size: .67rem;
 }
 
-.ferry-page .main-blog .project-buttons-group .button-link::before {
+:is(.ferry-page, .alarm-page) .main-blog .project-buttons-group .button-link::before {
   content: "";
   position: absolute;
   inset: .5rem 0;
@@ -171,20 +171,142 @@ figcaption {
   border-radius: .2rem;
 }
 
-.ferry-page .main-blog .project-buttons-group .button-link:is(:hover,:focus-visible) {
+:is(.ferry-page, .alarm-page) .main-blog .project-buttons-group .button-link:is(:hover,:focus-visible) {
   background: transparent;
   color: var(--hero-reg);
 }
 
-.ferry-page .main-blog .project-buttons-group .button-link:is(:hover,:focus-visible)::before {
+:is(.ferry-page, .alarm-page) .main-blog .project-buttons-group .button-link:is(:hover,:focus-visible)::before {
   border-color: currentColor;
 }
 
-.ferry-page .main-blog .project-buttons-group .material-symbols-outlined { font-size: .81rem; }
+:is(.ferry-page, .alarm-page) .main-blog .project-buttons-group .material-symbols-outlined { font-size: .81rem; }
 
 @media (max-width: 530px) {
-  .ferry-page .main-blog .project-buttons-group .button-link { font-size: .625rem; }
+  :is(.ferry-page, .alarm-page) .main-blog .project-buttons-group .button-link { font-size: .625rem; }
 }
 .case-page details { margin-top: 1rem; font-size: .8rem; }
 .case-page summary { cursor: pointer; color: var(--link-color); }
 
+/* Philadelphia Stat360 case study */
+.alarm-page .alarm-map {
+  display: grid;
+  grid-template-columns: minmax(12rem, 18rem) minmax(0, 34rem);
+  justify-content: center;
+  align-items: center;
+  column-gap: 5%;
+  padding: 2rem 6% 1rem;
+  background: #f6f0e9;
+  color: var(--text-gray);
+}
+
+.alarm-page .alarm-map > a {
+  padding: 0;
+  background: transparent;
+}
+
+.alarm-map img {
+  display: block;
+  margin: auto;
+  width: 100%;
+  height: auto;
+  max-height: 56vh;
+  object-fit: contain;
+}
+
+.alarm-page .alarm-map figcaption {
+  grid-column: 1 / -1;
+  font-size: .7rem;
+}
+
+.alarm-legend {
+  font-size: .77rem;
+  line-height: 1.6;
+}
+
+.alarm-legend > span {
+  color: var(--hero-reg);
+  letter-spacing: .06em;
+}
+
+.alarm-legend strong {
+  display: block;
+  margin-top: .7rem;
+  color: var(--link-color);
+  font-size: clamp(1.15rem, 2vw, 1.55rem);
+}
+
+.alarm-legend ul {
+  list-style: none;
+  margin: 1.2rem 0 0;
+  padding: 0;
+}
+
+.alarm-legend li {
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+  margin: .32rem 0;
+}
+
+.alarm-legend li::before {
+  content: "";
+  width: 1.8rem;
+  height: .9rem;
+  background: var(--swatch);
+}
+
+.alarm-detail {
+  display: block;
+  width: 100%;
+  background: #f3ebe4;
+}
+
+.alarm-chart {
+  padding: 1rem;
+  background: #f6f0e9;
+  font-size: .8rem;
+}
+
+.alarm-chart h3 { margin: 0 0 1rem; }
+.alarm-chart figcaption { margin-top: 1rem; }
+.quarter-row, .auc-row {
+  display: grid;
+  align-items: center;
+  gap: .7rem;
+  margin: .55rem 0;
+}
+
+.quarter-row { grid-template-columns: 2ch 1fr 5ch 15ch; }
+.auc-row { grid-template-columns: 23ch 1fr 6ch; }
+.auc-axis { display: flex; justify-content: space-between; font-size: .7rem; }
+.bar-track { background: #eadbd5; }
+.bar-track > span { display: block; height: .82rem; background: var(--hero-reg); }
+.auc-row:first-of-type .bar-track > span { background: #ac7369; }
+.auc-row:nth-of-type(3) .bar-track > span { background: #914335; }
+
+@media (max-width: 680px) {
+  .alarm-page .alarm-map {
+    grid-template-columns: 100%;
+    padding: .8rem 5%;
+  }
+  .alarm-map > a { grid-row: 1; }
+  .alarm-map img { width: 92%; max-height: 40vh; }
+  .alarm-legend { font-size: .72rem; text-align: center; }
+  .alarm-legend > span { display: block; margin-top: .5rem; }
+  .alarm-legend strong { margin-top: .35rem; font-size: .98rem; }
+  .alarm-legend p { margin: .3rem auto; }
+  .alarm-legend ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: .25rem .8rem;
+    margin: .6rem auto;
+  }
+  .alarm-legend li { margin: 0; gap: .32rem; }
+  .alarm-legend li::before { width: .8rem; height: .8rem; }
+  .alarm-chart { font-size: .72rem; padding: .75rem; }
+  .quarter-row { gap: .4rem; }
+  .auc-row { grid-template-columns: 1fr 6ch; gap: .2rem .6rem; }
+  .auc-row > span:first-child { grid-column: 1 / -1; }
+}

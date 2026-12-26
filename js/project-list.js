@@ -22,9 +22,14 @@ export const projects = [
   },
   {
     id: 'fire-alarms', category: categories[0].id, name: 'Philadelphia False Fire Alarm Prediction',
-    description: 'A Philadelphia case study using building, weather, and neighborhood data to examine patterns in false fire alarms.',
+    description: 'Mapping where and when false fire alarms occur in Philadelphia and testing how well incident and neighborhood data distinguish them from other recorded fire incidents.',
     mainLink: new URL('../blog-posts/fire-alarms.html', import.meta.url).href,
-    titleImageLink: new URL('../assets/projects/alarm-tracts.svg', import.meta.url).href,
+    actions: [
+      { label: 'Report', icon: 'description', href: 'https://mingc404.github.io/philadelphia-false-alarm-prediction/fire-alarm.html' },
+      { label: 'GitHub', icon: 'code', href: 'https://github.com/MingC404/philadelphia-false-alarm-prediction' },
+    ],
+    titleImageLink: new URL('../assets/thumbnails/fire-alarms.webp', import.meta.url).href,
+    coverAlt: 'Philadelphia false alarm shares by census tract in 2024–2025. Darker reds indicate higher shares among records coded as fires or false alarms. Gray tracts had fewer than 30 records.',
     status: 'published',
   },
   { id: 'statistics-coursework', category: categories[0].id, name: 'Statistical & Data Mining Coursework', description: 'Coursework in statistical analysis and data mining.', needs: ['Choose specific assignments'] },
