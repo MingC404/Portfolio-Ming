@@ -330,6 +330,19 @@ footer { color: var(--text-gray); height: 6rem; }
   object-fit: contain;
   background: #fffdf9;
 }
+#home-project-categories [data-project="fire-alarms"] > a:first-child {
+  overflow: hidden;
+  border: 1px solid var(--hero-faded);
+  border-radius: .65rem;
+  aspect-ratio: 3 / 2;
+  margin-bottom: .25rem;
+}
+#home-project-categories [data-project="fire-alarms"] img.project-thumbnail {
+  height: 100%;
+  border: 0;
+  margin: 0;
+  transform: scale(1.23);
+}
 #home-project-categories [data-project="heritage-survey"] img.project-thumbnail,
 #project-categories [data-project="heritage-survey"] img.project-thumbnail { object-fit: cover; object-position: left bottom; padding: 0; box-sizing: border-box; }
 .project-block .project-title { margin: 0; font-size: .95rem; font-weight: 700; line-height: 1.45; overflow-wrap: anywhere; }

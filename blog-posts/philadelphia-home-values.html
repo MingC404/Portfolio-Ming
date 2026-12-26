@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Spatial Patterns in Philadelphia Home Values | Ming Cao</title>
+    <title>Home Value Patterns | Ming Cao</title>
     <meta name="description" content="Mapping median home values across 1,720 Philadelphia block groups and comparing four regression models to see where their errors cluster.">
     <link rel="icon" href="../assets/m.svg" type="image/svg+xml">
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;600;700;800&amp;display=swap" rel="stylesheet">
@@ -11,64 +11,116 @@
     <link rel="stylesheet" href="../css/blog-post.css">
     <link rel="stylesheet" href="../css/sidebar.css">
     <link rel="stylesheet" href="../css/project-case.css">
-    <style>
-      .case-page .housing-map > a { background: #f7f3ec; padding: 1.5rem 0 .5rem; }
-      .housing-map img { max-height: 46vh; object-fit: contain; }
-      .housing-map img, .case-page md-block img { height: auto; }
-    </style>
+    <link rel="stylesheet" href="../css/philadelphia-home-values.css">
   </head>
-  <body class="case-page">
+  <body class="case-page housing-page">
     <main class="main" id="main">
-      <figure class="title-img-container housing-map">
-        <a href="../reports/philadelphia-home-values/values.webp">
-          <img src="../reports/philadelphia-home-values/values.webp" alt="Median home values in 2000 were higher in northwest Philadelphia and around Center City, with lower values across much of North Philadelphia." width="2000" height="1360" fetchpriority="high">
-        </a>
-        <figcaption>2000 Census · Median value of owner-occupied housing in 1,720 Philadelphia block groups.</figcaption>
+      <figure class="title-img-container housing-chart map-panel" id="values">
+        <div class="map-key">
+          <span class="map-kicker">Philadelphia · 2000</span>
+          <h2>Median home value</h2>
+          <p>Owner-occupied homes · USD</p>
+          <ul class="map-bins"></ul>
+          <small>Hover or tap a block group.</small>
+        </div>
+        <svg class="block-map" aria-label="Median home value by census block group"></svg>
       </figure>
       <section class="gallery main-blog">
         <header class="title-block">
-          <h1 class="blog-title">Spatial Patterns in Philadelphia Home Values</h1>
+          <h1 class="blog-title">Home Value Patterns</h1>
           <dl class="info">
             <div class="info-item"><dt>year</dt><dd>2025</dd></div>
             <div class="info-item"><dt>by</dt><dd>Yiming Cao, Sujan Kakumanu, Angel Sanaa Rutherford</dd></div>
             <div class="info-item"><dt>type</dt><dd>Data Mining · Spatial Regression</dd></div>
             <div class="info-item"><dt>role</dt><dd>Co-author</dd></div>
           </dl>
-          <script type="module">
-            import { projects } from '../js/project-list.js';
-            import { createProjectActions } from '../js/project-actions.js';
-            const project = projects.find(item => item.id === 'philadelphia-home-values');
-            document.querySelector('.title-block').append(createProjectActions(project, { onCasePage: true }));
-          </script>
         </header>
         <md-block>
-          <h2>Where did the model miss?</h2>
-          <p>Our first model explained <strong>66.2% of the variation</strong> in logged median home values. But in northeast Philadelphia, it underestimated the value of homes across whole groups of neighboring blocks. Could a model capture what those places shared?</p>
-          <p>For this team project, we used a 2000 Census extract from our spatial analysis course. Each observation represented a block group. We modeled its logged median home value using vacancy, the share of detached single-family homes, educational attainment and the logged count of households below the poverty line.</p>
+          <h2>Where did the estimates miss?</h2>
+          <p>In northeast Philadelphia, our first model underestimated median home values across stretches of neighboring block groups. In parts of North Philadelphia, it repeatedly estimated too high. Could a model capture what these places had in common?</p>
+          <p>We compared four approaches to regression. Ordinary least squares (OLS) explained <strong>66.2% of the variation</strong> in logged median values, yet its errors clustered geographically. Including neighboring home values reduced that clustering and brought more estimates close to the observed values.</p>
 
-          <h2>Comparing neighboring errors</h2>
-          <p>We counted block groups as neighbors if they shared an edge or a corner. Ordinary least squares (OLS) fit one citywide relationship. A spatial lag model added the average logged home value next door. A spatial error model allowed unobserved influences to cluster, and geographically weighted regression (GWR) let the relationships vary by location.</p>
-          <figure>
-            <a href="../reports/philadelphia-home-values/errors.webp">
-              <img src="../reports/philadelphia-home-values/errors.webp" width="1920" height="1372" loading="lazy" alt="OLS and spatial lag residuals on the same scale. The spatial lag map has smaller patches of underestimation in northeast Philadelphia.">
-            </a>
-            <figcaption>Brick red marks estimates that were too low. With the spatial lag model, 714 block groups fell within 0.1 log units of their observed values, up from 437 with OLS.</figcaption>
-          </figure>
-          <p><a href="../reports/philadelphia-home-values/index.html#models">Compare the model specifications and maps</a></p>
+          <h2>The housing data</h2>
+          <p>We used a Philadelphia extract from the <strong>2000 Census</strong>. Each block group contributed one median value for its owner-occupied homes. The median of those 1,720 medians was <strong>$53,250</strong>. The map above shows concentrations of higher values in the northwest and around Center City. Across the city, 135 groups had medians of at least $125,000.</p>
+          <p>The course dataset retained 1,720 of 1,816 block groups. It excluded groups with fewer than 40 residents, no housing units or median values below $10,000. It also excluded one North Philadelphia group with a median value above $800,000 and median household income below $8,000.</p>
+          <p>We used four predictors throughout. Three were percentages — vacant housing units, detached single-family homes and residents with at least a bachelor’s degree. The fourth was the number of households below the poverty line. We took the natural log of one plus that count and applied the same transformation to median home value.</p>
 
-          <h2>What changed?</h2>
-          <p>Residual Moran’s I measures whether nearby errors tend to move together. It fell from <strong>+0.312 for OLS to −0.082 for spatial lag</strong>. Much of the clustering disappeared, though adjacent errors now showed a slight tendency to have opposite signs. Adaptive GWR came closest to zero at +0.033.</p>
-          <figure>
-            <a href="../reports/philadelphia-home-values/moran.webp">
-              <img src="../reports/philadelphia-home-values/moran.webp" width="1880" height="960" loading="lazy" alt="Residual Moran’s I for OLS, spatial lag, spatial error and adaptive GWR was +0.312, −0.082, −0.095 and +0.033 respectively.">
-            </a>
-            <figcaption>Both global spatial models crossed zero. Small spatial patterns remained in the residuals.</figcaption>
+          <h2>Do nearby areas share similar errors?</h2>
+          <p>Two block groups counted as neighbors if they shared an edge or a corner. This rule, called queen contiguity, identified <strong>5,263 neighboring pairs</strong>. We assigned each neighbor an equal share of the weight, so a group with four neighbors gave each a weight of one quarter.</p>
+          <p>Moran’s I compares a value’s deviation from the citywide mean with the average deviation next door. Similar values tend to cluster when I is positive. For logged home values, <strong>I was 0.794</strong>, higher than all 999 results obtained by randomly rearranging those values across the map.</p>
+          <p>Local Moran’s I helped locate those clusters. In Center City and parts of the northeast, higher-value groups sat beside other higher-value groups. In North Philadelphia and Kingsessing, lower values tended to sit together. We treated the local tests as exploratory because we checked many areas at a 5% threshold.</p>
+          <p>We then asked how much of that pattern remained after accounting for the four predictors. A residual is the observed log value minus the estimate. Positive residuals mean the model estimated too low. In the upper right of the scatterplot, both the block group and its neighbors tended to be underestimated.</p>
+          <figure class="housing-chart" id="scatter">
+            <h3>OLS errors and their neighbors</h3>
+            <p>One dot per block group · 1,720 observations</p>
+            <svg class="moran-plot" viewBox="0 0 540 365" aria-label="Moran scatterplot of standardized OLS residuals against the mean for neighboring groups"></svg>
+            <figcaption>The rising line has a slope of +0.312. A positive error in one block group often came with a positive error next door.</figcaption>
           </figure>
-          <p>All four models used the same historical sample. We did not hold out neighborhoods, and the spatial lag model used observed values nearby. Testing prediction in a new area would require keeping its home values out of the training data and the neighborhood averages.</p>
-          <p><a href="../reports/philadelphia-home-values/index.html#diagnostics">Read the residual checks and limitations</a></p>
+
+          <h2>Two ways to model spatial dependence</h2>
+          <p>The <strong>spatial lag model</strong> included the weighted average of neighboring log home values. The <strong>spatial error model</strong> allowed unmeasured influences to be spatially correlated. We fit both by maximum likelihood, using the same predictors and neighbors as before.</p>
+          <p>Among the three citywide models, spatial lag had the lowest Akaike information criterion (AIC). AIC rewards fit while penalizing extra parameters. The lag coefficient of 0.651 describes an association with nearby values. The error coefficient of 0.815 describes dependence in the error process.</p>
+          <figure class="housing-chart map-panel" id="errors">
+            <div class="map-key">
+              <h3>Where estimates missed</h3>
+              <p>Observed minus fitted value · log units</p>
+              <div class="map-switch" role="group" aria-label="Residual model">
+                <button type="button" data-field="ols" aria-pressed="true">OLS</button>
+                <button type="button" data-field="lag" aria-pressed="false">Spatial lag</button>
+              </div>
+              <ul class="map-bins"></ul>
+            </div>
+            <svg class="block-map" aria-label="Residuals by block group"></svg>
+            <figcaption>Switch models to compare the northeast. Darker areas mark underestimates. The number of groups within 0.1 log units of the observed value rose from <strong>437 to 714</strong> with spatial lag.</figcaption>
+          </figure>
+
+          <h2>How much did local relationships vary?</h2>
+          <p>We also fit geographically weighted regression (GWR). Each location received its own regression, with a Gaussian kernel giving greater weight to nearer observations. We used the AIC bandwidth search in <code>spgwr</code> to compare a fixed distance with an adaptive bandwidth that expands where observations are sparse.</p>
+          <p>The adaptive bandwidth fraction was 0.00813. Its corrected AIC was <strong>660.8</strong>, compared with 700.4 for fixed bandwidth. The corresponding quasi-global R² values were 0.848 and 0.844. We compared these measures within GWR, separately from the likelihood scores for the citywide models.</p>
+          <figure class="housing-chart map-panel" id="local-fit">
+            <div class="map-key">
+              <h3>Local model fit</h3>
+              <p>Adaptive GWR · local R²</p>
+              <ul class="map-bins"></ul>
+            </div>
+            <svg class="block-map" aria-label="Local R squared for adaptive geographically weighted regression"></svg>
+            <figcaption>Local R² ranged from 0.134 to 0.886, with a median of 0.634. Darker groups show where the local regression accounted for more of the variation in logged home values.</figcaption>
+          </figure>
+          <p>Vacancy illustrates how a citywide estimate can hide differences. In OLS, one percentage point more vacancy corresponded to 0.019 lower log home value, holding other predictors fixed. Across local fits, the vacancy coefficient ranged from −0.0191 at the 10th percentile to nearly zero at the 90th.</p>
+
+          <h2>What remained in the errors?</h2>
+          <figure class="housing-chart" id="comparison">
+            <h3>Residual spatial correlation</h3>
+            <p>Moran’s I · unitless · closer to zero means less spatial pattern</p>
+            <div class="model-plot"></div>
+            <figcaption>Spatial lag and spatial error crossed zero. Adaptive GWR retained a small positive association and came closest to zero.</figcaption>
+          </figure>
+          <p>Both global spatial models reduced the magnitude of clustering, but adjacent errors now had a slight tendency to differ in sign. In two-sided tests with 999 permutations, both returned <em>p</em> = 0.002. The GWR statistic stayed at +0.033 across the archived runs, while its permutation rank varied slightly.</p>
+          <details>
+            <summary>Model diagnostics and calculation notes</summary>
+            <table>
+              <caption>Citywide models · same 1,720 groups</caption>
+              <thead><tr><th>Model</th><th>Log likelihood</th><th>AIC</th></tr></thead>
+              <tbody>
+                <tr><th>OLS</th><td>−711.49</td><td>1,435.0</td></tr>
+                <tr><th>Spatial lag</th><td>−255.74</td><td>525.5</td></tr>
+                <tr><th>Spatial error</th><td>−372.69</td><td>759.4</td></tr>
+              </tbody>
+            </table>
+            <p>In OLS, the coefficients for vacancy, detached homes and bachelor’s attainment were −0.0192, +0.0030 and +0.0209 log units per percentage point. The coefficient for the logged poverty count was −0.0789. Each estimate holds the other three predictors fixed.</p>
+            <p>For the global models, likelihood-ratio tests against OLS gave 911.51 for spatial lag and 677.61 for spatial error. The Breusch–Pagan test still detected uneven residual variance in the spatial error model. The OLS residuals also departed from normality in the Jarque–Bera test.</p>
+            <p>The residual maps use raw log errors. The Moran scatterplot centers standardized OLS residuals and plots each one against its neighbors’ mean. For a centered vector z and row-standardized weights W, Moran’s I equals <code>(zᵀWz) / (zᵀz)</code>.</p>
+            <p>We used <code>rstandard</code> for OLS, the residuals returned by <code>lagsarlm</code> and <code>errorsarlm</code> for the two spatial models, and <code>gwr.e</code> from the adaptive fit. The original runs had no fixed permutation seed. These checks are exploratory because fitting each model affects the distribution of its residuals.</p>
+          </details>
+          <h2>Limits and next steps</h2>
+          <p>All four models used the same historical sample. We did not hold out neighborhoods. The lag model used observed values next door, information that might be unavailable for a new area. To evaluate prediction, we would hold out contiguous groups, select bandwidths within the training folds and exclude held-out outcomes from neighborhood averages.</p>
+          <p>OLS residuals also had uneven variance. The poverty count partly reflects the number of households, and a shared border can overlook barriers such as rivers. These results describe area-level associations in 2000. They cannot establish a causal effect or price an individual home today.</p>
+          <p class="housing-source">Source · Philadelphia 2000 Census block-group extract supplied for CPLN 671 / MUSA 500. Maps use the original study sample. Blank areas have no included observations.</p>
         </md-block>
       </section>
     </main>
+    <div class="housing-tip" role="status" hidden></div>
+    <script type="module" src="../js/philadelphia-home-values.js"></script>
     <nav class="sidebar" id="sidebar" aria-label="Main navigation">
       <button class="sidebar-toggle" id="sidebar-toggle" type="button" aria-label="Collapse sidebar" aria-expanded="true" aria-controls="sidebar-main"><span aria-hidden="true">&#9776;</span></button>
     </nav>

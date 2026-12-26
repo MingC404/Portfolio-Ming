@@ -1,0 +1,37 @@
+.gallery.resume-blog {
+  top: 0;
+  padding: clamp(2rem, 5vh, 4rem) 0 0;
+  width: min(calc(100% - 3rem), 48rem);
+  margin-inline: auto;
+  gap: .75rem;
+  line-height: 1.65;
+}
+
+.resume-blog .title-block, .resume-blog md-block { width: 100%; }
+.resume-blog .title-block { text-align: center; gap: .35rem; }
+.resume-blog .blog-title { margin: 0 0 .45rem; line-height: 1.3; }
+.resume-name { margin: 0; color: var(--hero-reg); font-size: 1.25rem; font-weight: 700; }
+.resume-tagline { margin: 0; color: var(--text-gray); font-size: .85rem; text-wrap: balance; }
+.resume-tagline span { display: inline-block; }
+.resume-blog .contacts-group { margin-top: .5rem; justify-content: center; }
+.resume-blog h2 { scroll-margin-top: 3rem; margin: 1.65rem 0 .65rem; line-height: 1.35; text-wrap: balance; }
+.resume-blog .resume-item { gap: 0 1rem; align-items: baseline; padding: .3rem 0 0; }
+.resume-blog .resume-item-title {
+  text-align: left;
+  margin: 0;
+  font-size: 1em;
+  font-weight: 700;
+  color: var(--hero-reg);
+}
+.resume-item-time { white-space: nowrap; flex: none; font-size: .8rem; }
+.resume-blog section p { margin: .1rem 0 .3rem; }
+.resume-blog ul { padding-left: 1.35rem; }
+.resume-blog li::marker { color: var(--hero-reg); }
+.resume-blog ul + .resume-item, .resume-blog ul + .resume-item-title { margin-top: 1rem; }
+
+@media (max-width: 640px) {
+  .gallery.resume-blog { padding-top: 3rem; width: calc(100% - 2.5rem); }
+  .resume-tagline { font-size: 0; }
+  .resume-tagline span { display: block; font-size: .85rem; }
+  .resume-blog .resume-item { flex-direction: column; align-items: flex-start; }
+}

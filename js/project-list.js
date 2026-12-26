@@ -21,7 +21,7 @@ export const projects = [
     selectedOrder: 1, status: 'published',
   },
   {
-    id: 'fire-alarms', category: categories[0].id, name: 'Philadelphia False Fire Alarm Prediction',
+    id: 'fire-alarms', category: categories[0].id, name: 'False Fire Alarm Prediction',
     description: 'Mapping where and when false fire alarms occur in Philadelphia and testing how well incident and neighborhood data distinguish them from other recorded fire incidents.',
     mainLink: new URL('../blog-posts/fire-alarms.html', import.meta.url).href,
     actions: [
@@ -33,13 +33,14 @@ export const projects = [
     status: 'published',
   },
   {
-    id: 'philadelphia-home-values', category: categories[0].id, name: 'Spatial Patterns in Philadelphia Home Values',
+    id: 'philadelphia-home-values', category: categories[0].id, name: 'Home Value Patterns',
     description: 'Mapping median home values across 1,720 Philadelphia block groups and comparing four regression models to see where their errors cluster.',
     mainLink: new URL('../blog-posts/philadelphia-home-values.html', import.meta.url).href,
-    actions: [
-      { label: 'Report', icon: 'description', href: new URL('../reports/philadelphia-home-values/index.html', import.meta.url).href },
-    ],
     titleImageLink: new URL('../assets/thumbnails/philadelphia-home-values.webp', import.meta.url).href,
+    homeCover: {
+      src: new URL('../assets/thumbnails/philadelphia-moran.webp', import.meta.url).href,
+      alt: 'Moran scatterplot for 1,720 Philadelphia block groups. Standardized OLS residuals tend to increase with neighboring residuals. Moran’s I = 0.312.',
+    },
     coverAlt: 'Median owner-occupied home values in Philadelphia in 2000. Darker red marks higher block-group medians.',
     status: 'published',
   },
@@ -47,15 +48,32 @@ export const projects = [
     id: 'historical-maps', category: categories[1].id, name: 'Historical Map Registration',
     description: 'Aligning nineteenth-century charts of New York Harbor with a modern basemap to compare historical and present-day shorelines.',
     mainLink: new URL('../blog-posts/historical-maps.html', import.meta.url).href,
+    actions: [
+      { label: 'explore', href: 'https://mingc404.github.io/historical-harbor-ai/', newTab: true },
+      { label: 'github', href: 'https://github.com/MingC404/historical-harbor-ai', newTab: true },
+    ],
     titleImageLink: new URL('../assets/thumbnails/historical-map-registration-cover.jpg', import.meta.url).href,
     selectedOrder: 2, status: 'published',
   },
   // Cover: 24 real tiles from the gallery visual index, in its grayscale treatment.
-  { id: '30daymapchallenge', category: categories[1].id, name: '30DayMapChallenge', mainLink: 'https://mingc404.github.io/30DayMapChallenge/', titleImageLink: 'assets/thumbnails/30daymapchallenge-mosaic.jpg', description: 'A gallery of maps from the 30DayMapChallenge.', status: 'published' },
+  {
+    id: '30daymapchallenge', category: categories[1].id, name: '30DayMapChallenge',
+    description: 'A gallery of maps from the 30DayMapChallenge.',
+    mainLink: new URL('../blog-posts/30daymapchallenge.html', import.meta.url).href,
+    actions: [
+      { label: 'explore', href: 'https://mingc404.github.io/30DayMapChallenge/', newTab: true },
+      { label: 'github', href: 'https://github.com/MingC404/30DayMapChallenge', newTab: true },
+    ],
+    titleImageLink: new URL('../assets/thumbnails/30daymapchallenge-mosaic.jpg', import.meta.url).href,
+    status: 'published',
+  },
   {
     id: 'nj-trip-planner', category: categories[1].id, name: 'New Jersey Trip Planner',
     description: 'An ArcGIS StoryMap for New Jersey drivers planning weekend trips.',
     mainLink: new URL('../blog-posts/nj-trip-planner.html', import.meta.url).href,
+    actions: [
+      { label: 'explore', href: 'https://storymaps.arcgis.com/stories/a3582b604d024496904b0a01e79e1b44', newTab: true },
+    ],
     titleImageLink: new URL('../assets/thumbnails/nj-trip.webp', import.meta.url).href,
     status: 'published',
   },

@@ -2,7 +2,8 @@
 import { createProjectActions } from './project-actions.js';
 
 function projectElement(project) {
-  const isBuddHomeCard = project.id === 'budd' && document.querySelector('#home-project-categories');
+  const isHome = lists.id === 'home-project-categories';
+  const isBuddHomeCard = project.id === 'budd' && isHome;
   const hasLinkedCard = project.status === 'published' && project.mainLink;
   const article = document.createElement('article');
   article.className = 'project-block';
@@ -10,8 +11,9 @@ function projectElement(project) {
   let cover;
   if (project.titleImageLink) {
     const image = document.createElement('img');
-    image.className = 'project-thumbnail'; image.src = project.titleImageLink;
-    image.alt = project.coverAlt || project.name; image.loading = 'lazy';
+    const homeCover = isHome ? project.homeCover : null;
+    image.className = 'project-thumbnail'; image.src = homeCover?.src || project.titleImageLink;
+    image.alt = homeCover?.alt || project.coverAlt || project.name; image.loading = 'lazy';
     cover = image;
   } else {
     cover = document.createElement('div');
@@ -42,7 +44,7 @@ function projectElement(project) {
     meta.textContent = [...(project.tags || []), project.format, project.role].filter(Boolean).join(' | ');
     article.append(meta);
   }
-  if (project.actions && document.querySelector('#home-project-categories')) {
+  if (project.actions && isHome) {
     article.append(createProjectActions(project));
   } else if (project.mainLink) {
     const view = document.createElement('a');

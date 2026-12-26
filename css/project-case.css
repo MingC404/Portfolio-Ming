@@ -90,6 +90,7 @@ figcaption {
 
 .case-page .main-blog { padding-top: .75rem; }
 .case-page .blog-title { margin-bottom: .45rem; }
+:is(.alarm-page, .housing-page) h1.blog-title { font-weight: 700; }
 .case-page .info { margin: 0; }
 .case-page .info-item { flex-wrap: wrap; gap: 0 .7rem; line-height: 1.65; text-align: center; }
 .case-page dt { font-weight: 600; font-style: italic; }
@@ -149,7 +150,7 @@ figcaption {
 
 .ferry-page .title-img.ferry-map {
   width: 100%;
-  height: clamp(260px, 44vh, 440px);
+  height: clamp(281px, 47.52vh, 475px);
   max-height: none;
   margin: 0;
   aspect-ratio: auto;
@@ -157,7 +158,7 @@ figcaption {
 }
 
 @media (max-width: 600px) {
-  .ferry-page .title-img.ferry-map { height: min(72vw, 320px); }
+  .ferry-page .title-img.ferry-map { height: min(77.76vw, 346px); }
 }
 
 /* Leave the link hit area larger than its visible outline. */
