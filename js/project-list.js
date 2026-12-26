@@ -117,8 +117,8 @@ export const projects = [
     titleImageLink: new URL('../assets/thumbnails/courtyard-housing.webp', import.meta.url).href,
     status: 'published',
   },
-  { id: 'baochuanchang', category: categories[3].id, name: 'Baochuanchang Reconstruction Study', description: 'A reconstruction study of Baochuanchang.', originalTitle: '宝船厂复原研究', format: 'Master’s thesis', selectedOrder: 3, needs: ['Confirm formal English thesis title'] },
-  { id: 'bhaktapur', category: categories[3].id, name: 'Bhaktapur', format: 'Undergraduate thesis', description: 'An undergraduate architecture thesis focusing on religious space and everyday life.', needs: ['Confirm formal English thesis title'] },
+  { id: 'baochuanchang', status: 'deferred', category: categories[3].id, name: 'Baochuanchang Reconstruction Study', description: 'A reconstruction study of Baochuanchang.', originalTitle: '宝船厂复原研究', format: 'Master’s thesis', selectedOrder: 3, needs: ['Confirm formal English thesis title'] },
+  { id: 'bhaktapur', status: 'deferred', category: categories[3].id, name: 'Bhaktapur', format: 'Undergraduate thesis', description: 'An undergraduate architecture thesis focusing on religious space and everyday life.', needs: ['Confirm formal English thesis title'] },
   {
     id: 'nanjing-walls', category: categories[3].id, name: 'Outer Wall Conservation',
     description: 'A conservation plan for Nanjing’s Ming-era outer wall, using field surveys and historical research to define protection zones and guide development along its route.',

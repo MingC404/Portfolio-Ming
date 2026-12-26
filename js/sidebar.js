@@ -39,6 +39,10 @@ const contactLinks = `
     <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="2" cy="2" r="1.8"/><path d="M.45 5h3.1v10H.45zM6 5h3v1.4C9.5 5.45 10.6 4.7 12 4.7c3 0 3.6 1.9 3.6 4.6V15h-3.1V9.9c0-1.2-.1-2.5-1.65-2.5S9.1 8.6 9.1 9.85V15H6z"/></svg>
     LinkedIn
   </a>
+  <a href="mailto:mingcao.urban@gmail.com" aria-label="Email mingcao.urban@gmail.com">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" d="M1 3h14v10H1z M1 3l7 6 7-6"/></svg>
+    Email
+  </a>
 `;
 
 const resumeContacts = document.getElementById('resume-contacts');
