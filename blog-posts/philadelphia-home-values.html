@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Spatial Patterns in Philadelphia Home Values | Ming Cao</title>
+    <meta name="description" content="Mapping median home values across 1,720 Philadelphia block groups and comparing four regression models to see where their errors cluster.">
+    <link rel="icon" href="../assets/m.svg" type="image/svg+xml">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;600;700;800&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/blog-post.css">
+    <link rel="stylesheet" href="../css/sidebar.css">
+    <link rel="stylesheet" href="../css/project-case.css">
+    <style>
+      .case-page .housing-map > a { background: #f7f3ec; padding: 1.5rem 0 .5rem; }
+      .housing-map img { max-height: 46vh; object-fit: contain; }
+      .housing-map img, .case-page md-block img { height: auto; }
+    </style>
+  </head>
+  <body class="case-page">
+    <main class="main" id="main">
+      <figure class="title-img-container housing-map">
+        <a href="../reports/philadelphia-home-values/values.webp">
+          <img src="../reports/philadelphia-home-values/values.webp" alt="Median home values in 2000 were higher in northwest Philadelphia and around Center City, with lower values across much of North Philadelphia." width="2000" height="1360" fetchpriority="high">
+        </a>
+        <figcaption>2000 Census · Median value of owner-occupied housing in 1,720 Philadelphia block groups.</figcaption>
+      </figure>
+      <section class="gallery main-blog">
+        <header class="title-block">
+          <h1 class="blog-title">Spatial Patterns in Philadelphia Home Values</h1>
+          <dl class="info">
+            <div class="info-item"><dt>year</dt><dd>2025</dd></div>
+            <div class="info-item"><dt>by</dt><dd>Yiming Cao, Sujan Kakumanu, Angel Sanaa Rutherford</dd></div>
+            <div class="info-item"><dt>type</dt><dd>Data Mining · Spatial Regression</dd></div>
+            <div class="info-item"><dt>role</dt><dd>Co-author</dd></div>
+          </dl>
+          <script type="module">
+            import { projects } from '../js/project-list.js';
+            import { createProjectActions } from '../js/project-actions.js';
+            const project = projects.find(item => item.id === 'philadelphia-home-values');
+            document.querySelector('.title-block').append(createProjectActions(project, { onCasePage: true }));
+          </script>
+        </header>
+        <md-block>
+          <h2>Where did the model miss?</h2>
+          <p>Our first model explained <strong>66.2% of the variation</strong> in logged median home values. But in northeast Philadelphia, it underestimated the value of homes across whole groups of neighboring blocks. Could a model capture what those places shared?</p>
+          <p>For this team project, we used a 2000 Census extract from our spatial analysis course. Each observation represented a block group. We modeled its logged median home value using vacancy, the share of detached single-family homes, educational attainment and the logged count of households below the poverty line.</p>
+
+          <h2>Comparing neighboring errors</h2>
+          <p>We counted block groups as neighbors if they shared an edge or a corner. Ordinary least squares (OLS) fit one citywide relationship. A spatial lag model added the average logged home value next door. A spatial error model allowed unobserved influences to cluster, and geographically weighted regression (GWR) let the relationships vary by location.</p>
+          <figure>
+            <a href="../reports/philadelphia-home-values/errors.webp">
+              <img src="../reports/philadelphia-home-values/errors.webp" width="1920" height="1372" loading="lazy" alt="OLS and spatial lag residuals on the same scale. The spatial lag map has smaller patches of underestimation in northeast Philadelphia.">
+            </a>
+            <figcaption>Brick red marks estimates that were too low. With the spatial lag model, 714 block groups fell within 0.1 log units of their observed values, up from 437 with OLS.</figcaption>
+          </figure>
+          <p><a href="../reports/philadelphia-home-values/index.html#models">Compare the model specifications and maps</a></p>
+
+          <h2>What changed?</h2>
+          <p>Residual Moran’s I measures whether nearby errors tend to move together. It fell from <strong>+0.312 for OLS to −0.082 for spatial lag</strong>. Much of the clustering disappeared, though adjacent errors now showed a slight tendency to have opposite signs. Adaptive GWR came closest to zero at +0.033.</p>
+          <figure>
+            <a href="../reports/philadelphia-home-values/moran.webp">
+              <img src="../reports/philadelphia-home-values/moran.webp" width="1880" height="960" loading="lazy" alt="Residual Moran’s I for OLS, spatial lag, spatial error and adaptive GWR was +0.312, −0.082, −0.095 and +0.033 respectively.">
+            </a>
+            <figcaption>Both global spatial models crossed zero. Small spatial patterns remained in the residuals.</figcaption>
+          </figure>
+          <p>All four models used the same historical sample. We did not hold out neighborhoods, and the spatial lag model used observed values nearby. Testing prediction in a new area would require keeping its home values out of the training data and the neighborhood averages.</p>
+          <p><a href="../reports/philadelphia-home-values/index.html#diagnostics">Read the residual checks and limitations</a></p>
+        </md-block>
+      </section>
+    </main>
+    <nav class="sidebar" id="sidebar" aria-label="Main navigation">
+      <button class="sidebar-toggle" id="sidebar-toggle" type="button" aria-label="Collapse sidebar" aria-expanded="true" aria-controls="sidebar-main"><span aria-hidden="true">&#9776;</span></button>
+    </nav>
+    <script type="module" src="../js/sidebar.js"></script>
+  </body>
+</html>

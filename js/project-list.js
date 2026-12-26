@@ -32,7 +32,17 @@ export const projects = [
     coverAlt: 'Philadelphia false alarm shares by census tract in 2024–2025. Darker reds indicate higher shares among records coded as fires or false alarms. Gray tracts had fewer than 30 records.',
     status: 'published',
   },
-  { id: 'statistics-coursework', category: categories[0].id, name: 'Statistical & Data Mining Coursework', description: 'Coursework in statistical analysis and data mining.', needs: ['Choose specific assignments'] },
+  {
+    id: 'philadelphia-home-values', category: categories[0].id, name: 'Spatial Patterns in Philadelphia Home Values',
+    description: 'Mapping median home values across 1,720 Philadelphia block groups and comparing four regression models to see where their errors cluster.',
+    mainLink: new URL('../blog-posts/philadelphia-home-values.html', import.meta.url).href,
+    actions: [
+      { label: 'Report', icon: 'description', href: new URL('../reports/philadelphia-home-values/index.html', import.meta.url).href },
+    ],
+    titleImageLink: new URL('../assets/thumbnails/philadelphia-home-values.webp', import.meta.url).href,
+    coverAlt: 'Median owner-occupied home values in Philadelphia in 2000. Darker red marks higher block-group medians.',
+    status: 'published',
+  },
   {
     id: 'historical-maps', category: categories[1].id, name: 'Historical Map Registration',
     description: 'Aligning nineteenth-century charts of New York Harbor with a modern basemap to compare historical and present-day shorelines.',

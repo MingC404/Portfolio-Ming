@@ -1,0 +1,178 @@
+---
+title: "Spatial Patterns in Philadelphia Home Values"
+subtitle: "When a model misses one block group, does it miss its neighbors too?"
+author: "Yiming Cao, Sujan Kakumanu, Angel Sanaa Rutherford"
+date: 2025-10-30
+lang: en
+format:
+  html:
+    theme: cosmo
+    embed-resources: true
+    toc: true
+    toc-location: right
+    toc-title: On this page
+    code-fold: true
+    code-copy: true
+    code-overflow: wrap
+    anchor-sections: true
+    linkcolor: "#914230"
+    include-in-header:
+      text: |
+        <style>
+        body {background:#fffdf9;color:#263d40;line-height:1.65}
+        h1,h2,summary {color:#893f32}
+        h2 {margin-top:2.4rem}
+        figcaption {color:#485c5b!important;font-size:.9rem!important}
+        details {padding:.6rem .9rem;background:#f7f3ec;margin:1rem 0}
+        summary {cursor:pointer;font-weight:600}
+        pre code {white-space:pre-wrap!important;overflow-wrap:anywhere}
+        .mobile-contents {display:none}
+        @media(max-width:991px){.mobile-contents{display:block}.mobile-contents a{display:block;padding:.32rem 0}}
+        @media(max-width:650px){body{font-size:16px} h1.title{font-size:1.85rem} h2{font-size:1.4rem} th,td{font-size:.85rem}}
+        </style>
+---
+
+<details class="mobile-contents">
+<summary>On this page</summary>
+<nav aria-label="Report sections">
+<a href="#question">Where did the estimates miss?</a>
+<a href="#data">The housing data</a>
+<a href="#neighbors">Defining neighbors</a>
+<a href="#models">Comparing the models</a>
+<a href="#local-fit">Local variation</a>
+<a href="#diagnostics">What remained in the errors?</a>
+<a href="#limits">Limits and next steps</a>
+</nav>
+</details>
+
+## Where did the estimates miss? {#question}
+
+In northeast Philadelphia, whole stretches of adjacent block groups had higher median home values than our first model estimated. In parts of North Philadelphia, the model repeatedly estimated too high. **Could a model account for what neighboring block groups had in common?**
+
+Our starting model explained 66.2% of the variation in logged home values. Yet its errors still clustered on the map. Adding neighboring home values brought residual Moran’s I from **+0.312 to −0.082**. That shift matters because a citywide measure of fit can hide a neighborhood pattern in the errors.
+
+## The housing data {#data}
+
+We studied the **2000 Census** in Philadelphia. Each row represented a census block group, and the outcome was the median value of its owner-occupied housing units. The median of those block-group medians was **$53,250**. Each block group counted once, regardless of the number of homes.
+
+![Of 1,720 block groups, 135 had median values of at least $125,000. Many of these were in the northwest and Center City. Unfilled areas fall outside the sample.](values.webp){fig-alt="Map of Philadelphia in 2000. Higher median home values cluster in the northwest and around Center City, with a band of lower values in North Philadelphia."}
+
+The course data file retained 1,720 of 1,816 block groups. The course data notes document the exclusion of groups with fewer than 40 residents, no housing units or a median value below $10,000. The instructors also excluded one North Philadelphia group with a reported median value above $800,000 and median household income below $8,000.
+
+We used the same four predictors throughout. Three were percentages — vacant housing units, detached single-family units and residents with at least a bachelor’s degree. The fourth was the **count of households below the poverty line**. The supplied fields used the natural log of one plus the count and the natural log of one plus median home value. We checked both transformations against the original attributes.
+
+::: {.callout-note collapse="true" title="Data and code notes"}
+The figures use the course shapefile `RegressionData.shp` and its companion files. The original data package is required to run the R excerpts. Set `HOUSING_SHP` to the path of the .shp file and run the excerpts in order. This public edition includes the rendered figures and key calculations. Its Quarto source renders without the course data.
+
+The 2025 team report is the source for the geographically weighted regression summaries. We checked the global model estimates against the archived output and redrew the maps from the supplied polygons. The data describe 2000. The byline and date identify the original analysis.
+:::
+
+## Defining neighbors {#neighbors}
+
+Block groups were neighbors if they shared an edge or even a single corner. This **queen contiguity** rule produced 5,263 neighboring pairs. We gave each neighbor equal weight within a row, so a group with four neighbors assigned each one a weight of one quarter.
+
+Moran’s I compares a value’s deviation from the citywide mean with the average deviation next door. Positive values indicate clustering of similar values. Negative values indicate a tendency for adjacent groups to differ. For logged home values, **I was 0.794**, higher than every result from 999 random permutations of the values across the map.
+
+<details>
+<summary>R code · Check the variables and construct the weights</summary>
+
+```r
+library(sf)
+library(spdep)
+library(spatialreg)
+library(spgwr)
+
+bg <- st_read(Sys.getenv("HOUSING_SHP"), quiet = TRUE)
+stopifnot(nrow(bg) == 1720,
+  max(abs(bg$LNMEDHVAL - log1p(bg$MEDHVAL))) < 1e-7,
+  max(abs(bg$LNNBELPOV - log1p(bg$NBelPov100))) < 1e-7)
+
+nb <- poly2nb(bg, queen = TRUE, row.names = as.character(bg$POLY_ID))
+stopifnot(sum(card(nb)) == 10526, all(card(nb) > 0))
+w <- nb2listw(nb, style = "W")
+set.seed(2025)
+check_I <- function(z) {
+  moran.mc(z, w, nsim = 999, alternative = "two.sided")
+}
+check_I(bg$LNMEDHVAL)
+```
+
+</details>
+
+## Comparing the models {#models}
+
+**Ordinary least squares (OLS)** fit one relationship across Philadelphia. For each block group, we subtracted the fitted log value from the observed log value. A positive residual means the estimate was too low. To see if the pattern extended beyond a single block group, we calculated Moran’s I on standardized OLS residuals.
+
+The **spatial lag** model added the weighted average of adjacent groups’ logged home values. The **spatial error** model kept the original predictors and instead allowed unmeasured influences to be spatially correlated. Both used maximum likelihood and the same weights.
+
+![The large brick-red area in the northeast breaks up in the spatial lag map. Teal marks estimates that were too high. The maps use raw log residuals on the same scale.](errors.webp){fig-alt="Side-by-side OLS and spatial lag error maps showing smaller contiguous patches of underestimation after adding neighboring values."}
+
+The middle band contains errors within roughly a tenth of a log unit. It grew from **437 to 714 block groups** out of 1,720. That comparison describes how closely the models fit observations already in the sample.
+
+<details>
+<summary>R code · Fit the global models and compare errors</summary>
+
+```r
+f <- LNMEDHVAL ~ PCTVACANT + PCTSINGLES + PCTBACHMOR + LNNBELPOV
+ols <- lm(f, data = bg)
+lag_fit <- lagsarlm(f, data = bg, listw = w)
+err_fit <- errorsarlm(f, data = bg, listw = w)
+
+summary(ols)$r.squared
+AIC(ols, lag_fit, err_fit)
+sapply(list(ols, lag_fit), function(m) sum(abs(residuals(m)) < 0.1))
+lapply(list(rstandard(ols), residuals(lag_fit),
+            residuals(err_fit)), check_I)
+```
+
+</details>
+
+Among these three global models, the spatial lag model had the lowest Akaike information criterion (AIC). AIC rewards fit and penalizes additional parameters. The lag coefficient of 0.651 describes an association with neighboring values. The error coefficient of 0.815 describes dependence in the error process. The two coefficients answer different questions.
+
+| Global model | AIC | Residual I |
+|:--|--:|--:|
+| OLS | 1,435.0 | +0.312 |
+| Spatial lag | 525.5 | −0.082 |
+| Spatial error | 759.4 | −0.095 |
+
+## Local variation {#local-fit}
+
+What if the association between vacancy and value differed across the city? **Geographically weighted regression (GWR)** fit a separate regression at each location, giving greater weight to nearer observations with a Gaussian kernel. We selected bandwidths by the AIC method in `spgwr`. An adaptive bandwidth expands in sparse areas, while a fixed bandwidth uses one distance scale citywide.
+
+Within the GWR comparison, the adaptive fit had a lower corrected AIC (660.8 versus 700.4) and a slightly higher quasi-global R² (0.848 versus 0.844). The adaptive bandwidth fraction was 0.00813. This describes a distance set by a nearby observation, with the Gaussian weights tapering beyond it. We report these local model diagnostics separately from the global likelihood comparison.
+
+<details>
+<summary>R code · Select bandwidths and check local residuals</summary>
+
+```r
+areas <- as(bg, "Spatial")
+fit_local <- function(adaptive) {
+  b <- gwr.sel(f, data = areas, method = "aic", adapt = adaptive,
+               gweight = gwr.Gauss)
+  args <- list(formula = f, data = areas, gweight = gwr.Gauss,
+               se.fit = TRUE, hatmatrix = TRUE)
+  args[[if (adaptive) "adapt" else "bandwidth"]] <- b
+  do.call(gwr, args)
+}
+adaptive_fit <- fit_local(TRUE)
+fixed_fit <- fit_local(FALSE)
+print(adaptive_fit)
+print(fixed_fit)
+check_I(adaptive_fit$SDF$gwr.e)
+```
+
+</details>
+
+## What remained in the errors? {#diagnostics}
+
+![Moran’s I for the four sets of residuals. Both global spatial models crossed zero. Adaptive GWR retained a small positive association.](moran.webp){fig-alt="Moran’s I was positive 0.312 for OLS, negative 0.082 for spatial lag, negative 0.095 for spatial error and positive 0.033 for adaptive GWR."}
+
+The spatial lag and error models reduced the magnitude of clustering, but nearby residuals now tended to have opposite signs. In the original two-sided tests with 999 permutations, both had a reported *p* of 0.002. Adaptive GWR came closest to zero at **+0.033**. Small residual patterns persisted under all three spatial approaches.
+
+The original analysis used standardized OLS residuals and the residuals returned by each spatial model. The archived analysis did not specify a random seed. Permutation ranks for GWR differed slightly between archived runs, so we focus on the observed statistic. The code above sets a seed for repeatability. These checks are exploratory because the fitted models affect the distribution of their residuals.
+
+## Limits and next steps {#limits}
+
+This was a cross-sectional comparison with **no held-out neighborhoods**. The spatial lag fit used observed values next door, information that might be unavailable when estimating a whole new area. To evaluate prediction, we would hold out contiguous groups, select bandwidths inside the training folds and prevent held-out outcomes from entering the spatial lag.
+
+The original OLS diagnostics also showed uneven residual variance. A poverty count partly reflects the number of households in a block group, and a shared border may overlook barriers such as rivers. The results describe historical area-level associations. They cannot establish that one neighborhood caused another’s home values to change or price an individual house today.
