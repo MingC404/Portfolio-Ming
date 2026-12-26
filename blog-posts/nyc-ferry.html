@@ -30,11 +30,12 @@
             <div class="info-item"><dt>type</dt><dd>Transit Delay Prediction</dd></div>
             <div class="info-item"><dt>role</dt><dd>Project Manager (team practicum) · Individual Rebuild (shown here)</dd></div>
           </dl>
-          <div class="project-buttons-group">
-            <a class="button-link" href="https://mingc404.github.io/nyc-ferry-delay/nyc-ferry.html"><span class="material-symbols-outlined" aria-hidden="true">description</span>Report</a>
-            <a class="button-link" href="https://github.com/MingC404/nyc-ferry-delay"><span class="material-symbols-outlined" aria-hidden="true">code</span>GitHub</a>
-            <a class="button-link" href="https://sujankakumanu.com/musa-8010-nycedc/"><span class="material-symbols-outlined" aria-hidden="true">explore</span>Explore</a>
-          </div>
+          <script type="module">
+            import { projects } from '../js/project-list.js';
+            import { createProjectActions } from '../js/project-actions.js';
+            const ferry = projects.find(project => project.id === 'nyc-ferry');
+            document.querySelector('.title-block').append(createProjectActions(ferry, { onCasePage: true }));
+          </script>
         </header>
         <md-block>
           <p>Where do NYC Ferry delays build, and how early can planners spot a trip at risk? I served as project manager for the original four-person practicum. The analysis presented here is my independent rebuild.</p>

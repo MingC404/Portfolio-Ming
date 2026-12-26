@@ -1,4 +1,5 @@
 ﻿import { categories, visibleProjects } from './project-list.js';
+import { createProjectActions } from './project-actions.js';
 
 function projectElement(project) {
   const isBuddHomeCard = project.id === 'budd' && document.querySelector('#home-project-categories');
@@ -41,7 +42,9 @@ function projectElement(project) {
     meta.textContent = [...(project.tags || []), project.format, project.role].filter(Boolean).join(' | ');
     article.append(meta);
   }
-  if (project.mainLink) {
+  if (project.actions && document.querySelector('#home-project-categories')) {
+    article.append(createProjectActions(project));
+  } else if (project.mainLink) {
     const view = document.createElement('a');
     view.className = 'project-view'; view.href = project.mainLink; view.textContent = 'view';
     view.setAttribute('aria-label', 'view ' + project.name); article.append(view);

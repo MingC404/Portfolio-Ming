@@ -1,5 +1,6 @@
 ﻿import { categories, visibleProjects } from './project-list.js';
 import { htmlToElement } from './util-html-to-el.js';
+import { createProjectActions } from './project-actions.js';
 
 // Retained for existing archived project pages.
 export function createLinkButtons(mainLink, githubLink, appLink, markdownLink) {
@@ -56,7 +57,9 @@ function makeSidebarMenuCollapsible(project) {
     const meta = document.createElement('div'); meta.className = 'small-text';
     meta.textContent = metadata.join(' | '); panel.append(meta);
   }
-  if (project.mainLink || project.githubLink || project.appLink || project.markdownLink) {
+  if (project.actions) {
+    panel.append(createProjectActions(project));
+  } else if (project.mainLink || project.githubLink || project.appLink || project.markdownLink) {
     panel.append(createLinkButtons(project.mainLink, project.githubLink, project.appLink, project.markdownLink));
   }
   return panel;

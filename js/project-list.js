@@ -9,8 +9,13 @@ export const categories = [
 export const projects = [
   {
     id: 'nyc-ferry', category: categories[0].id, name: 'NYC Ferry Delay Prediction',
-    description: 'Where NYC Ferry departures run late, how boats regain time, and which trips show signs of delay risk two days ahead.',
+    description: 'Predicting severe departure delays on NYC Ferry and tracing how delays build, carry over, and recover from stop to stop.',
     mainLink: new URL('../blog-posts/nyc-ferry.html', import.meta.url).href,
+    actions: [
+      { label: 'Report', icon: 'description', href: 'https://mingc404.github.io/nyc-ferry-delay/nyc-ferry.html' },
+      { label: 'Explore', icon: 'explore', href: 'https://sujankakumanu.com/musa-8010-nycedc/' },
+      { label: 'GitHub', icon: 'code', href: 'https://github.com/MingC404/nyc-ferry-delay' },
+    ],
     titleImageLink: new URL('../assets/thumbnails/nyc-ferry.webp', import.meta.url).href,
     selectedOrder: 1, status: 'published',
   },
