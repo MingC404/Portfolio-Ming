@@ -7,7 +7,13 @@ export const categories = [
   { id: 'personal-creative-projects', name: 'Personal Projects' },
 ];
 export const projects = [
-  { id: 'nyc-ferry', category: categories[0].id, name: 'NYC Ferry Delay Prediction', description: 'A study of how delays carry over from one NYC Ferry trip to the next.', selectedOrder: 1 },
+  {
+    id: 'nyc-ferry', category: categories[0].id, name: 'NYC Ferry Delay Prediction',
+    description: 'Where NYC Ferry departures run late, how boats regain time, and which trips show signs of delay risk two days ahead.',
+    mainLink: new URL('../blog-posts/nyc-ferry.html', import.meta.url).href,
+    titleImageLink: new URL('../assets/thumbnails/nyc-ferry.webp', import.meta.url).href,
+    selectedOrder: 1, status: 'published',
+  },
   { id: 'fire-alarms', category: categories[0].id, name: 'Philadelphia False Fire Alarm Prediction', description: 'A project on predicting false fire alarms in Philadelphia.' },
   { id: 'statistics-coursework', category: categories[0].id, name: 'Statistical & Data Mining Coursework', description: 'Coursework in statistical analysis and data mining.', needs: ['Choose specific assignments'] },
   {
