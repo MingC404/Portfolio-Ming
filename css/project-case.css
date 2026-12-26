@@ -138,13 +138,7 @@ figcaption {
   }
 }
 
-.ferry-page .title-img-container {
-  width: min(90%, 42rem, 69vh);
-  margin: 1rem auto 0;
-}
-
 .ferry-page .title-img-container figcaption {
-  width: 100%;
   margin-top: .5rem;
 }
 
@@ -155,12 +149,15 @@ figcaption {
 
 .ferry-page .title-img.ferry-map {
   width: 100%;
-  height: auto;
-  max-width: none;
-  max-height: 46vh;
+  height: clamp(260px, 44vh, 440px);
+  max-height: none;
   margin: 0;
   aspect-ratio: auto;
-  object-fit: contain;
+  object-fit: fill;
+}
+
+@media (max-width: 600px) {
+  .ferry-page .title-img.ferry-map { height: min(72vw, 320px); }
 }
 
 /* Leave the link hit area larger than its visible outline. */
