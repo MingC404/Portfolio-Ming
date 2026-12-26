@@ -138,6 +138,16 @@ figcaption {
   }
 }
 
+.ferry-page .title-img-container {
+  width: min(90%, 42rem, 69vh);
+  margin: 1rem auto 0;
+}
+
+.ferry-page .title-img-container figcaption {
+  width: 100%;
+  margin-top: .5rem;
+}
+
 .ferry-page .title-img-container > a {
   padding: 0;
   background: transparent;
@@ -147,7 +157,7 @@ figcaption {
   width: 100%;
   height: auto;
   max-width: none;
-  max-height: none;
+  max-height: 46vh;
   margin: 0;
   aspect-ratio: auto;
   object-fit: contain;

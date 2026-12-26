@@ -134,11 +134,6 @@
   color: white;
 }
 
-#sidebar .project-buttons-group {
-  display: flex;
-  gap: 0.2rem;
-}
-
 .contacts-group {
   margin-top: 1.2rem;
   display: flex;
@@ -165,41 +160,23 @@
 .sidebar-menu-collapsible[hidden] { display: none; }
 .sidebar-menu-collapsible:not([hidden]) { display: flex; }
 .sidebar-menu-collapsible .small-text { line-height: 1.6; }
-#sidebar .project-buttons-group { display: flex; flex-wrap: wrap; gap: .4rem; }
-#sidebar .project-buttons-group a { border: var(--light-border); border-radius: .2rem; padding: .1rem .35rem; font-size: .7rem; text-decoration: none; }
-#sidebar .project-buttons-group a:hover { background: var(--hero-reg); color: var(--page-bg); }
 
-/* Keep the outline compact while providing a taller click target. */
-.project-quick-links {
+/* Home cards and expanded sidebar projects, including view-only entries. */
+:is(.project-quick-links, .sidebar-menu-collapsible > .project-buttons-group) {
   display: flex;
   flex-wrap: wrap;
-  gap: 0 .35rem;
+  gap: .25rem .85rem;
   max-width: 100%;
 }
-.project-quick-links .button-link {
-  display: inline-flex;
-  position: relative;
-  align-items: center;
-  min-height: 2.5rem;
-  padding: 0 .45rem;
-  font-size: .67rem;
-  color: var(--link-color);
-  text-decoration: none;
+
+:is(.project-quick-links, .sidebar-menu-collapsible > .project-buttons-group) a {
+  font-size: .8rem;
+  font-weight: 400;
+  line-height: 1.9;
+  text-transform: lowercase;
+  text-decoration-line: underline;
 }
-.project-quick-links .button-link::before {
-  content: "";
-  position: absolute;
-  inset: .5rem 0;
-  border: 1px solid var(--hero-faded);
-  border-radius: .2rem;
-}
-.project-quick-links .button-link:is(:hover, :focus-visible)::before {
-  border-color: currentColor;
-}
-.project-quick-links .button-link:focus-visible {
-  outline: 2px solid var(--hero-reg);
-  outline-offset: 2px;
-}
+
 .sidebar-title { margin-top: .5rem; line-height: 1.8; }
 /* Two inline levels: permanent categories, then project descriptions. */
 #sidebar .sidebar-category-toggle { display: flex; gap: .5rem; align-items: baseline; width: 100%; padding: 0; border: 0; border-radius: 0; background: transparent; color: var(--link-color); font: inherit; font-size: 1rem; font-weight: 700; text-align: left; line-height: 1.4; }
