@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Historical Map Registration | Ming Cao</title>
+    <meta name="description" content="Where would Fort Lafayette appear on a map of New York Harbor today? An 1845 nautical chart marks the fort just off Brooklyn.">
+    <link rel="icon" href="../assets/m.svg" type="image/svg+xml">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;600;700;800&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/blog-post.css">
+    <link rel="stylesheet" href="../css/sidebar.css">
+    <link rel="stylesheet" href="../css/project-case.css">
+  </head>
+  <body class="case-page">
+    <main class="main" id="main">
+      <figure class="title-img-container">
+        <img class="title-img" src="../assets/projects/harbor-overlay.jpg" alt="An 1845 nautical chart over modern imagery of the Narrows between Staten Island and Brooklyn" fetchpriority="high">
+        <figcaption>The 1845 chart from the Library of Congress overlays modern Esri imagery at the Narrows.</figcaption>
+      </figure>
+      <section class="gallery main-blog">
+        <header class="title-block">
+          <h1 class="blog-title">Historical Map Registration</h1>
+          <dl class="info">
+            <div class="info-item"><dt>year</dt><dd>2026</dd></div>
+            <div class="info-item"><dt>by</dt><dd>Ming Cao</dd></div>
+            <div class="info-item"><dt>type</dt><dd>Geospatial AI course project</dd></div>
+            <div class="info-item"><dt>role</dt><dd>Registration and segmentation</dd></div>
+          </dl>
+          <div class="project-buttons-group">
+            <a class="button-link" href="https://github.com/MingC404/historical-harbor-ai"><span class="material-symbols-outlined" aria-hidden="true">code</span>GitHub</a>
+            <a class="button-link" href="https://mingc404.github.io/historical-harbor-ai/"><span class="material-symbols-outlined" aria-hidden="true">explore</span>Explore</a>
+          </div>
+        </header>
+        <md-block>
+          <h2>Overview</h2>
+          <p>Where would Fort Lafayette appear on a map of New York Harbor today? An 1845 nautical chart marks the fort just off Brooklyn. I aligned the chart with modern imagery to locate the symbol and compare the two shorelines.</p>
+          <h2>Approach</h2>
+          <p>I matched four landmarks on the chart to approximate locations in 2024 aerial photographs. An affine transformation placed the chart in modern coordinates. I left out one reference point at a time to see how much the estimated fort location shifted.</p>
+          <p>I also tested how well a small U-Net could separate land from water in a held-out part of the chart. The overlay helps readers compare the coastlines visually, but uncertainty in the reference points limits how precisely we can measure shoreline change.</p>
+        </md-block>
+      </section>
+    </main>
+    <nav class="sidebar" id="sidebar" aria-label="Main navigation">
+      <button class="sidebar-toggle" id="sidebar-toggle" type="button" aria-label="Collapse sidebar" aria-expanded="true" aria-controls="sidebar-main"><span aria-hidden="true">&#9776;</span></button>
+    </nav>
+    <script type="module" src="../js/sidebar.js"></script>
+  </body>
+</html>

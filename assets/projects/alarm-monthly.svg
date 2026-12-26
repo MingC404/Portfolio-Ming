@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" width="760" height="390" font-family="Arial,sans-serif" fill="#503e36"><rect width="100%" height="100%" fill="#fffdf9"/>
+<text x="34" y="42" font-size="23" font-weight="700" text-anchor="start" fill="#503e36">False alarms as a share of fire and false alarm records</text>
+<text x="34" y="76" font-size="18" font-weight="400" text-anchor="start" fill="#503e36">Philadelphia  /  March – November 2026  /  25,616 incidents</text>
+<path d="M80 310.0L720 310.0" stroke="#ded4ca"/>
+<text x="67" y="315.0" font-size="16" font-weight="400" text-anchor="end" fill="#503e36">70%</text>
+<path d="M80 259.99999999999994L720 259.99999999999994" stroke="#ded4ca"/>
+<text x="67" y="264.99999999999994" font-size="16" font-weight="400" text-anchor="end" fill="#503e36">75%</text>
+<path d="M80 209.99999999999991L720 209.99999999999991" stroke="#ded4ca"/>
+<text x="67" y="214.99999999999991" font-size="16" font-weight="400" text-anchor="end" fill="#503e36">80%</text>
+<path d="M80 159.99999999999997L720 159.99999999999997" stroke="#ded4ca"/>
+<text x="67" y="164.99999999999997" font-size="16" font-weight="400" text-anchor="end" fill="#503e36">85%</text>
+<path d="M80 109.99999999999994L720 109.99999999999994" stroke="#ded4ca"/>
+<text x="67" y="114.99999999999994" font-size="16" font-weight="400" text-anchor="end" fill="#503e36">90%</text>
+<circle cx="100" cy="221.87384044526897" r="5" fill="#a54836"/>
+<text x="100" y="209.87384044526897" font-size="17" font-weight="700" text-anchor="middle" fill="#a54836">78.8%</text>
+<text x="100" y="344" font-size="18" font-weight="400" text-anchor="middle" fill="#503e36">Mar</text>
+<path stroke="#a54836" stroke-width="3" d="M100 221.87384044526897L175 239.20659256420078"/>
+<circle cx="175" cy="239.20659256420078" r="5" fill="#a54836"/>
+<text x="175" y="227.20659256420078" font-size="17" font-weight="700" text-anchor="middle" fill="#a54836">77.1%</text>
+<text x="175" y="344" font-size="18" font-weight="400" text-anchor="middle" fill="#503e36">Apr</text>
+<path stroke="#a54836" stroke-width="3" d="M175 239.20659256420078L250 239.7544888237449"/>
+<circle cx="250" cy="239.7544888237449" r="5" fill="#a54836"/>
+<text x="250" y="227.7544888237449" font-size="17" font-weight="700" text-anchor="middle" fill="#a54836">77.0%</text>
+<text x="250" y="344" font-size="18" font-weight="400" text-anchor="middle" fill="#503e36">May</text>
+<path stroke="#a54836" stroke-width="3" d="M250 239.7544888237449L325 226.55580192165553"/>
+<circle cx="325" cy="226.55580192165553" r="5" fill="#a54836"/>
+<text x="325" y="214.55580192165553" font-size="17" font-weight="700" text-anchor="middle" fill="#a54836">78.3%</text>
+<text x="325" y="344" font-size="18" font-weight="400" text-anchor="middle" fill="#503e36">Jun</text>
+<path stroke="#a54836" stroke-width="3" d="M325 226.55580192165553L400 196.8378812199037"/>
+<circle cx="400" cy="196.8378812199037" r="5" fill="#a54836"/>
+<text x="400" y="184.8378812199037" font-size="17" font-weight="700" text-anchor="middle" fill="#a54836">81.3%</text>
+<text x="400" y="344" font-size="18" font-weight="400" text-anchor="middle" fill="#503e36">Jul</text>
+<path stroke="#a54836" stroke-width="3" d="M400 196.8378812199037L475 163.8461538461538"/>
+<circle cx="475" cy="163.8461538461538" r="5" fill="#a54836"/>
+<text x="475" y="151.8461538461538" font-size="17" font-weight="700" text-anchor="middle" fill="#a54836">84.6%</text>
+<text x="475" y="344" font-size="18" font-weight="400" text-anchor="middle" fill="#503e36">Aug</text>
+<path stroke="#a54836" stroke-width="3" d="M475 163.8461538461538L550 148.93653516295018"/>
+<circle cx="550" cy="148.93653516295018" r="5" fill="#a54836"/>
+<text x="550" y="136.93653516295018" font-size="17" font-weight="700" text-anchor="middle" fill="#a54836">86.1%</text>
+<text x="550" y="344" font-size="18" font-weight="400" text-anchor="middle" fill="#503e36">Sep</text>
+<path stroke="#a54836" stroke-width="3" d="M550 148.93653516295018L625 174.99330655957164"/>
+<circle cx="625" cy="174.99330655957164" r="5" fill="#a54836"/>
+<text x="625" y="162.99330655957164" font-size="17" font-weight="700" text-anchor="middle" fill="#a54836">83.5%</text>
+<text x="625" y="344" font-size="18" font-weight="400" text-anchor="middle" fill="#503e36">Oct</text>
+<path stroke="#a54836" stroke-width="3" d="M625 174.99330655957164L700 191.94492854653186"/>
+<circle cx="700" cy="191.94492854653186" r="5" fill="#a54836"/>
+<text x="700" y="179.94492854653186" font-size="17" font-weight="700" text-anchor="middle" fill="#a54836">81.8%</text>
+<text x="700" y="344" font-size="18" font-weight="400" text-anchor="middle" fill="#503e36">Nov</text>
+</svg>

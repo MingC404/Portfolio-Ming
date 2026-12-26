@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Philadelphia False Fire Alarm Prediction | Ming Cao</title>
+    <meta name="description" content="How often did Philadelphia crews respond to a false alarm, and could local conditions help distinguish those calls from fires? I revisited a course project with Sihan Yu, Isabelle Li and Jingqi Lu using new Philadelphia Fire Department records for March through November 2026..">
+    <link rel="icon" href="../assets/m.svg" type="image/svg+xml">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;600;700;800&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/blog-post.css">
+    <link rel="stylesheet" href="../css/sidebar.css">
+    <link rel="stylesheet" href="../css/project-case.css">
+  </head>
+  <body class="case-page">
+    <main class="main" id="main">
+      <figure class="title-img-container">
+        <a href="../assets/projects/alarm-tracts.svg"><img class="title-img chart" src="../assets/projects/alarm-tracts.svg" alt="Philadelphia census tracts shaded by the percentage of fire and false alarm incidents coded as false alarms" fetchpriority="high"></a>
+        <figcaption>Among 375 tracts with at least 20 incidents, the median false alarm share was 83.1%.</figcaption>
+      </figure>
+      <section class="gallery main-blog">
+        <header class="title-block">
+          <h1 class="blog-title">Philadelphia False Fire Alarm Prediction</h1>
+          <dl class="info">
+            <div class="info-item"><dt>year</dt><dd>2026</dd></div>
+            <div class="info-item"><dt>by</dt><dd>Ming Cao</dd></div>
+            <div class="info-item"><dt>type</dt><dd>Spatial analysis and modeling</dd></div>
+            <div class="info-item"><dt>role</dt><dd>Independent reanalysis</dd></div>
+          </dl>
+        </header>
+        <md-block>
+          <h2>Overview</h2>
+          <p>How often did Philadelphia crews respond to a false alarm, and could local conditions help distinguish those calls from fires? I revisited a course project with Sihan Yu, Isabelle Li and Jingqi Lu using new Philadelphia Fire Department records for March through November 2026.</p>
+          <p>Of 25,616 incidents classified as fires or false alarms, 20,772 (81.1%) were false alarms. This percentage describes those two categories only. It excludes medical calls, rescues and other responses.</p>
+          <h2>Approach</h2>
+          <p>I kept one row per incident and used the city’s new NERIS categories. I matched each incident point to a 2020 census tract and paired the call with the latest Philadelphia airport weather observation in the preceding 90 minutes. Eight incidents lacked a tract match.</p>
+          <p>I linked prior fire alarm inspections to buildings by ID, then calculated the share of inspected buildings with a valid certification in each tract. I added neighborhood characteristics from the 2020–2024 American Community Survey, calendar variables, proximity to fire stations and distance to City Hall.</p>
+          <p>I fitted three logistic regressions to 20,898 complete records from March through October and evaluated them on 2,637 November records. Of the 2,081 records excluded from modeling, 2,052 lacked a tract income estimate.</p>
+          <h2>Findings</h2>
+          <figure>
+            <a href="../assets/projects/alarm-monthly.svg"><img src="../assets/projects/alarm-monthly.svg" alt="Monthly false alarm percentages from March through November 2026"></a>
+            <figcaption>The false alarm share rose from 77.0% in May to 86.1% in September, then fell to 81.8% in November.</figcaption>
+          </figure>
+          <p>Weather and certification data alone did little to separate false alarms from fires. Adding neighborhood characteristics raised the area under the ROC curve (AUC) from 0.486 to 0.629. Adding time and location variables brought it to 0.624.</p>
+          <figure>
+            <a href="../assets/projects/alarm-roc.svg"><img src="../assets/projects/alarm-roc.svg" alt="Three ROC curves evaluated on the same November holdout"></a>
+            <figcaption>The two models with neighborhood data performed similarly on the 2,637 held-out calls, including 2,193 false alarms.</figcaption>
+          </figure>
+          <p>The results describe patterns across neighborhoods. With only one month of testing and limited separation between classes, the scores are too uncertain to guide individual dispatch decisions.</p>
+          <details>
+            <summary>Data sources and matching notes</summary>
+            <p>Retrieved December 26, 2026. The <a href="https://www.arcgis.com/home/item.html?id=ae9b37520eee4755b55dbc011ef51784">city incident layer</a> uses NERIS. I compared Fire with No Emergency / False Alarm, following the fire-versus-false-alarm filter in the original NFIRS analysis. Month boundaries use UTC.</p>
+            <p>I linked <a href="https://opendataphilly.org/datasets/licenses-and-inspections-building-certifications/">L&amp;I inspections</a> from March 2025 through February 2026 to <a href="https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LI_BUILDING_FOOTPRINTS/FeatureServer/0">building centroids</a> by BIN. I used each building’s latest result and expiration date as of March 1. Of 15,158 building IDs, 83 lacked a tract match. This measures inspected buildings only.</p>
+            <p>I used <a href="https://mesonet.agron.iastate.edu/request/download.phtml">PHL routine METAR reports</a> for temperature, wind speed and hourly precipitation. Sixteen incidents lacked a recent report. Sixty-one lacked tract certification coverage. Missing fields can overlap.</p>
+            <p>I joined <a href="https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Census_Tracts_2020/FeatureServer/0">tracts</a> by GEOID to ACS estimates of <a href="https://www.arcgis.com/home/item.html?id=c9faa265b82848498bc0a8390c0afa65">median household income</a>, <a href="https://www.arcgis.com/home/item.html?id=5906be82cfc349948cecbed2f7297e9f">education</a>, <a href="https://www.arcgis.com/home/item.html?id=3dff4c7af54749ee81f54430681df911">unemployment</a> and <a href="https://www.arcgis.com/home/item.html?id=727c1ec5018a40cf98ea262e09005929">population composition</a>. The final model added weekend, quarter, distance to City Hall and whether a <a href="https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Fire_Dept_Facilities/FeatureServer/0">fire facility</a> was within 200 meters.</p>
+          </details>
+        </md-block>
+      </section>
+    </main>
+    <nav class="sidebar" id="sidebar" aria-label="Main navigation">
+      <button class="sidebar-toggle" id="sidebar-toggle" type="button" aria-label="Collapse sidebar" aria-expanded="true" aria-controls="sidebar-main"><span aria-hidden="true">&#9776;</span></button>
+    </nav>
+    <script type="module" src="../js/sidebar.js"></script>
+  </body>
+</html>

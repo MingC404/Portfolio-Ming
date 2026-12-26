@@ -11,6 +11,14 @@
   overflow-wrap: anywhere;
 }
 
+.atlas-hero {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 60vh;
+  object-fit: contain;
+}
+
 md-block {
   line-height: 1.8;
 }
@@ -29,6 +37,21 @@ figure img {
 
 figcaption {
   font-size: .78rem;
+}
+
+.atlas-link {
+  align-self: center;
+  margin-top: 1rem;
+  padding: .8rem 1.3rem;
+  border-radius: .4rem;
+  color: white;
+  background: var(--hero-reg);
+  text-decoration: none;
+}
+
+.atlas-link:hover, .atlas-link:focus-visible {
+  background: var(--link-color);
+  text-decoration: underline;
 }
 
 .case-page .title-img-container {
@@ -122,35 +145,12 @@ figcaption {
 
 .ferry-page .title-img.ferry-map {
   width: 100%;
+  height: auto;
   max-width: none;
   max-height: none;
   margin: 0;
-  aspect-ratio: 9 / 4;
-  object-fit: cover;
-}
-
-@media (max-width: 850px) {
-  .ferry-page .title-img.ferry-map { aspect-ratio: 5 / 4; }
-}
-
-.ferry-page .landing-key {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: center;
-  gap: .45rem 1.5rem;
-}
-
-.ferry-period { white-space: nowrap; }
-
-.landing-scale {
-  display: flex;
-  justify-content: space-between;
-  width: 13rem;
-  padding-top: .5rem;
-  font-size: .69rem;
-  background: linear-gradient(90deg, #315e7a, #66919f, #d2b086, #c46136, #8f2a19)
-    top center / 100% .4rem no-repeat;
+  aspect-ratio: auto;
+  object-fit: contain;
 }
 
 /* Leave the link hit area larger than its visible outline. */
@@ -185,3 +185,6 @@ figcaption {
 @media (max-width: 530px) {
   .ferry-page .main-blog .project-buttons-group .button-link { font-size: .625rem; }
 }
+.case-page details { margin-top: 1rem; font-size: .8rem; }
+.case-page summary { cursor: pointer; color: var(--link-color); }
+

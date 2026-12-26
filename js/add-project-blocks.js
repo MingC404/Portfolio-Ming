@@ -3,7 +3,7 @@ import { createProjectActions } from './project-actions.js';
 
 function projectElement(project) {
   const isBuddHomeCard = project.id === 'budd' && document.querySelector('#home-project-categories');
-  const hasLinkedHomeCard = ['nyc-ferry', 'budd', 'residential', 'station-market', 'luantai-xizhao', 'historical-maps', '30daymapchallenge', 'song-architecture', 'biennale-yuan', 'literature-museum', 'redtory-redevelopment', 'nanjing-walls'].includes(project.id) && project.mainLink && document.querySelector('#home-project-categories');
+  const hasLinkedCard = project.status === 'published' && project.mainLink;
   const article = document.createElement('article');
   article.className = 'project-block';
   article.dataset.project = project.id;
@@ -11,14 +11,14 @@ function projectElement(project) {
   if (project.titleImageLink) {
     const image = document.createElement('img');
     image.className = 'project-thumbnail'; image.src = project.titleImageLink;
-    image.alt = project.name; image.loading = 'lazy';
+    image.alt = project.coverAlt || project.name; image.loading = 'lazy';
     cover = image;
   } else {
     cover = document.createElement('div');
     cover.className = 'project-thumbnail project-cover-placeholder';
     cover.setAttribute('aria-hidden', 'true');
   }
-  if (hasLinkedHomeCard) {
+  if (hasLinkedCard) {
     const coverLink = document.createElement('a');
     coverLink.href = project.mainLink;
     if (!project.titleImageLink) coverLink.setAttribute('aria-label', project.name);
@@ -30,7 +30,7 @@ function projectElement(project) {
   }
   const title = document.createElement('h3');
   title.className = 'project-title'; title.textContent = project.name; article.append(title);
-  if (hasLinkedHomeCard) {
+  if (hasLinkedCard) {
     const titleLink = document.createElement('a');
     titleLink.href = project.mainLink; titleLink.textContent = project.name; title.replaceChildren(titleLink);
   }
